@@ -702,15 +702,15 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
                             st.rerun()
 
         if hcmut_exams:
-            st.markdown("## 🎓 Bộ 3 Đề Chuẩn HCMUT 261 (Theo Video & Slide)")
-            st.caption("120 câu độc lập không trùng lặp · 40 câu / 50 phút · Độ dài 4 phương án tương đương · Giải thích chi tiết từng đáp án A/B/C/D.")
+            st.markdown(f"## 🎓 Bộ {len(hcmut_exams)} Đề Mẫu & Đề Giống Mẫu SP1007 HCMUT")
+            st.caption("Gồm đề thi thật SP1007 HK211 Ca 3 (40 câu / 50 phút) và 3 đề giống mẫu chuẩn hóa theo video 261 & slide mới 2025 · Giải thích chi tiết từng đáp án A/B/C/D.")
             done_h = sum(1 for ex in hcmut_exams if sum(1 for qid in ex["question_ids"] if qid in answers) == len(ex["question_ids"]))
-            st.success(f"Tiến độ bộ đề chuẩn HCMUT 261: **{done_h}/{len(hcmut_exams)}** đề hoàn thành.")
+            st.success(f"Tiến độ bộ đề mẫu & giống mẫu: **{done_h}/{len(hcmut_exams)}** đề hoàn thành.")
             _render_exam_cards(hcmut_exams)
             st.divider()
 
         st.markdown(f"## 📝 Bộ {len(other_exams)} Đề Tổng Hợp 40 Câu")
-        st.caption(f"Ngân hàng hiện hành: {len(all_qs)} câu (đã gộp 647 câu gốc + 120 câu mới từ video & slide HK251–253).")
+        st.caption(f"Ngân hàng hiện hành: {len(all_qs)} câu (đã gộp 647 câu gốc + 120 câu HK261 + 40 câu đề thật SP1007 HK211 Ca 3).")
         done_exams = sum(1 for ex in other_exams if sum(1 for qid in ex["question_ids"] if qid in answers) == len(ex["question_ids"]))
         st.info(f"Tiến độ bộ đề tổng hợp: **{done_exams}/{len(other_exams)}** đề hoàn thành.")
         _render_exam_cards(other_exams)

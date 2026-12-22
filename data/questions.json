@@ -21366,5 +21366,1125 @@
       }
     },
     "note": "Đề 03 chuẩn HCMUT 261 · Chương 1 (Slide 253 tr.59)"
+  },
+  {
+    "id": "sp1007_211_01",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Văn bản nào sau đây KHÔNG là văn bản quy phạm pháp luật?",
+    "options": {
+      "A": "Công văn của Ủy ban Nhân dân",
+      "B": "Nghị quyết của Hội đồng Nhân dân",
+      "C": "Lệnh của Chủ tịch nước",
+      "D": "Nghị định của Chính phủ"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Công văn là văn bản hành chính thông thường, không chứa quy tắc xử sự chung có hiệu lực bắt buộc chung nên không phải VBQPPL.",
+      "options": {
+        "A": "Đúng: Công văn của UBND chỉ là văn bản hành chính (điều hành, trao đổi công việc), không nằm trong hệ thống VBQPPL.",
+        "B": "Sai vì Nghị quyết của HĐND là VBQPPL.",
+        "C": "Sai vì Lệnh của Chủ tịch nước là VBQPPL.",
+        "D": "Sai vì Nghị định của Chính phủ là VBQPPL."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 1"
+  },
+  {
+    "id": "sp1007_211_02",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Trong bộ máy nhà nước Việt Nam, Ủy ban Nhân dân các cấp là:",
+    "options": {
+      "A": "cơ quan hành chính Nhà Nước ở địa phương.",
+      "B": "cơ quan quyền lực Nhà Nước ở địa phương.",
+      "C": "cơ quan đại diện cho ý chí của Nhân dân địa phương.",
+      "D": "cơ quan đại diện quyền làm chủ của Nhân dân địa phương."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 114 Hiến pháp 2013, UBND là cơ quan chấp hành của HĐND cùng cấp và là cơ quan hành chính nhà nước ở địa phương.",
+      "options": {
+        "A": "Đúng theo Điều 114 Hiến pháp 2013.",
+        "B": "Sai vì cơ quan quyền lực nhà nước ở địa phương là HĐND.",
+        "C": "Sai vì đây là tính chất của HĐND (do cử tri địa phương trực tiếp bầu).",
+        "D": "Sai vì đây là tính chất của HĐND, không phải UBND."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 2"
+  },
+  {
+    "id": "sp1007_211_03",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây là ĐÚNG về chức năng của các cơ quan trong bộ máy nhà nước Việt Nam hiện nay?",
+    "options": {
+      "A": "Hội đồng Nhân dân là cơ quan quyền lực nhà nước ở địa phương.",
+      "B": "Chính phủ có quyền giám sát toàn bộ hoạt động của Nhà Nước.",
+      "C": "Quốc hội là cơ quan thực hiện cả ba quyền: lập pháp, hành pháp và tư pháp.",
+      "D": "Ủy ban Nhân dân do Nhân dân trực tiếp bầu ra."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 113 Hiến pháp 2013, HĐND là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân.",
+      "options": {
+        "A": "Đúng theo khoản 1 Điều 113 Hiến pháp 2013.",
+        "B": "Sai vì quyền giám sát tối cao đối với hoạt động của Nhà nước thuộc Quốc hội.",
+        "C": "Sai vì Quốc hội thực hiện quyền lập pháp; Chính phủ hành pháp; Tòa án tư pháp.",
+        "D": "Sai vì UBND do HĐND cùng cấp bầu ra, không phải Nhân dân trực tiếp bầu."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 3"
+  },
+  {
+    "id": "sp1007_211_04",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo quy định của Bộ luật Hình sự năm 2015, dấu hiệu nào sau đây KHÔNG PHẢI là dấu hiệu của tội phạm?",
+    "options": {
+      "A": "Tính trái đạo đức.",
+      "B": "Tính có lỗi.",
+      "C": "Tính trái pháp luật hình sự.",
+      "D": "Tính nguy hiểm cho xã hội."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "4 dấu hiệu của tội phạm gồm: nguy hiểm đáng kể cho xã hội, có lỗi, trái pháp luật hình sự, và phải chịu hình phạt. Đạo đức không phải dấu hiệu pháp lý bắt buộc của tội phạm.",
+      "options": {
+        "A": "Đúng (không phải dấu hiệu): tính trái đạo đức không phải là dấu hiệu bắt buộc của tội phạm.",
+        "B": "Sai vì tính có lỗi là 1 trong 4 dấu hiệu bắt buộc của tội phạm.",
+        "C": "Sai vì tính trái pháp luật hình sự là dấu hiệu bắt buộc của tội phạm.",
+        "D": "Sai vì tính nguy hiểm đáng kể cho xã hội là dấu hiệu cơ bản của tội phạm."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 4"
+  },
+  {
+    "id": "sp1007_211_05",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Anh Hải ký hợp đồng lao động với công ty DD, thời hạn 1 năm. Trong quá trình làm việc, công ty DD có 4 tháng trả lương không đúng thời hạn. Sau 5 tháng làm việc, anh Hải có quyền đơn phương chấm dứt hợp đồng lao động không?",
+    "options": {
+      "A": "Được quyền và không cần phải báo trước với công ty.",
+      "B": "Được quyền và phải báo trước với công ty ít nhất 30 ngày.",
+      "C": "Được quyền và phải báo trước với công ty ít nhất 45 ngày.",
+      "D": "Được quyền và phải báo trước với công ty ít nhất 03 ngày."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo điểm b khoản 2 Điều 35 BLLĐ 2019, NLĐ có quyền đơn phương chấm dứt HĐLĐ KHÔNG cần báo trước khi không được trả đủ lương hoặc trả lương không đúng thời hạn.",
+      "options": {
+        "A": "Đúng theo điểm b khoản 2 Điều 35 BLLĐ 2019.",
+        "B": "Sai vì trường hợp trả lương không đúng hạn được miễn nghĩa vụ báo trước.",
+        "C": "Sai vì 45 ngày là thời hạn báo trước thông thường của HĐLĐ KXĐTH.",
+        "D": "Sai vì không cần báo trước trong trường hợp NSDLĐ vi phạm trả lương."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 5"
+  },
+  {
+    "id": "sp1007_211_06",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo khoản 1 Điều 12 Luật Hôn nhân và Gia đình năm 2014 quy định: “Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Hãy xác định bộ phận quy định của quy phạm trên.",
+    "options": {
+      "A": "thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.",
+      "B": "khi việc kết hôn trái pháp luật bị hủy.",
+      "C": "quy phạm trên không có bộ phận quy định.",
+      "D": "phải chấm dứt quan hệ như vợ chồng."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bộ phận giả định nêu chủ thể & hoàn cảnh ('Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn'), bộ phận quy định nêu cách thức xử sự buộc phải thực hiện ('phải chấm dứt quan hệ như vợ chồng').",
+      "options": {
+        "A": "Sai vì 'hai bên kết hôn' là chủ thể (thuộc bộ phận giả định).",
+        "B": "Sai vì đây là hoàn cảnh/điều kiện (bộ phận giả định).",
+        "C": "Sai vì quy phạm nêu rõ nghĩa vụ phải thực hiện nên có bộ phận quy định.",
+        "D": "Đúng: 'phải chấm dứt quan hệ như vợ chồng' trả lời câu hỏi gặp hoàn cảnh đó thì chủ thể phải xử sự như thế nào."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 6"
+  },
+  {
+    "id": "sp1007_211_07",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Bản yêu sách của Nhân dân An Nam gửi tới Hội nghị Quốc tế vì hòa bình ở Versailles năm 1919 và được Nguyễn Ái Quốc dịch ra tiếng Việt có nội dung:\n“Bảy xin hiến pháp ban hành\nTrăm điều phải có thần linh pháp quyền”\nNội dung trên khẳng định đặc trưng của Nhà nước:",
+    "options": {
+      "A": "Nhà nước được tổ chức và hoạt động trên cơ sở hiến pháp và pháp luật.",
+      "B": "Nhà nước được tạo thành bởi đấng thần linh, thượng đế tối cao.",
+      "C": "Nhà nước được Nhân dân lập nên, phục vụ lợi ích Nhân dân.",
+      "D": "Nhà nước phải đặt dưới sự tổ chức và lãnh đạo của Đảng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Tinh thần 'thần linh pháp quyền' khẳng định tư tưởng Nhà nước pháp quyền: tôn trọng, tổ chức và hoạt động trên cơ sở Hiến pháp và pháp luật.",
+      "options": {
+        "A": "Đúng: phản ánh nguyên tắc tổ chức, hoạt động theo Hiến pháp và pháp luật (Đ.8 HP 2013).",
+        "B": "Sai vì 'thần linh pháp quyền' là cách dịch ví von đề cao pháp quyền, không phải thuyết Thần quyền.",
+        "C": "Sai vì câu thơ nhấn mạnh vai trò của Hiến pháp và pháp quyền.",
+        "D": "Sai vì năm 1919 Đảng Cộng sản Việt Nam chưa thành lập (1930)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 7"
+  },
+  {
+    "id": "sp1007_211_08",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo quy định của Bộ luật Hình sự năm 2015, mức tuổi tối thiểu phải chịu trách nhiệm hình sự là:",
+    "options": {
+      "A": "đủ 14 tuổi",
+      "B": "đủ 15 tuổi",
+      "C": "đủ 16 tuổi",
+      "D": "đủ 18 tuổi"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo khoản 2 Điều 12 BLHS 2015, người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu TNHS về tội phạm rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục luật định.",
+      "options": {
+        "A": "Đúng theo Điều 12 BLHS 2015.",
+        "B": "Sai vì đủ 15 tuổi là độ tuổi lao động tối thiểu (BLLĐ), không phải mốc tuổi TNHS.",
+        "C": "Sai vì đủ 16 tuổi là tuổi chịu TNHS về mọi tội phạm, không phải tuổi tối thiểu.",
+        "D": "Sai vì đủ 18 tuổi là tuổi thành niên."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 8"
+  },
+  {
+    "id": "sp1007_211_09",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Hình phạt nào sau đây có thể là hình phạt chính cũng có thể là hình phạt bổ sung?",
+    "options": {
+      "A": "Phạt tiền, trục xuất",
+      "B": "Phạt tiền, phạt tù",
+      "C": "Trục xuất, phạt tù",
+      "D": "Trục xuất, quản chế"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 32 BLHS 2015, đối với cá nhân có đúng 2 hình phạt vừa là hình phạt chính vừa là hình phạt bổ sung (khi không tuyên là HP chính): Phạt tiền và Trục xuất.",
+      "options": {
+        "A": "Đúng theo Điều 32 BLHS 2015.",
+        "B": "Sai vì phạt tù chỉ là hình phạt chính.",
+        "C": "Sai vì phạt tù chỉ là hình phạt chính.",
+        "D": "Sai vì quản chế chỉ là hình phạt bổ sung."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 9"
+  },
+  {
+    "id": "sp1007_211_10",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Trường hợp nào sau đây của một người được xem là phạm nhiều tội?",
+    "options": {
+      "A": "Phạm nhiều tội nhưng chưa có tội nào bị xét xử, nay đưa ra xét xử đồng thời.",
+      "B": "Đang chấp hành hình phạt tù bị đưa ra xét xử về tội đã phạm khi chấp hành hình phạt.",
+      "C": "Đang chấp hành hình phạt tù bị đưa ra xét xử về tội đã phạm trước khi có bản án ấy.",
+      "D": "Đã chấp hành xong hình phạt lại phạm tội mới và bị đưa ra xét xử."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phạm nhiều tội (Đ.55 BLHS) là trường hợp phạm nhiều tội chưa hết thời hiệu, chưa bị kết án lần nào, nay bị Tòa án đưa ra xét xử cùng một lần.",
+      "options": {
+        "A": "Đúng theo định nghĩa phạm nhiều tội tại Điều 55 BLHS 2015.",
+        "B": "Sai vì đây là tổng hợp hình phạt của nhiều bản án (tội mới — K2 Đ.56).",
+        "C": "Sai vì đây là tổng hợp hình phạt của nhiều bản án (tội cũ — K1 Đ.56).",
+        "D": "Sai vì đây là trường hợp tái phạm (hoặc tái phạm nguy hiểm), không phải phạm nhiều tội theo Đ.55."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 10"
+  },
+  {
+    "id": "sp1007_211_11",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Ngày 02/10/2017, ông Văn trộm cắp tài sản (trị giá 45 triệu đồng) nhưng không bị phát hiện. Ngày 5/10/2018, ông Văn lại phạm tội cướp tài sản bị phát hiện và bị bắt giữ. Ngày 12/11/2019, Tòa án xét xử đồng thời 2 tội: tội trộm cắp bị tuyên 3 năm cải tạo không giam giữ; tội cướp tài sản bị tuyên 15 năm tù. Biết rằng ông Văn đã bị tạm giam 4 tháng. Hình phạt mà ông Văn còn phải chấp hành cho cả 2 tội là bao nhiêu?",
+    "options": {
+      "A": "15 năm 8 tháng tù giam",
+      "B": "16 năm tù giam",
+      "C": "12 năm tù giam",
+      "D": "17 năm 8 tháng tù giam"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng Điều 55 BLHS (quy đổi 3 ngày CTKGG = 1 ngày tù; trừ 1 ngày tạm giam = 1 ngày tù).",
+      "options": {
+        "A": "Đúng: 3 năm CTKGG = 1 năm tù. Tổng = 1 + 15 = 16 năm tù. Trừ 4 tháng tạm giam = 15 năm 8 tháng tù giam.",
+        "B": "Sai vì chưa trừ 4 tháng tạm giam trước khi xét xử.",
+        "C": "Sai vì trừ nhầm tỷ lệ quy đổi CTKGG sang tù.",
+        "D": "Sai vì 3 năm CTKGG chỉ tương đương 1 năm tù (không phải 3 năm tù)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 11"
+  },
+  {
+    "id": "sp1007_211_12",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Minh bị kết án về tội cướp tài sản theo khoản 4 Điều 168 Bộ luật Hình sự năm 2015 và bị xử phạt 20 năm tù. Đang chấp hành án trong trại giam được 3 năm, Minh phạm tội cố ý gây thương tích cho bạn tù và bị xử phạt 15 năm tù về tội phạm này. Tổng hợp hình phạt đối với Minh là:",
+    "options": {
+      "A": "30 năm tù giam",
+      "B": "35 năm tù giam",
+      "C": "32 năm tù giam",
+      "D": "33 năm tù giam"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng K2 Đ.56 BLHS (tội mới): (20 − 3) + 15 = 17 + 15 = 32 năm, nhưng mức trần tổng hợp hình phạt tù có thời hạn là 30 năm.",
+      "options": {
+        "A": "Đúng: (20 − 3) + 15 = 32 năm → bị khống chế mức tối đa 30 năm tù giam.",
+        "B": "Sai vì 35 năm chưa trừ 3 năm đã chấp hành và vượt mức trần 30 năm.",
+        "C": "Sai vì 32 năm vượt quá mức trần tối đa 30 năm theo Điều 55–56 BLHS.",
+        "D": "Sai vì tính sai phép cộng và không áp dụng mức trần 30 năm."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 12"
+  },
+  {
+    "id": "sp1007_211_13",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Quý có hành vi lừa đảo chiếm đoạt tài sản của ông Tài theo khoản 1 Điều 174 BLHS 2015: “bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm”. Hành vi vi phạm của Quý thuộc loại tội phạm nào?",
+    "options": {
+      "A": "Tội ít nghiêm trọng.",
+      "B": "Tội nghiêm trọng.",
+      "C": "Tội rất nghiêm trọng.",
+      "D": "Tội đặc biệt nghiêm trọng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 9 BLHS 2015, tội phạm có mức cao nhất của khung hình phạt là phạt tiền, CTKGG hoặc phạt tù đến 03 năm thuộc loại tội phạm ít nghiêm trọng.",
+      "options": {
+        "A": "Đúng: mức cao nhất của khung K1 Đ.174 là 03 năm tù → tội phạm ít nghiêm trọng.",
+        "B": "Sai vì tội nghiêm trọng có mức cao nhất trên 03 đến 07 năm tù.",
+        "C": "Sai vì tội rất nghiêm trọng có mức cao nhất trên 07 đến 15 năm tù.",
+        "D": "Sai vì tội đặc biệt nghiêm trọng có mức cao nhất trên 15 năm, chung thân hoặc tử hình."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 13"
+  },
+  {
+    "id": "sp1007_211_14",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Tuấn là bác sĩ đa khoa có mở phòng mạch riêng. Trong lúc khám bệnh, Tuấn đã kê toa thuốc cho Trung (3 tuổi) theo toa của người lớn. Do sơ suất, Tuấn không kiểm tra toa thuốc trước khi trao cho người nhà bé Trung. Người nhà mua thuốc theo toa của Tuấn (trên toa có ghi 3 tuổi), bé Trung uống quá liều tử vong. Lỗi của Tuấn trong trường hợp này là:",
+    "options": {
+      "A": "Lỗi vô ý vì quá cẩu thả",
+      "B": "Lỗi vô ý vì quá tự tin",
+      "C": "Lỗi cố ý trực tiếp",
+      "D": "Lỗi cố ý gián tiếp"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Tuấn sơ suất không kiểm tra toa thuốc nên không thấy trước hậu quả chết người, mặc dù với chuyên môn bác sĩ Tuấn phải thấy trước và có thể thấy trước → lỗi vô ý vì cẩu thả (K2 Đ.11 BLHS).",
+      "options": {
+        "A": "Đúng theo khoản 2 Điều 11 BLHS 2015.",
+        "B": "Sai vì Tuấn không nhìn thấy trước sai sót nên không thuộc trường hợp thấy trước rồi chủ quan ngăn ngừa.",
+        "C": "Sai vì Tuấn không mong muốn bé Trung tử vong.",
+        "D": "Sai vì Tuấn không nhận thức trước và không có ý thức để mặc hậu quả."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 14"
+  },
+  {
+    "id": "sp1007_211_15",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "An phạm tội X và bị Tòa án tuyên phạt 2 năm tù nhưng cho hưởng án treo với thời gian thử thách là 4 năm. Chấp hành được 2 năm thử thách thì An bị đưa ra xét xử về một tội Y được thực hiện trước tội X. Hãy tổng hợp hình phạt chung mà An phải chịu trong trường hợp tội Y Tòa án tuyên phạt tù 3 năm.",
+    "options": {
+      "A": "Không tổng hợp hình phạt của tội Y và bản án cho hưởng án treo đối với tội X",
+      "B": "2 năm tù đối với tội X và 3 năm tù đối với tội Y, hình phạt chung là 5 năm tù",
+      "C": "4 năm tù đối với tội X và 3 năm tù đối với tội Y, hình phạt chung là 7 năm tù",
+      "D": "2 năm tù đối với tội Y và 3 năm tù đối với tội X, hình phạt chung là 5 năm tù"
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 5 Điều 65 BLHS và NQ 02/2018/NQ-HĐTP: đang chấp hành án treo mà bị xét xử tội cũ (phạm trước khi được hưởng án treo) thì tổng hợp HP tù của 2 tội theo Đ.55 & Đ.56, không trừ thời gian thử thách đã qua.",
+      "options": {
+        "A": "Sai vì theo pháp luật hình sự Việt Nam (trước/thời điểm HK211) Tòa vẫn tổng hợp hình phạt của 2 tội. (Lưu ý thêm: theo Điều 7 NQ 02/2018/NQ-HĐTP sửa đổi bởi NQ 01/2022/NQ-HĐTP, nếu tội cũ là án tù giam thì vẫn phải tổng hợp với hình phạt tù án treo.)",
+        "B": "Đúng: Tội X = 2 năm tù, Tội Y = 3 năm tù → hình phạt chung là 5 năm tù (không trừ 2 năm thử thách).",
+        "C": "Sai vì không được lấy 4 năm thời gian thử thách để cộng thành án tù.",
+        "D": "Sai vì đảo ngược mức án của tội X (2 năm) và tội Y (3 năm)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 15 (Kiểm tra lưu ý NQ 01/2022 sửa đổi án treo khi ôn thi 2026)"
+  },
+  {
+    "id": "sp1007_211_16",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Đối tượng điều chỉnh của ngành luật dân sự Việt Nam là:",
+    "options": {
+      "A": "quan hệ về tài sản và quan hệ về nhân thân.",
+      "B": "quan hệ dân sự và quan hệ tố tụng dân sự.",
+      "C": "quan hệ lao động cá nhân và quan hệ lao động tập thể.",
+      "D": "quan hệ về tài sản và quan hệ về nhân thân và quan hệ tố tụng dân sự."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 1 BLDS 2015 và Slide Chương 3, đối tượng điều chỉnh của Luật Dân sự là quan hệ tài sản và quan hệ nhân thân.",
+      "options": {
+        "A": "Đúng theo Điều 1 BLDS 2015.",
+        "B": "Sai vì quan hệ tố tụng dân sự do Luật Tố tụng dân sự điều chỉnh.",
+        "C": "Sai vì đây là đối tượng điều chỉnh của ngành Luật Lao động.",
+        "D": "Sai vì thừa quan hệ tố tụng dân sự (là ngành luật độc lập)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 16"
+  },
+  {
+    "id": "sp1007_211_17",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo pháp luật dân sự Việt Nam, trường hợp nào KHÔNG PHẢI là quan hệ tài sản thuộc đối tượng điều chỉnh của ngành luật dân sự?",
+    "options": {
+      "A": "Cá nhân đến Uỷ ban Nhân dân yêu cầu cấp giấy chứng nhận quyền sử dụng đất.",
+      "B": "Cá nhân thuê mảnh đất làm nhà xưởng để sản xuất kinh doanh.",
+      "C": "Cá nhân lập di chúc để lại thừa kế cho cá nhân khác một mảnh đất.",
+      "D": "Cá nhân lập hợp đồng tặng cho con trai của họ một mảnh đất."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Quan hệ giữa cá nhân với cơ quan hành chính nhà nước (UBND cấp giấy chứng nhận QSDĐ) mang tính mệnh lệnh – hành chính, không bình đẳng thỏa thuận nên thuộc Luật Hành chính / Đất đai.",
+      "options": {
+        "A": "Đúng (không phải quan hệ dân sự): đây là quan hệ hành chính công giữa công dân và cơ quan nhà nước.",
+        "B": "Sai vì hợp đồng thuê đất là quan hệ tài sản dân sự.",
+        "C": "Sai vì di chúc để lại thừa kế là quan hệ tài sản dân sự.",
+        "D": "Sai vì hợp đồng tặng cho là quan hệ tài sản dân sự."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 17"
+  },
+  {
+    "id": "sp1007_211_18",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo pháp luật dân sự, nhận định nào KHÔNG ĐÚNG về năng lực pháp luật dân sự của cá nhân?",
+    "options": {
+      "A": "Năng lực pháp luật dân sự có thể bị hạn chế bởi văn bản pháp luật.",
+      "B": "Năng lực pháp luật dân sự chỉ được quy định trong văn bản pháp luật.",
+      "C": "Năng lực pháp luật dân sự là như nhau giữa mọi cá nhân.",
+      "D": "Năng lực pháp luật dân sự được Nhà nước quy định."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 18 BLDS 2015, NLPLDS của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này, LUẬT khác có liên quan quy định — không phải mọi 'văn bản pháp luật' (như nghị định, thông tư) đều có thể hạn chế!",
+      "options": {
+        "A": "Đúng (nhận định sai): chỉ Bộ luật Dân sự hoặc Luật (do Quốc hội ban hành) mới có thể hạn chế, không dùng cụm rộng 'văn bản pháp luật'.",
+        "B": "Sai vì NLPLDS được ghi nhận trong văn bản pháp luật (HP, BLDS, luật).",
+        "C": "Sai vì theo khoản 2 Điều 16 BLDS, mọi cá nhân đều có NLPLDS như nhau.",
+        "D": "Sai vì NLPLDS của cá nhân do Nhà nước quy định."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 18"
+  },
+  {
+    "id": "sp1007_211_19",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo pháp luật dân sự, tư cách chủ thể của cá nhân:",
+    "options": {
+      "A": "gồm năng lực pháp luật dân sự và năng lực hành vi dân sự.",
+      "B": "được Nhà nước ghi nhận giống nhau giữa mọi cá nhân.",
+      "C": "phụ thuộc vào khả năng nhận thức và độ tuổi của cá nhân.",
+      "D": "được xây dựng dựa trên các yếu tố chính trị, xã hội, kinh tế."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Năng lực chủ thể (tư cách chủ thể) của cá nhân gồm 2 yếu tố: NLPLDS và NLHVDS (Slide 252 Chương 3 tr.16).",
+      "options": {
+        "A": "Đúng: gồm NLPLDS và NLHVDS.",
+        "B": "Sai vì chỉ NLPLDS giống nhau; NLHVDS khác nhau.",
+        "C": "Sai vì đây là đặc điểm riêng của NLHVDS, không đủ bao quát toàn bộ tư cách chủ thể.",
+        "D": "Sai vì không đúng định nghĩa pháp lý tại BLDS 2015."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 19"
+  },
+  {
+    "id": "sp1007_211_20",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Bộ luật Dân sự năm 2015, người thành niên là:",
+    "options": {
+      "A": "chủ thể quan hệ pháp luật dân sự",
+      "B": "người từ 18 tuổi trở lên",
+      "C": "người từ 16 tuổi trở lên",
+      "D": "luôn có năng lực hành vi dân sự đầy đủ"
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Điều 20 BLDS 2015: người thành niên là người từ đủ 18 tuổi trở lên (lưu ý bẫy D: không phải 'luôn' có NLHVDS đầy đủ vì có ngoại lệ Đ.22, 23, 24).",
+      "options": {
+        "A": "Sai vì trẻ chưa thành niên vẫn là chủ thể QHPLDS.",
+        "B": "Đúng: phương án chính xác nhất theo Điều 20 BLDS 2015 (cách diễn đạt chuẩn 'từ đủ 18 tuổi trở lên').",
+        "C": "Sai vì 16 tuổi vẫn là người chưa thành niên.",
+        "D": "Sai vì người thành niên có thể bị mất, hạn chế NLHVDS hoặc khó khăn nhận thức, làm chủ hành vi."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 20"
+  },
+  {
+    "id": "sp1007_211_21",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo pháp luật dân sự, nhận định nào là ĐÚNG khi nói về năng lực chủ thể của cá nhân?",
+    "options": {
+      "A": "Người hạn chế năng lực hành vi dân sự thì năng lực hành vi dân sự không đầy đủ",
+      "B": "Người mất năng lực hành vi dân sự không được xác lập, thực hiện mọi giao dịch",
+      "C": "Người nghiện ma tuý, phá tán tài sản gia đình là người hạn chế năng lực hành vi dân sự",
+      "D": "Người mất năng lực hành vi dân sự vẫn có khả năng nhận thức, làm chủ hành vi"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Người bị hạn chế NLHVDS (Đ.24) vẫn có thể tự xác lập giao dịch phục vụ nhu cầu sinh hoạt hằng ngày nên NLHVDS là không đầy đủ (khác với mất NLHVDS Đ.22). Chú ý bẫy C: phải có quyết định của Tòa án tuyên bố thì mới bị hạn chế!",
+      "options": {
+        "A": "Đúng vì người hạn chế NLHVDS vẫn có thể tự làm giao dịch sinh hoạt hằng ngày, giao dịch khác cần đại diện đồng ý.",
+        "B": "Sai vì diễn đạt đúng là giao dịch của họ do người đại diện theo pháp luật xác lập, thực hiện (không phải bị tước quyền có giao dịch).",
+        "C": "Sai vì thiếu điều kiện tiên quyết: phải có quyết định tuyên bố của Tòa án theo Điều 24 BLDS.",
+        "D": "Sai vì người mất NLHVDS là người không thể nhận thức, làm chủ hành vi."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 21"
+  },
+  {
+    "id": "sp1007_211_22",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Chủ thể nào sau đây có tư cách pháp nhân theo Bộ luật Dân sự năm 2015?",
+    "options": {
+      "A": "Các bộ, cơ quan ngang bộ",
+      "B": "Doanh nghiệp tư nhân",
+      "C": "Các văn phòng luật sư (doanh nghiệp tư nhân)",
+      "D": "Hộ kinh doanh"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 76 BLDS 2015, cơ quan nhà nước (gồm các bộ, cơ quan ngang bộ) là pháp nhân phi thương mại. Doanh nghiệp tư nhân, văn phòng luật sư (loại hình DNTN) và hộ kinh doanh không có tư cách pháp nhân.",
+      "options": {
+        "A": "Đúng theo Điều 76 BLDS 2015 (cơ quan nhà nước là pháp nhân phi thương mại).",
+        "B": "Sai vì theo Luật Doanh nghiệp, DNTN không có tư cách pháp nhân.",
+        "C": "Sai vì văn phòng luật sư tổ chức dưới dạng DNTN không có tư cách pháp nhân.",
+        "D": "Sai vì hộ kinh doanh không có tư cách pháp nhân."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 22"
+  },
+  {
+    "id": "sp1007_211_23",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Theo pháp luật tố tụng dân sự Việt Nam, có bao nhiêu cấp xét xử của Toà án?",
+    "options": {
+      "A": "Hai cấp: Xét xử Sơ thẩm và Phúc thẩm",
+      "B": "Bốn cấp: Xét xử Sơ thẩm, Phúc thẩm, Giám đốc thẩm và Tái thẩm",
+      "C": "Ba cấp: Xét xử Sơ thẩm, Phúc thẩm và thủ tục tố tụng đặc biệt",
+      "D": "Bốn cấp: Toà án Tối cao, Toà án Cấp cao, Toà án cấp tỉnh và Toán án cấp huyện (tương đương)"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 17 BLTTDS 2015 quy định Tòa án thực hiện chế độ xét xử HAI CẤP: sơ thẩm và phúc thẩm. Giám đốc thẩm và tái thẩm là thủ tục xét lại bản án đã có hiệu lực, không phải cấp xét xử.",
+      "options": {
+        "A": "Đúng theo Điều 17 BLTTDS 2015.",
+        "B": "Sai vì giám đốc thẩm và tái thẩm không phải cấp xét xử.",
+        "C": "Sai vì thủ tục đặc biệt không phải cấp xét xử thứ ba.",
+        "D": "Sai vì đây là cấp tổ chức tòa án cũ (không phải cấp xét xử; năm 2025 mô hình TAND còn đổi sang tối cao – cấp tỉnh – khu vực)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 23"
+  },
+  {
+    "id": "sp1007_211_24",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Theo Bộ luật Tố tụng Dân sự năm 2015, Hội đồng xét xử phúc thẩm vụ án dân sự tối đa có bao nhiêu người?",
+    "options": {
+      "A": "Ba Thẩm phán",
+      "B": "Một Thẩm phán và hai Hội thẩm nhân dân",
+      "C": "Hai Thẩm phán và ba Hội thẩm nhân dân",
+      "D": "Theo thủ tục rút gọn do một Thẩm phán tiến hành"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 64 BLTTDS 2015, Hội đồng xét xử phúc thẩm vụ án dân sự gồm 03 Thẩm phán (không có Hội thẩm nhân dân).",
+      "options": {
+        "A": "Đúng theo Điều 64 BLTTDS 2015.",
+        "B": "Sai vì đây là Hội đồng xét xử SƠ THẨM thông thường.",
+        "C": "Sai vì đây là Hội đồng xét xử SƠ THẨM trường hợp đặc biệt.",
+        "D": "Sai vì đây là trường hợp tối thiểu theo thủ tục rút gọn, không phải tối đa."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 24"
+  },
+  {
+    "id": "sp1007_211_25",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Vinh và bà Ngọc có hai người con là Minh và Nga. Tài sản chung của ông Vinh và bà Ngọc là 720 triệu. Năm 2017, ông Vinh có chung sống cùng chị Ly họ có một con chung là Bình. Ngày 01/05/2021 ông Vinh chết và phát sinh tranh chấp thừa kế. Xác định phần di sản mà Bình được hưởng từ ông Vinh?",
+    "options": {
+      "A": "Bình được hưởng 90 triệu từ di sản thừa kế",
+      "B": "Bình được hưởng 100 triệu từ di sản thừa kế",
+      "C": "Bình được hưởng 180 triệu từ di sản thừa kế",
+      "D": "Bình không được hưởng di sản do con ngoài giá thú"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Di sản ông Vinh = 720 / 2 = 360 triệu. Hàng 1 gồm: bà Ngọc (vợ hợp pháp), Minh, Nga và Bình (con đẻ ngoài giá thú vẫn bình đẳng!). Chị Ly không phải vợ hợp pháp.",
+      "options": {
+        "A": "Đúng: 360 / 4 = 90 triệu đồng.",
+        "B": "Sai vì tính sai phép chia 360 / 4.",
+        "C": "Sai vì chia nhầm trên tổng tài sản chung 720 triệu mà chưa chia đôi.",
+        "D": "Sai vì pháp luật không phân biệt con trong giá thú hay ngoài giá thú khi chia thừa kế."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 25"
+  },
+  {
+    "id": "sp1007_211_26",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Kha và bà Hoa có hai người con là Hạ, Thu. Năm 2016, ông Kha và bà Hoa có nhận cháu Hoà làm con nuôi (hợp pháp theo quy định). Năm 2019 ông Kha sống cùng bà Dậu và sinh ra Nguyệt - khi bà Hoa phát hiện đã nộp đơn ly hôn, trong thời gian chờ giải quyết tại Toà án thì ngày 1/2/2021 ông Kha bị tai nạn qua đời. Xác định hàng thừa kế thứ nhất của ông Kha nếu di sản được chia thừa kế theo pháp luật.",
+    "options": {
+      "A": "Bà Hoa, cháu Hạ, cháu Thu, cháu Hoà, cháu Nguyệt",
+      "B": "Bà Hoa, cháu Hạ, cháu Thu, cháu Hoà",
+      "C": "Cháu Hạ, cháu Thu, cháu Hoà, cháu Nguyệt",
+      "D": "Bà Dậu, cháu Hạ, cháu Thu, cháu Hoà, cháu Nguyệt"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bà Hoa mới nộp đơn ly hôn, Tòa chưa ra bản án/quyết định ly hôn có hiệu lực → vẫn là vợ hợp pháp! Cháu Hoà là con nuôi hợp pháp, Nguyệt là con đẻ (ngoài giá thú vẫn hưởng). Bà Dậu không phải vợ hợp pháp.",
+      "options": {
+        "A": "Đúng theo điểm a khoản 1 Điều 651 BLDS 2015.",
+        "B": "Sai vì bỏ sót cháu Nguyệt (con đẻ).",
+        "C": "Sai vì bỏ sót bà Hoa (chưa ly hôn nên vẫn là vợ hợp pháp theo Đ.655).",
+        "D": "Sai vì bà Dậu sống chung trái phép/không đăng ký kết hôn nên không thuộc hàng thừa kế thứ nhất."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 26"
+  },
+  {
+    "id": "sp1007_211_27",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Vinh và bà Mỹ có con là Thành, tài sản chung của hai người là 810 triệu. Năm 2019 ông Vinh sống cùng bà Dậu và sinh ra Nguyệt. Ngày 20/1/2021 ông Vinh bị tai nạn qua đời, sau đó bà Mỹ có kết hôn với ông Văn. Tháng 8/2021 các bên tiến hành chia di sản của ông Vinh và xảy ra tranh chấp. Xác định phần di sản mà Thành được hưởng.",
+    "options": {
+      "A": "135 triệu",
+      "B": "405 triệu",
+      "C": "202,5 triệu",
+      "D": "270 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Di sản ông Vinh = 810 / 2 = 405 triệu. Tại thời điểm mở thừa kế (20/1/2021), bà Mỹ là vợ hợp pháp (việc tái hôn sau khi chồng mất không làm mất quyền thừa kế!). Hàng 1 gồm: Mỹ, Thành, Nguyệt (3 người).",
+      "options": {
+        "A": "Đúng: 405 / 3 = 135 triệu đồng.",
+        "B": "Sai vì đây là toàn bộ di sản của ông Vinh.",
+        "C": "Sai vì chia cho 2 người (bỏ sót bà Mỹ hoặc cháu Nguyệt).",
+        "D": "Sai vì chia nhầm trên tổng 810 triệu chưa chia đôi tài sản chung."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 27"
+  },
+  {
+    "id": "sp1007_211_28",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Nam và bà Linh có ba người con là Bình, Chi, Mai. Anh Bình có vợ là Hoa, có con là Duy và Duyên. Tháng 9/2017 Nam mất không để lại di chúc, đến tháng 3/2021 thì anh Bình mất. Di sản của ông Nam là 900 triệu. Hãy phân chia di sản của những người quá cố và xác định phần di sản mà Hoa được hưởng.",
+    "options": {
+      "A": "75 triệu",
+      "B": "112,5 triệu",
+      "C": "56,25 triệu",
+      "D": "225 triệu"
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bước 1 (9/2017, ông Nam chết): Di sản 900tr chia đều 4 suất hàng 1 (Linh, Bình, Chi, Mai) → Bình hưởng 225tr. Bước 2 (3/2021, anh Bình chết): Di sản Bình = 225tr chia đều 4 suất hàng 1 của Bình (mẹ Linh, vợ Hoa, con Duy, con Duyên) → Hoa hưởng 225 / 4 = 56,25tr.",
+      "options": {
+        "A": "Sai vì bỏ sót mẹ ruột của Bình là bà Linh (chỉ chia cho 3 người).",
+        "B": "Sai vì chia đôi di sản của Bình (bỏ sót mẹ Linh và các con).",
+        "C": "Đúng: 900 / 4 = 225 triệu → 225 / 4 = 56,25 triệu đồng.",
+        "D": "Sai vì 225 triệu là toàn bộ phần Bình được hưởng từ ông Nam."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 28"
+  },
+  {
+    "id": "sp1007_211_29",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông Mao có hai người con là Sang và Duy. Biết rằng, năm 2006 ông Mao có nhận Tân làm con nuôi (hợp pháp). Năm 2019 anh Tân kết hôn với chị Xuyến và có con là My. Ngày 1/4/2021 thì ông Mao và anh Tân cùng bị tai nạn giao thông tử vong tại chỗ. Biết rằng di sản của ông Mao là 300 triệu. Hãy chia di sản thừa kế của ông Mao.",
+    "options": {
+      "A": "Sang: 100 triệu; Duy: 100 triệu; My: 100 triệu",
+      "B": "Sang: 150 triệu; Duy: 150 triệu",
+      "C": "Sang: 100 triệu; Duy: 100 triệu; My: 50 triệu; Xuyến: 50 triệu",
+      "D": "Sang: 75 triệu; Duy: 75 triệu; My: 75 triệu; Xuyến: 75 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Ông Mao và con nuôi Tân chết cùng thời điểm → áp dụng thừa kế thế vị (Đ.652 BLDS): con của Tân là cháu My được thế vị hưởng 1 suất của Tân. Chị Xuyến (con dâu) không được hưởng thế vị.",
+      "options": {
+        "A": "Đúng: 300 / 3 suất = 100 triệu mỗi người (Sang, Duy, My thế vị Tân).",
+        "B": "Sai vì bỏ sót suất thừa kế thế vị của cháu My.",
+        "C": "Sai vì chị Xuyến là con dâu nên không được hưởng thế vị từ ông Mao.",
+        "D": "Sai vì chị Xuyến không phải hàng thừa kế thứ nhất của ông Mao."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 29"
+  },
+  {
+    "id": "sp1007_211_30",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông M và bà N có hai người con là H và K (H có vợ là P, có hai con chung là X và Y). Vợ chồng H và P có tài sản chung là 800 triệu. Nếu H chết, P được chia thừa kế là:",
+    "options": {
+      "A": "80 triệu",
+      "B": "133,3 triệu",
+      "C": "480 triệu",
+      "D": "75 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Chú ý đề hỏi phần được CHIA THỪA KẾ (không tính 400 triệu tài sản riêng của P!). Di sản H = 800 / 2 = 400tr. Hàng thừa kế thứ nhất của H gồm 5 người: M (cha), N (mẹ), P (vợ), X (con), Y (con).",
+      "options": {
+        "A": "Đúng: 400 / 5 = 80 triệu đồng (nếu tính cả TS riêng của P sẽ là 480tr, nhưng đề hỏi 'được chia thừa kế').",
+        "B": "Sai vì chia cho 3 người (bỏ sót cha M và mẹ N của H).",
+        "C": "Sai vì 480 triệu = 400tr TS riêng của P + 80tr thừa kế; câu hỏi chỉ hỏi phần thừa kế.",
+        "D": "Sai vì chia sai số người hàng 1."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 30"
+  },
+  {
+    "id": "sp1007_211_31",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông Mẫn có một người con là ông Vỹ; năm 2001 Vỹ kết hôn với bà Kim, họ có hai người con là Tú và Duy (đều đã thành niên). Năm 2019 bà Kim qua đời. Biết rằng di sản của ông Vỹ là 360 triệu, ông Vỹ có lập di chúc cho con là Tú 288 triệu và Duy 72 triệu. Tháng 2/2021 ông Vỹ bị tai nạn qua đời thì phần di sản Tú được chia là:",
+    "options": {
+      "A": "224 triệu",
+      "B": "64 triệu",
+      "C": "272 triệu",
+      "D": "140 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng Điều 644 BLDS: Ông Mẫn (cha ruột ông Vỹ) không được hưởng trong di chúc nên hưởng tối thiểu 2/3 của 1 suất PL. Hàng 1 gồm Mẫn, Tú, Duy (3 người) → 1 suất PL = 360/3 = 120tr → ông Mẫn hưởng 2/3 × 120 = 80tr. Rút bù từ Tú và Duy theo tỷ lệ di chúc 288:72 = 4:1.",
+      "options": {
+        "A": "Đúng: Tú trích bù 80 × (288/360) = 64 triệu → phần còn lại của Tú = 288 − 64 = 224 triệu.",
+        "B": "Sai vì 64 triệu là số tiền Tú phải trích ra để bù cho ông Mẫn.",
+        "C": "Sai vì tính sai tỷ lệ trích bù.",
+        "D": "Sai vì không đúng công thức Điều 644."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 31"
+  },
+  {
+    "id": "sp1007_211_32",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông An, bà Bích có hai người con là Hoa và Hồng. Năm 2019 ông An đến chung sống với bà Lệ và có con chung là Kim. Ngày 3/4/2021 thì ông An qua đời. Biết rằng tài sản chung của An và Bích là 320 triệu, tài sản chung của An và Lệ là 180 triệu. Xác định di sản thừa kế mà ông An để lại sau khi mất?",
+    "options": {
+      "A": "205 triệu",
+      "B": "160 triệu",
+      "C": "500 triệu",
+      "D": "250 triệu"
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Tài sản chung vợ chồng An – Bích (320tr) chia đôi → phần ông An = 160tr. Tài sản chung hình thành trong thời gian sống chung An – Lệ (180tr) chia đôi theo nguyên tắc phần ngang nhau (nếu không chứng minh được công sức khác) → phần ông An = 90tr. Tổng di sản ông An = 160 + 90 = 250tr.",
+      "options": {
+        "A": "Sai: 205tr = 160 + 45 là do chia đôi 180tr hai lần (chỉ hợp lý nếu đề nói 180tr là TS chung An–Lệ rồi lại chia cho Bích, nhưng ở đây tài sản An–Lệ tách riêng với An–Bích).",
+        "B": "Sai vì bỏ sót phần tài sản chung của ông An với bà Lệ.",
+        "C": "Sai vì cộng toàn bộ tài sản chung chưa chia đôi.",
+        "D": "Đúng: 320/2 + 180/2 = 160 + 90 = 250 triệu đồng."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 32 (Lưu ý một số thầy cô chia 180/2=90 rồi chia tiếp với Bích ra 45 → 205tr nếu xác định là TS hình thành trong thời kỳ hôn nhân với Bích; MemBau đối chiếu thêm ghi chép lớp của giảng viên mình!)"
+  },
+  {
+    "id": "sp1007_211_33",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng X và Y có 2 người con chung là K và H. Anh K có vợ là M; anh H có vợ là U và có con là cháu O. Ông X lập di chúc định đoạt cho bà Y 90 triệu, cho anh K 60 triệu và cho H 60 triệu. Ngày 12/4/2020 anh H và ông X bị tai nạn tử vong tại chỗ. Tháng 2/2021 anh K qua đời, xác định di sản thừa kế của anh K? Biết rằng: tài sản chung X và Y là 600 triệu đồng; tài sản chung K và M là 200 triệu.",
+    "options": {
+      "A": "210 triệu",
+      "B": "100 triệu",
+      "C": "160 triệu",
+      "D": "180 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bước 1: Di sản ông X = 600/2 = 300tr. Di chúc hợp pháp cho Y (90tr), K (60tr); riêng H chết cùng thời điểm với X nên phần di chúc cho H (60tr) KHÔNG có hiệu lực → gộp vào phần chưa định đoạt (90tr) để chia theo PL = 150tr. Bước 2: Chia 150tr cho hàng 1 của X (Y, K, O thế vị H) → mỗi suất 50tr. Bước 3: K nhận từ X = 60 + 50 = 110tr. Di sản K = 200/2 (TS chung K–M) + 110 = 210tr.",
+      "options": {
+        "A": "Đúng: 100 (từ TS chung K–M) + 60 (di chúc X) + 50 (thừa kế PL của X) = 210 triệu.",
+        "B": "Sai vì bỏ sót phần di sản K thừa kế từ ông X.",
+        "C": "Sai vì bỏ sót 50 triệu K được chia theo pháp luật từ ông X.",
+        "D": "Sai vì tính sai phần thừa kế còn lại của ông X."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 33"
+  },
+  {
+    "id": "sp1007_211_34",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng X và Y có 2 người con chung là E và F. Anh E có vợ là N; anh F có vợ là M và có con là cháu O. Ông X lập di chúc định đoạt cho bà Y 90 triệu, cho anh E 60 triệu và cho F 60 triệu. Ngày 12/4/2020 anh F và ông X bị tai nạn tử vong tại chỗ. Tài sản chung X và Y là 600 triệu đồng, xác định những người thừa kế di sản của ông X theo di chúc?",
+    "options": {
+      "A": "Gồm: Y, E",
+      "B": "Gồm: Y, E, O (thế vị cho F)",
+      "C": "Gồm: Y, E, F",
+      "D": "Gồm: Y, E, M, N"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Anh F chết cùng thời điểm với ông X → phần di chúc dành cho F không có hiệu lực (điểm a K2 Đ.643 BLDS). Thừa kế thế vị (Đ.652) KHÔNG áp dụng cho di chúc!",
+      "options": {
+        "A": "Đúng: chỉ còn bà Y và anh E hưởng thừa kế THEO DI CHÚC.",
+        "B": "Sai vì thừa kế thế vị chỉ áp dụng khi chia theo pháp luật (không áp dụng cho phần di chúc).",
+        "C": "Sai vì anh F chết cùng thời điểm với ông X nên không còn quyền hưởng theo di chúc.",
+        "D": "Sai vì M và N (con dâu) không có tên trong di chúc."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 34"
+  },
+  {
+    "id": "sp1007_211_35",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Xuân bà Hằng có ba người con là: Minh, Tuấn, Việt (đều đã thành niên), biết rằng di sản của ông Xuân là 450 triệu. Ông Xuân có lập di chúc với nội dung cho Minh hưởng 360 triệu và cho Tuấn hưởng 90 triệu. Tháng 2/2021 ông Xuân qua đời, sau khi công bố di chúc thì Việt không đồng ý nên đã tiêu huỷ di chúc. Các bên xảy ra tranh chấp, xác định phần di sản mà anh Tuấn được hưởng?",
+    "options": {
+      "A": "70 triệu",
+      "B": "75 triệu",
+      "C": "15 triệu",
+      "D": "52,5 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Việt có hành vi tiêu hủy di chúc → thuộc diện KHÔNG được quyền hưởng di sản (điểm c K1 Đ.621 BLDS). Bà Hằng (vợ) không có phần trong di chúc → hưởng Đ.644. Hàng 1 còn 3 người (Hằng, Minh, Tuấn) → 1 suất PL = 450/3 = 150tr → bà Hằng hưởng 2/3 × 150 = 100tr. Trích bù theo tỷ lệ di chúc 360:90 = 4:1.",
+      "options": {
+        "A": "Đúng: Tuấn trích bù 100 × (90/450) = 20 triệu → Tuấn còn 90 − 20 = 70 triệu.",
+        "B": "Sai vì 75 triệu là cách tính khi vẫn đếm Việt vào suất chia theo pháp luật (sai Đ.621).",
+        "C": "Sai vì tính sai tỷ lệ trích bù.",
+        "D": "Sai vì không đúng quy tắc Điều 621 và Điều 644."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 35"
+  },
+  {
+    "id": "sp1007_211_36",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Kỳ và bà Lý có hai người con là Duyên và Duy, do bất đồng về cuộc sống nên họ ly thân. Năm 2016 ông Kỳ sống chung như vợ chồng với chị Mi và có một người con chung là Hoa. Ngày 5/5/2021, ông Kỳ qua đời không để lại di chúc. Biết rằng: tài sản chung ông Kỳ và bà Lý là 360 triệu; còn tài sản chung của ông Kỳ và chị Mi là 180 triệu. Hãy xác định di sản thừa kế của ông Kỳ?",
+    "options": {
+      "A": "225 triệu",
+      "B": "180 triệu",
+      "C": "270 triệu",
+      "D": "360 triệu"
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Tương tự Câu 32: TS chung Kỳ – Lý chia đôi được 180tr; TS chung Kỳ – Mi chia đôi được 90tr. Tổng di sản ông Kỳ = 180 + 90 = 270 triệu.",
+      "options": {
+        "A": "Sai vì chia đôi 180tr hai lần (225 = 180 + 45).",
+        "B": "Sai vì bỏ sót phần tài sản của ông Kỳ trong khối tài sản chung với chị Mi.",
+        "C": "Đúng: 360/2 + 180/2 = 180 + 90 = 270 triệu đồng.",
+        "D": "Sai vì lấy toàn bộ tài sản chung của Kỳ – Lý chưa chia đôi."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 36"
+  },
+  {
+    "id": "sp1007_211_37",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng ông Mỹ và bà Xuân có con là Yến (20 tuổi), do bất đồng về cuộc sống nên họ ly thân. Năm 2016, ông Mỹ sống chung với bà Hoa và có một người con chung là Vũ. Năm 2018, ông Mỹ bị tai nạn và trở thành người mất năng lực hành vi dân sự. Biết rằng di sản ông Mỹ là 300 triệu. Tháng 2/2021 ông Mỹ lập di chúc để lại toàn bộ di sản cho mẹ con Hoa, Vũ. Xác định phần di sản cháu Vũ được hưởng?",
+    "options": {
+      "A": "100 triệu",
+      "B": "150 triệu",
+      "C": "116,7 triệu",
+      "D": "233,3 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "BẪY CỰC HAY: Năm 2018 ông Mỹ đã mất NLHVDS → di chúc lập năm 2021 hoàn toàn VÔ HIỆU (Đ.630 BLDS)! Toàn bộ di sản 300tr chia theo pháp luật cho hàng 1 của ông Mỹ: bà Xuân (vợ hợp pháp, mới ly thân chưa ly hôn), Yến (con) và Vũ (con với bà Hoa).",
+      "options": {
+        "A": "Đúng: 300 / 3 = 100 triệu đồng (bà Hoa không phải vợ hợp pháp nên không hưởng).",
+        "B": "Sai vì chia theo di chúc vô hiệu (cho Hoa và Vũ mỗi người 150tr).",
+        "C": "Sai vì áp dụng nhầm Điều 644 trên một di chúc bị vô hiệu.",
+        "D": "Sai vì tính sai khi tưởng di chúc vẫn có hiệu lực."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 37"
+  },
+  {
+    "id": "sp1007_211_38",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Vợ chồng bà Thuỷ và ông Tài có tài sản chung là 540 triệu, họ có hai người con là Hạ và Thu (đều đã thành niên). Tháng 7/2020 bà Thuỷ bị tai nạn, trong lúc nguy kịch bà có lập di chúc miệng (hợp pháp) để lại cho ông Tài 45 triệu và phần còn lại Thuỷ cho em gái là My. Tháng 1/2021 bà Thuỷ qua đời, nếu có tranh chấp xác định phần di sản mà ông Tài được hưởng.",
+    "options": {
+      "A": "90 triệu",
+      "B": "60 triệu",
+      "C": "360 triệu",
+      "D": "270 triệu"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "BẪY Đ.629 BLDS: Di chúc miệng lập tháng 7/2020, đến tháng 1/2021 (sau ~6 tháng, QUÁ 03 tháng!) bà Thủy vẫn còn sống → di chúc miệng đương nhiên bị HỦY BỎ! Di sản bà Thủy = 540/2 = 270tr chia theo PL cho 3 người hàng 1 (Tài, Hạ, Thu).",
+      "options": {
+        "A": "Đúng: 270 / 3 = 90 triệu đồng.",
+        "B": "Sai vì tưởng di chúc miệng còn hiệu lực rồi tính Điều 644 (2/3 của 90tr = 60tr).",
+        "C": "Sai vì 360tr là 270tr TS riêng của ông Tài + 90tr thừa kế; đề hỏi phần di sản thừa kế.",
+        "D": "Sai vì 270tr là tổng di sản bà Thủy để lại."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 38"
+  },
+  {
+    "id": "sp1007_211_39",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Tháng 02/2021, Thu có cho Cúc mượn máy ảnh đi du lịch, tuy nhiên Cúc đã tự ý tặng máy ảnh này cho Bình và khẳng định do Cúc tự mua để làm quà. Thu phát hiện Bình đang sử dụng máy ảnh của mình nên yêu cầu Bình hoàn trả. Chị Thu có quyền đòi lại máy ảnh từ Bình vì việc chiếm hữu máy ảnh là ngay tình nhưng không có căn cứ pháp luật; việc chiếm hữu máy ảnh thông qua:",
+    "options": {
+      "A": "hợp đồng không có đền bù.",
+      "B": "hợp đồng có đền bù.",
+      "C": "hợp đồng không có đền bù và máy ảnh rời ngoài ý chí của chị Thu.",
+      "D": "hợp đồng có đền bù và máy ảnh rời ngoài ý chí của chị Thu."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng Điều 167 BLDS 2015: máy ảnh là động sản không phải đăng ký. Thu cho Cúc mượn (rời THEO ý chí của Thu), nhưng Cúc TẶNG cho Bình (hợp đồng KHÔNG có đền bù) → Thu VẪN được quyền đòi lại!",
+      "options": {
+        "A": "Đúng: hợp đồng tặng cho là hợp đồng không có đền bù; theo Đ.167, đã là HĐ không có đền bù thì chủ được đòi lại không cần xét yếu tố rời ngoài/theo ý chí.",
+        "B": "Sai vì tặng cho là hợp đồng không có đền bù, không phải có đền bù.",
+        "C": "Sai vì Thu tự cho Cúc mượn nên máy ảnh rời THEO ý chí của Thu (không phải ngoài ý chí).",
+        "D": "Sai cả hai vế (tặng cho không có đền bù và rời theo ý chí)."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 39"
+  },
+  {
+    "id": "sp1007_211_40",
+    "source": "Đề thi thật SP1007 HK211 Ca 3",
+    "sources": [
+      "Đề thi thật SP1007 HK211 Ca 3"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông Tín gửi xe máy tại cổng trường học và bị Nga lấy trộm. Nga đã đem bán xe máy cho chị Diệu với giá 3 triệu. Một tháng sau, ông Tín phát hiện chị Diệu đang điều khiển xe máy của mình. Tranh chấp xảy ra, ông Tín có quyền đòi lại tài sản không?",
+    "options": {
+      "A": "Có, vì Diệu chiếm hữu xe không có căn cứ pháp luật và không ngay tình",
+      "B": "Có, vì Diệu chiếm hữu xe ngay tình nhưng không có căn cứ pháp luật; xe bị mất cắp",
+      "C": "Không, vì Diệu chiếm hữu xe không có căn cứ pháp luật nhưng ngay tình",
+      "D": "Phải xem xét việc Diệu có biết xe máy này của Nga hay không"
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Xe máy là tài sản phải đăng ký quyền sở hữu; Nga trộm xe đem bán không có giấy tờ chủ sở hữu hợp pháp với giá rẻ bất thường (3 triệu đồng) → chị Diệu biết hoặc PHẢI BIẾT Nga không có quyền bán (chiếm hữu không ngay tình, Đ.181 BLDS) → Ông Tín được quyền đòi lại theo Đ.166 BLDS.",
+      "options": {
+        "A": "Đúng: giá chỉ 3 triệu và không sang tên hợp pháp đối với xe máy (tài sản phải đăng ký) khiến Diệu thuộc trường hợp 'phải biết' (không ngay tình).",
+        "B": "Sai vì việc mua xe máy trộm giá 3 triệu không giấy tờ không được coi là chiếm hữu ngay tình (đồng thời xe máy áp dụng Đ.168, không phải lý do mất cắp Đ.167).",
+        "C": "Sai vì ông Tín chắc chắn có quyền đòi lại xe máy của mình.",
+        "D": "Sai vì với dữ kiện mua xe máy giá 3 triệu từ người trộm đã đủ xác định Diệu phải biết."
+      }
+    },
+    "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 40"
   }
 ]
