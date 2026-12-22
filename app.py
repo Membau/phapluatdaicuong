@@ -112,20 +112,24 @@ def inject_css() -> None:
         """
         <style>
         /* Anti-pull-to-refresh on iPhone 15 Safari / Chrome */
-        html, body, .stApp,
+        html, body {
+            overscroll-behavior-y: none !important;
+            overscroll-behavior: none !important;
+            overflow-x: clip;
+        }
+        .stApp,
         [data-testid="stAppViewContainer"],
         [data-testid="stMain"],
         [data-testid="stMainBlockContainer"] {
             overscroll-behavior-y: none !important;
             overscroll-behavior: none !important;
             -webkit-overflow-scrolling: touch;
-            overflow-x: hidden;
         }
         body {
             touch-action: pan-y;
         }
         .block-container {
-            padding-top: 1.1rem;
+            padding-top: 4.5rem !important;
             padding-bottom: 4.5rem;
             max-width: 960px;
         }
@@ -299,7 +303,7 @@ def inject_css() -> None:
         /* Mobile (iPhone 15: 393px width) */
         @media (max-width: 768px) {
             .block-container {
-                padding-top: 0.7rem !important;
+                padding-top: 4rem !important;
                 padding-left: 0.75rem !important;
                 padding-right: 0.75rem !important;
                 padding-bottom: 5rem !important;
