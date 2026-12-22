@@ -10,7 +10,8 @@ import progress_store as ps
 
 def main() -> None:
     all_qs = json.loads((ROOT / "data" / "questions.json").read_text(encoding="utf-8"))
-    assert len(all_qs) == 708
+    total = len(all_qs)
+    assert total >= 600, f"Unexpectedly few questions: {total}"
 
     # Case 1: Empty progress
     empty = ps.default_progress()
@@ -59,7 +60,7 @@ def main() -> None:
     assert dec350 is not None and len(dec350["answers"]) == 350
     print(f"[OK] 350-answer token len={len(tok350)}")
 
-    # Case 4: All 708 answers + 100 bookmarks (worst case URL size)
+    # Case 4: All answers + 100 bookmarks (worst case URL size)
     pall = ps.default_progress()
     for i, q in enumerate(all_qs):
         opts = list(q["options"].keys())
@@ -70,18 +71,18 @@ def main() -> None:
             "attempts": 1,
             "timestamp": "2026-12-22T20:00:00",
         }
-    pall["bookmarks"] = [q["id"] for q in all_qs[::7]][:100]
+    pall["bookmarks"] = [q["id"] for q in all_qs[::6]][:100]
     tok_all = ps.encode_state(pall, all_qs)
     dec_all = ps.decode_state(tok_all, all_qs)
     assert dec_all is not None
-    assert len(dec_all["answers"]) == 708
+    assert len(dec_all["answers"]) == total
     assert len(dec_all["bookmarks"]) == 100
     assert all(
         dec_all["answers"][q["id"]]["selected"] == pall["answers"][q["id"]]["selected"]
         for q in all_qs
     )
     assert len(tok_all) < 700, f"Token too long: {len(tok_all)}"
-    print(f"[OK] Full 708-answer + 100-bookmark token len={len(tok_all)} (<700)")
+    print(f"[OK] Full {total}-answer + 100-bookmark token len={len(tok_all)} (<700)")
 
     # Case 5: Corrupted tokens
     for bad in ["", None, "garbage", "v2.abc.def", "v1.!!!.???", "v1.abc"]:
@@ -90,7 +91,7 @@ def main() -> None:
 
     # Case 6: Merge progress
     merged = ps.merge_progress(p40, dec_all)
-    assert len(merged["answers"]) == 708
+    assert len(merged["answers"]) == total
     assert len(merged["bookmarks"]) >= 100
     print("[OK] Merge progress passed")
 

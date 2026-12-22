@@ -16,8 +16,8 @@ DATA_DIR = BASE_DIR / "data"
 QUESTIONS_PATH = DATA_DIR / "questions.json"
 EXAMS_PATH = DATA_DIR / "exams_40.json"
 
-MODE_EXAMS = "📝 18 Đề 40 câu"
-MODE_PRACTICE = "📖 Luyện tập 708 câu"
+MODE_EXAMS = "📝 Bộ đề 40 câu"
+MODE_PRACTICE = "📖 Luyện tập"
 MODE_MOCK = "🎯 Thi thử ngẫu nhiên"
 ALL_MODES = [MODE_EXAMS, MODE_PRACTICE, MODE_MOCK]
 
@@ -526,7 +526,7 @@ def render_sidebar(all_qs: list[dict], progress: dict, active_mode: str) -> list
         filtered = all_qs
         if active_mode == MODE_PRACTICE:
             st.divider()
-            st.subheader("🔎 Bộ lọc 708 câu")
+            st.subheader(f"🔎 Bộ lọc {len(all_qs)} câu")
             sources = ["Tất cả"] + sorted({q["source"] for q in all_qs})
             topics = ["Tất cả"] + sorted({q.get("topic", "Khác") for q in all_qs})
             sel_source = st.selectbox("Bộ đề gốc", sources, key="flt_source")
@@ -642,10 +642,10 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
     bookmarks = set(progress["bookmarks"])
     active_exam_num = st.session_state.get("active_exam_num")
 
-    # Overview Grid of 18 Exams
+    # Overview Grid of Exams
     if active_exam_num is None:
-        st.markdown("## 📝 Bộ 18 Đề Thi 40 Câu")
-        st.caption("Mỗi đề gồm 40 câu phân bổ đều các chuyên đề (bao phủ trọn 708 câu duy nhất).")
+        st.markdown(f"## 📝 Bộ {len(exams)} Đề Thi 40 Câu")
+        st.caption(f"Mỗi đề gồm 40 câu phân bổ đều các chuyên đề (bao phủ trọn {len(all_qs)} câu hiện hành).")
 
         done_exams = 0
         for ex in exams:
@@ -710,7 +710,7 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
 
     hdr1, hdr2 = st.columns([1.2, 2.8])
     with hdr1:
-        if st.button("⬅ Danh sách 18 đề", use_container_width=True):
+        if st.button("⬅ Danh sách bộ đề", use_container_width=True):
             st.session_state["active_exam_num"] = None
             st.rerun()
     with hdr2:
@@ -904,10 +904,10 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
 
 
 # ---------------------------------------------------------------------------
-# Mode 2: Practice All 708 Questions with Filters
+# Mode 2: Practice All Questions with Filters
 # ---------------------------------------------------------------------------
 def render_practice_mode(all_qs: list[dict], filtered: list[dict], progress: dict) -> None:
-    st.markdown("## 📖 Luyện tập 708 câu")
+    st.markdown(f"## 📖 Luyện tập {len(all_qs)} câu")
     if not filtered:
         st.info("Không có câu hỏi nào khớp với bộ lọc hiện tại. MemBau thử mở thanh bên trái đổi bộ lọc nhé!")
         return

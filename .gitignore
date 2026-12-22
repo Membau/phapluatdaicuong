@@ -9,6 +9,7 @@ data/explanations/
 data/manual_*.json
 data/parse_700_issues.txt
 data/missing_ids.json
+data/removed_outdated.json
 
 # Python / virtualenv / secrets
 __pycache__/

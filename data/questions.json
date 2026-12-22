@@ -56,62 +56,6 @@
     "note": "Lưu ý: Theo giáo trình Lý luận Nhà nước và Pháp luật chuẩn, mọi kiểu nhà nước đều có tính giai cấp (đều là công cụ của giai cấp thống trị), nhưng bản chất cụ thể của nhà nước (bảo vệ lợi ích của giai cấp nào) lại thay đổi qua các kiểu nhà nước khác nhau (phương án A gần với cách diễn đạt chuẩn hơn, tuy nhiên bộ đề gốc quy định đáp án B)."
   },
   {
-    "id": "q_0003",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Thành phố nào sau đây không phải là thành phố trực thuộc trung ương:",
-    "options": {
-      "A": "Thành phố Huế",
-      "B": "Thành phố Cần Thơ",
-      "C": "Thành phố Đà Nẵng",
-      "D": "Thành phố Hải Phòng"
-    },
-    "correct": "A",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Đơn vị hành chính cấp tỉnh của Việt Nam gồm tỉnh và thành phố trực thuộc Trung ương; trước năm 2025, Huế là thành phố thuộc tỉnh, còn từ 01/01/2025 Thành phố Huế đã chính thức là thành phố trực thuộc Trung ương.",
-      "options": {
-        "A": "Đúng vì tại thời điểm biên soạn bộ đề gốc, Thành phố Huế là thành phố thuộc tỉnh Thừa Thiên Huế, chưa phải thành phố trực thuộc Trung ương.",
-        "B": "Sai vì Thành phố Cần Thơ là thành phố trực thuộc Trung ương (được tách và nâng cấp từ năm 2004).",
-        "C": "Sai vì Thành phố Đà Nẵng là thành phố trực thuộc Trung ương (từ năm 1997).",
-        "D": "Sai vì Thành phố Hải Phòng là một trong các thành phố trực thuộc Trung ương lâu đời của Việt Nam."
-      }
-    },
-    "note": "Lưu ý cập nhật pháp luật: Từ ngày 01/01/2025, Thành phố Huế đã trở thành thành phố trực thuộc Trung ương theo Nghị quyết số 175/2024/QH15 của Quốc hội; đáp án A chỉ đúng tại thời điểm biên soạn bộ đề gốc (trước đây Huế là thành phố thuộc tỉnh Thừa Thiên Huế)."
-  },
-  {
-    "id": "q_0004",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Câu nào sau đây đúng với quy định được ghi trong Điều 15 Hiến pháp Việt Nam 1992, đã được sửa đổi, bổ sung:",
-    "options": {
-      "A": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường có sự quản lý của nhà nước theo định hướng XHCN…”.",
-      "B": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường định hướng XHCN…”.",
-      "C": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường tự do cạnh tranh theo định hướng XHCN…”.",
-      "D": "“…Nhà nước thực hiện nhất quán chính sách phát triển nền kinh tế thị trường kết hợp với kế hoạch phát triển kinh tế của nhà nước theo định hướng XHCN…”."
-    },
-    "correct": "A",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Điều 15 Hiến pháp năm 1992 xác lập mô hình phát triển kinh tế nhiều thành phần vận hành theo cơ chế thị trường có sự quản lý của Nhà nước theo định hướng xã hội chủ nghĩa.",
-      "options": {
-        "A": "Đúng vì theo đáp án gốc của bộ đề trích dẫn nội dung Điều 15 Hiến pháp 1992 (liên hệ nguyên văn bản 1992 về cơ chế thị trường có sự quản lý của Nhà nước theo định hướng xã hội chủ nghĩa).",
-        "B": "Sai vì theo đáp án gốc của bộ đề, cụm từ này lược bỏ yếu tố 'có sự quản lý của nhà nước' vốn được nhấn mạnh trong giai đoạn đầu chuyển đổi của Hiến pháp 1992.",
-        "C": "Sai vì Hiến pháp Việt Nam không sử dụng khái niệm nền kinh tế thị trường 'tự do cạnh tranh' theo hướng tự phát hoàn toàn.",
-        "D": "Sai vì văn bản Hiến pháp không diễn đạt là 'kết hợp với kế hoạch phát triển kinh tế của nhà nước' trong câu chữ của Điều 15."
-      }
-    },
-    "note": "Hiến pháp 1992 (sửa đổi, bổ sung năm 2001) đã hết hiệu lực và được thay thế bởi Hiến pháp năm 2013 (tại Điều 51 Hiến pháp 2013 quy định nền kinh tế Việt Nam là nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế)."
-  },
-  {
     "id": "q_0005",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -138,34 +82,6 @@
       }
     },
     "note": "Lưu ý quan trọng: Bộ đề gốc chọn D, nhưng theo học thuyết Mác – Lênin chuẩn chỉ phương án B là đúng; phương án A sai vì xã hội cộng sản nguyên thủy không có nhà nước, và phương án C phản ánh thuyết khế ước xã hội chứ không phải quan điểm Mác – Lênin."
-  },
-  {
-    "id": "q_0006",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Số lượng tỉnh, thành phố trực thuộc trung ương hiện nay của nước CHXHCN Việt Nam là:",
-    "options": {
-      "A": "62",
-      "B": "63",
-      "C": "64",
-      "D": "65"
-    },
-    "correct": "B",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Cơ cấu đơn vị hành chính cấp tỉnh của nước CHXHCN Việt Nam gồm các tỉnh và thành phố trực thuộc Trung ương; trong giai đoạn từ năm 2008 đến trước đợt sắp xếp năm 2025, con số này là 63.",
-      "options": {
-        "A": "Sai vì con số 62 không đúng với số lượng đơn vị hành chính cấp tỉnh của Việt Nam sau khi tách một số tỉnh (như Đắk Nông, Điện Biên, Hậu Giang) và hợp nhất Hà Tây vào Hà Nội.",
-        "B": "Đúng vì theo đáp án gốc của bộ đề (trước đợt sắp xếp đơn vị hành chính năm 2025), nước CHXHCN Việt Nam có 63 tỉnh và thành phố trực thuộc Trung ương.",
-        "C": "Sai vì 64 là số tỉnh, thành phố trực thuộc Trung ương trước ngày 01/08/2008 (trước khi tỉnh Hà Tây sáp nhập vào thành phố Hà Nội).",
-        "D": "Sai vì Việt Nam chưa từng có 65 tỉnh, thành phố trực thuộc Trung ương cùng một thời điểm."
-      }
-    },
-    "note": "Đáp án 63 tỉnh, thành phố trực thuộc Trung ương đúng tại thời điểm biên soạn bộ đề gốc (tính đến trước khi thực hiện chủ trương sắp xếp, sáp nhập đơn vị hành chính cấp tỉnh năm 2025)."
   },
   {
     "id": "q_0007",
@@ -222,34 +138,6 @@
       }
     },
     "note": "Lưu ý: Theo giáo trình Lý luận Nhà nước và Pháp luật, mọi kiểu nhà nước đều có cả tính giai cấp và tính xã hội ở những mức độ nhất định (để duy trì trật tự chung của xã hội); tuy nhiên bộ đề gốc chọn A để nhấn mạnh tính xã hội rộng rãi là đặc trưng nổi bật của Nhà nước XHCN."
-  },
-  {
-    "id": "q_0009",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, Thủ tướng Chính phủ Nước CHXHCN Việt Nam:",
-    "options": {
-      "A": "Do nhân dân bầu",
-      "B": "Do Quốc hội bầu theo sự giới thiệu của Chủ tịch nước",
-      "C": "Do Chủ tịch nước giới thiệu",
-      "D": "Do Chính phủ bầu"
-    },
-    "correct": "B",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Theo cơ chế tổ chức bộ máy nhà nước Việt Nam tại Hiến pháp 1992 và Hiến pháp 2013, Thủ tướng Chính phủ do Quốc hội bầu theo đề nghị của Chủ tịch nước.",
-      "options": {
-        "A": "Sai vì cử tri trực tiếp bầu đại biểu Quốc hội chứ không trực tiếp bầu Thủ tướng Chính phủ.",
-        "B": "Đúng vì theo quy định của Hiến pháp 1992 (cũng như Hiến pháp 2013), Thủ tướng Chính phủ do Quốc hội bầu trong số các đại biểu Quốc hội theo sự giới thiệu (đề nghị) của Chủ tịch nước.",
-        "C": "Sai vì Chủ tịch nước chỉ có quyền giới thiệu (đề nghị) để Quốc hội xem xét bầu, không tự mình bổ nhiệm Thủ tướng Chính phủ.",
-        "D": "Sai vì Chính phủ là cơ quan hành chính nhà nước cao nhất do Quốc hội thành lập, không có thẩm quyền bầu ra Thủ tướng Chính phủ."
-      }
-    },
-    "note": "Hiến pháp 1992 đã được thay thế bởi Hiến pháp 2013, nhưng quy định Quốc hội bầu Thủ tướng Chính phủ theo đề nghị của Chủ tịch nước vẫn được giữ nguyên (tại Điều 70 và Điều 98 Hiến pháp 2013)."
   },
   {
     "id": "q_0010",
@@ -532,34 +420,6 @@
     "note": ""
   },
   {
-    "id": "q_0020",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Tên gọi nào không phải là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "Bộ thủy lợi",
-      "B": "Bộ viễn thông",
-      "C": "Cả A và B đều đúng",
-      "D": "Cả A và B đều sai"
-    },
-    "correct": "C",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Trong cơ cấu tổ chức Chính phủ Việt Nam hiện nay không có Bộ Thủy lợi và Bộ Viễn thông (các chức năng này được giao cho các bộ quản lý đa ngành, đa lĩnh vực).",
-      "options": {
-        "A": "Sai vì tuy 'Bộ Thủy lợi' không phải là tên Bộ hiện nay, nhưng phương án này bỏ sót 'Bộ Viễn thông'.",
-        "B": "Sai vì tuy 'Bộ Viễn thông' không phải là tên Bộ hiện nay, nhưng phương án này bỏ sót 'Bộ Thủy lợi'.",
-        "C": "Đúng vì trong cơ cấu tổ chức Chính phủ nước CHXHCN Việt Nam hiện nay không tồn tại tên gọi 'Bộ Thủy lợi' và 'Bộ Viễn thông'.",
-        "D": "Sai vì cả hai tên gọi ở A và B đều không phải tên Bộ hiện hành trong bộ máy hành chính nhà nước Việt Nam."
-      }
-    },
-    "note": "Lưu ý: Các tên gọi này đều không còn trong cơ cấu các Bộ của Chính phủ Việt Nam hiện nay (lĩnh vực thủy lợi trước thuộc Bộ NN&PTNT, viễn thông thuộc Bộ TT&TT; và từ năm 2025 cơ cấu các Bộ tiếp tục được tinh gọn hợp nhất)."
-  },
-  {
     "id": "q_0021",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -672,90 +532,6 @@
     "note": "Lưu ý lỗi định dạng/OCR từ bộ đề gốc: Phần cuối câu hỏi bị tách nhầm vào phương án C, còn nội dung phương án C gốc ('Nhà nước, giai cấp thống trị') bị dồn sang đầu phương án D trước chữ 'D. Chính phủ'. Bộ đề gốc ấn định đáp án là D. (Về nội dung gốc trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen dùng từ 'các ông' để chỉ giai cấp tư sản / giai cấp thống trị)."
   },
   {
-    "id": "q_0025",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, thì:",
-    "options": {
-      "A": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đối với đất đai; Đất đai thuộc sở hữu toàn dân",
-      "B": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đối với đất đai; Đất đai thuộc sở hữu tư nhân",
-      "C": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác vừa có quyền sử dụng, vừa có quyền sở hữu đối với đất đai; Đất đai thuộc sở hữu tư nhân",
-      "D": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác vừa có quyền sử dụng, vừa có quyền sở hữu đối với đất đai; Đất đai thuộc sở hữu toàn dân"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp 1992 (và tiếp tục được giữ nguyên trong Hiến pháp 2013), đất đai thuộc sở hữu toàn dân do Nhà nước thống nhất quản lý; các chủ thể chỉ có quyền sử dụng đất.",
-      "options": {
-        "A": "Đúng vì theo Điều 17 và Điều 18 Hiến pháp 1992, đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý; cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ được giao hoặc cho thuê quyền sử dụng đất.",
-        "B": "Sai vì pháp luật Việt Nam theo Hiến pháp 1992 không công nhận chế độ sở hữu tư nhân đối với đất đai.",
-        "C": "Sai vì cả hai vế đều sai: đất đai không thuộc sở hữu tư nhân và người sử dụng đất không có quyền sở hữu đối với đất đai.",
-        "D": "Sai vì cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đất chứ không có quyền sở hữu đối với đất đai."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định đất đai thuộc sở hữu toàn dân và tổ chức, cá nhân chỉ có quyền sử dụng đất theo Điều 17, 18 Hiến pháp 1992 tiếp tục được kế thừa tại Điều 53 và Điều 54 Hiến pháp 2013."
-  },
-  {
-    "id": "q_0026",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Luật quốc tịch Việt Nam 1998, công dân Việt Nam có:",
-    "options": {
-      "A": "1 quốc tịch",
-      "B": "2 quốc tịch",
-      "C": "3 quốc tịch",
-      "D": "Nhiều quốc tịch"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 3 Luật Quốc tịch Việt Nam năm 1998, Nhà nước Việt Nam chỉ công nhận công dân Việt Nam có một quốc tịch là quốc tịch Việt Nam.",
-      "options": {
-        "A": "Đúng vì Điều 3 Luật Quốc tịch Việt Nam năm 1998 quy định Nhà nước CHXHCN Việt Nam chỉ công nhận công dân Việt Nam có một quốc tịch là quốc tịch Việt Nam.",
-        "B": "Sai vì Luật Quốc tịch Việt Nam năm 1998 áp dụng nguyên tắc một quốc tịch, không thừa nhận công dân Việt Nam có 2 quốc tịch.",
-        "C": "Sai vì pháp luật quốc tịch Việt Nam năm 1998 chỉ công nhận 1 quốc tịch duy nhất là quốc tịch Việt Nam.",
-        "D": "Sai vì nguyên tắc chung của Luật Quốc tịch Việt Nam 1998 là nguyên tắc một quốc tịch, không cho phép công dân có nhiều quốc tịch."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Luật Quốc tịch Việt Nam 1998 đã hết hiệu lực và được thay thế bởi Luật Quốc tịch Việt Nam 2008 (sửa đổi, bổ sung năm 2014), trong đó Điều 4 vẫn khẳng định nguyên tắc một quốc tịch là quốc tịch Việt Nam (trừ trường hợp Luật này có quy định khác)."
-  },
-  {
-    "id": "q_0027",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, cơ quan duy nhất có quyền lập hiến và lập pháp:",
-    "options": {
-      "A": "Chủ tịch nước",
-      "B": "Quốc hội",
-      "C": "Chính phủ",
-      "D": "Tòa án nhân dân và viện kiểm sát nhân dân"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (Điều 83), Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp trong bộ máy nhà nước Việt Nam.",
-      "options": {
-        "A": "Sai vì Chủ tịch nước là người đứng đầu Nhà nước, có quyền công bố Hiến pháp, luật, pháp lệnh nhưng không có quyền lập hiến và lập pháp.",
-        "B": "Đúng vì theo Điều 83 Hiến pháp năm 1992, Quốc hội là cơ quan quyền lực nhà nước cao nhất và là cơ quan duy nhất có quyền lập hiến và lập pháp.",
-        "C": "Sai vì Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp chứ không có quyền lập hiến, lập pháp.",
-        "D": "Sai vì Tòa án nhân dân thực hiện quyền xét xử (tư pháp) và Viện kiểm sát nhân dân thực hành quyền công tố, kiểm sát hoạt động tư pháp, không có quyền lập hiến và lập pháp."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiến pháp 1992 đã được thay thế bởi Hiến pháp 2013; tại Điều 69 Hiến pháp 2013 tiếp tục quy định Quốc hội thực hiện quyền lập hiến, quyền lập pháp."
-  },
-  {
     "id": "q_0028",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -782,118 +558,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
-  },
-  {
-    "id": "q_0029",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Nếu không có kỳ họp bất thường, theo quy định của Hiến pháp Việt Nam 1992, mỗi năm Quốc hội Việt Nam triệu tập mấy kỳ họp:",
-    "options": {
-      "A": "1 kỳ",
-      "B": "2 kỳ",
-      "C": "3 kỳ",
-      "D": "Không có quy định phải triệu tập mấy kỳ họp"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 86 Hiến pháp 1992, nếu không tính kỳ họp bất thường, Quốc hội họp thường lệ mỗi năm 2 kỳ do Ủy ban thường vụ Quốc hội triệu tập.",
-      "options": {
-        "A": "Sai vì theo Điều 86 Hiến pháp 1992, Quốc hội họp thường lệ nhiều hơn 1 kỳ mỗi năm.",
-        "B": "Đúng vì Điều 86 Hiến pháp 1992 (sửa đổi, bổ sung năm 2001) quy định Quốc hội họp mỗi năm hai kỳ do Ủy ban thường vụ Quốc hội triệu tập.",
-        "C": "Sai vì Quốc hội chỉ họp thường lệ 2 kỳ mỗi năm; kỳ họp thứ 3 nếu có chỉ là kỳ họp bất thường.",
-        "D": "Sai vì Hiến pháp 1992 quy định cụ thể số kỳ họp thường lệ hằng năm của Quốc hội là 2 kỳ."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định họp 2 kỳ/năm này vẫn được giữ nguyên tại Điều 83 Hiến pháp 2013."
-  },
-  {
-    "id": "q_0030",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Số cơ quan trực thuộc chính phủ của bộ máy Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "8 cơ quan trực thuộc chính phủ",
-      "B": "9 cơ quan trực thuộc chính phủ",
-      "C": "10 cơ quan trực thuộc chính phủ",
-      "D": "11 cơ quan trực thuộc chính phủ"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo cơ cấu Chính phủ tại thời điểm biên soạn bộ câu hỏi (Nghị định 36/2012/NĐ-CP đến Nghị định 39/2022/NĐ-CP), có 8 cơ quan thuộc Chính phủ; sau tinh gọn bộ máy năm 2025 còn 5 cơ quan thuộc Chính phủ.",
-      "options": {
-        "A": "Đúng vì theo cơ cấu tổ chức Chính phủ ở giai đoạn biên soạn bộ đề (Nghị định 36/2012/NĐ-CP, 123/2016/NĐ-CP, 39/2022/NĐ-CP), Chính phủ có 8 cơ quan thuộc Chính phủ (như BHXH Việt Nam, TTXVN, VOV, VTV, Ban Quản lý Lăng Chủ tịch Hồ Chí Minh, hai Viện Hàn lâm...).",
-        "B": "Sai vì chỉ ở giai đoạn từ cuối năm 2018 đến trước khi sắp xếp lại năm 2022 mới có 9 cơ quan thuộc Chính phủ khi thành lập thêm Ủy ban Quản lý vốn nhà nước tại doanh nghiệp, không phải đáp án chuẩn của bộ đề gốc.",
-        "C": "Sai vì số cơ quan thuộc Chính phủ trong bộ máy nhà nước không phải là 10.",
-        "D": "Sai vì số cơ quan thuộc Chính phủ không phải là 11 (con số này dễ nhầm với số bộ và cơ quan ngang bộ trong một số giai đoạn cải cách)."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Theo các nghị định cơ cấu Chính phủ thời điểm biên soạn bộ đề (NĐ 178/2007, NĐ 36/2012, NĐ 123/2016, NĐ 39/2022) có 8 cơ quan thuộc Chính phủ; lưu ý từ năm 2025 sau sắp xếp tinh gọn bộ máy theo Nghị quyết 176/2025/QH15, số cơ quan thuộc Chính phủ giảm xuống còn 5 cơ quan."
-  },
-  {
-    "id": "q_0031",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, có mấy cấp xét xử:",
-    "options": {
-      "A": "2 cấp",
-      "B": "3 cấp",
-      "C": "4 cấp",
-      "D": "5 cấp"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tòa án nhân dân Việt Nam thực hiện chế độ hai cấp xét xử gồm sơ thẩm và phúc thẩm; giám đốc thẩm và tái thẩm là thủ tục đặc biệt xét lại bản án đã có hiệu lực pháp luật.",
-      "options": {
-        "A": "Đúng vì theo Hiến pháp 1992 và Luật Tổ chức Tòa án nhân dân, hệ thống tòa án Việt Nam thực hiện chế độ hai cấp xét xử là xét xử sơ thẩm và xét xử phúc thẩm.",
-        "B": "Sai vì 3 cấp là số cấp Tòa án nhân dân trước đây (Tối cao, cấp tỉnh, cấp huyện), còn giám đốc thẩm và tái thẩm là thủ tục xét lại bản án đã có hiệu lực pháp luật chứ không phải cấp xét xử.",
-        "C": "Sai vì không có chế độ 4 cấp xét xử; đây là sự nhầm lẫn với 4 cấp Tòa án nhân dân theo Luật Tổ chức TAND 2014 (thêm TAND cấp cao).",
-        "D": "Sai vì pháp luật tố tụng và Hiến pháp Việt Nam không quy định 5 cấp xét xử."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Nguyên tắc hai cấp xét xử tiếp tục được khẳng định trong Luật Tổ chức Tòa án nhân dân 2014 và 2024."
-  },
-  {
-    "id": "q_0032",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Cơ quan nào là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "Thanh tra chính phủ",
-      "B": "Bảo hiểm xã hội Việt Nam",
-      "C": "Ngân hàng nhà nước",
-      "D": "Cả A và C"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam là hai trong số các cơ quan ngang bộ của Chính phủ nước CHXHCN Việt Nam.",
-      "options": {
-        "A": "Sai vì phương án này chưa đầy đủ, bỏ sót Ngân hàng Nhà nước Việt Nam cũng là cơ quan ngang bộ.",
-        "B": "Sai vì Bảo hiểm xã hội Việt Nam là cơ quan thuộc Chính phủ (từ năm 2025 là đơn vị đặc thù thuộc Bộ Tài chính), không phải cơ quan ngang bộ.",
-        "C": "Sai vì phương án này chưa đầy đủ, bỏ sót Thanh tra Chính phủ cũng là cơ quan ngang bộ.",
-        "D": "Đúng vì cả Thanh tra Chính phủ (A) và Ngân hàng Nhà nước Việt Nam (C) đều là cơ quan ngang bộ trong cơ cấu tổ chức của Chính phủ, còn Bảo hiểm xã hội Việt Nam (B) không phải cơ quan ngang bộ."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Từ năm 2025 sau sắp xếp bộ máy, Bảo hiểm xã hội Việt Nam chuyển thành đơn vị đặc thù thuộc Bộ Tài chính, còn Thanh tra Chính phủ và Ngân hàng Nhà nước Việt Nam vẫn là cơ quan ngang bộ."
   },
   {
     "id": "q_0033",
@@ -1008,90 +672,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0037",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Khẳng định nào là đúng:",
-    "options": {
-      "A": "Mọi thị xã là nơi đặt trung tâm hành chính của tỉnh",
-      "B": "Mọi thị trấn là nơi đặt trung tâm hành chính của huyện",
-      "C": "Cả A và B đều đúng",
-      "D": "Cả A và B đều sai"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Không phải mọi thị xã đều là trung tâm hành chính của tỉnh và không phải mọi thị trấn đều là trung tâm hành chính của huyện, nên cả hai khẳng định đều sai.",
-      "options": {
-        "A": "Sai vì một tỉnh có thể có nhiều thị xã hoặc đặt trung tâm hành chính tại thành phố thuộc tỉnh, nên không phải mọi thị xã đều là nơi đặt trung tâm hành chính của tỉnh.",
-        "B": "Sai vì một huyện có thể có nhiều thị trấn (thị trấn huyện lỵ và các thị trấn khác), nên không phải mọi thị trấn đều là nơi đặt trung tâm hành chính của huyện.",
-        "C": "Sai vì cả khẳng định A và khẳng định B đều không đúng thực tế tổ chức đơn vị hành chính.",
-        "D": "Đúng vì cả A và B đều sai: trung tâm hành chính của tỉnh thường đặt tại thành phố tỉnh lỵ (không phải mọi thị xã), và không phải mọi thị trấn đều là trung tâm hành chính của huyện."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý từ năm 2025, tổ chức chính quyền địa phương được sắp xếp theo mô hình 2 cấp (bỏ đơn vị hành chính cấp huyện), nhưng cả A và B đều sai trong mọi giai đoạn."
-  },
-  {
-    "id": "q_0038",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, Chủ tịch nước Nước CHXHCN Việt Nam:",
-    "options": {
-      "A": "Do nhân dân bầu ra",
-      "B": "Do Quốc hội bầu ra",
-      "C": "Do nhân dân bầu và Quốc hội phê chuẩn",
-      "D": "Được kế vị"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 102 Hiến pháp 1992 (cũng như Điều 87 Hiến pháp 2013), Chủ tịch nước nước CHXHCN Việt Nam do Quốc hội bầu trong số đại biểu Quốc hội.",
-      "options": {
-        "A": "Sai vì nhân dân chỉ trực tiếp bầu đại biểu Quốc hội, không trực tiếp bầu Chủ tịch nước.",
-        "B": "Đúng vì theo Điều 102 Hiến pháp 1992, Chủ tịch nước do Quốc hội bầu trong số đại biểu Quốc hội.",
-        "C": "Sai vì Chủ tịch nước không do nhân dân trực tiếp bầu ra.",
-        "D": "Sai vì Việt Nam theo chính thể cộng hòa dân chủ nhân dân, nguyên thủ quốc gia được bầu ra chứ không theo chế độ thế tập, kế vị."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định này tiếp tục được giữ nguyên tại Điều 87 Hiến pháp 2013."
-  },
-  {
-    "id": "q_0039",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, cơ quan nào sau đây có quyền lập hiến và lập pháp:",
-    "options": {
-      "A": "Chủ tịch nước",
-      "B": "Quốc hội",
-      "C": "Chính phủ",
-      "D": "Tòa án nhân dân và viện kiểm sát nhân dân"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 83 Hiến pháp 1992, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp trong bộ máy nhà nước Việt Nam.",
-      "options": {
-        "A": "Sai vì Chủ tịch nước là người đứng đầu Nhà nước, có quyền công bố Hiến pháp, luật, pháp lệnh chứ không có quyền lập hiến và lập pháp.",
-        "B": "Đúng vì theo Điều 83 Hiến pháp 1992, Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp.",
-        "C": "Sai vì Chính phủ là cơ quan chấp hành của Quốc hội, cơ quan hành chính nhà nước cao nhất, ban hành văn bản dưới luật chứ không có quyền lập hiến và lập pháp.",
-        "D": "Sai vì Tòa án nhân dân thực hiện quyền xét xử và Viện kiểm sát nhân dân thực hiện quyền công tố, kiểm sát hoạt động tư pháp, không có quyền lập hiến và lập pháp."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định này tiếp tục được khẳng định tại Điều 69 Hiến pháp 2013."
-  },
-  {
     "id": "q_0040",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -1118,34 +698,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
-  },
-  {
-    "id": "q_0041",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Tố tụng & Khác",
-    "type": "mcq",
-    "question": "Người nước ngoài được thành lập doanh nghiệp tại Việt Nam theo Luật doanh nghiệp, khi:",
-    "options": {
-      "A": "Có vợ là người Việt Nam",
-      "B": "Có sở hữu nhà tại Việt Nam",
-      "C": "Có con là người Việt Nam",
-      "D": "Có thẻ thường trú tại Việt Nam"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo quy định cũ tại Luật Doanh nghiệp 1999 (gắn với bối cảnh bộ đề), người nước ngoài phải thường trú (có thẻ thường trú) tại Việt Nam mới được thành lập doanh nghiệp; pháp luật hiện hành (Luật Doanh nghiệp 2020, Luật Đầu tư 2020) đã bỏ điều kiện này.",
-      "options": {
-        "A": "Sai vì quan hệ hôn nhân với công dân Việt Nam không phải là điều kiện luật định để người nước ngoài được thành lập doanh nghiệp.",
-        "B": "Sai vì quyền sở hữu nhà ở tại Việt Nam là quan hệ dân sự - nhà ở, không phải điều kiện thành lập doanh nghiệp theo Luật Doanh nghiệp.",
-        "C": "Sai vì việc có con là người Việt Nam không phải là căn cứ pháp lý quy định quyền thành lập doanh nghiệp cho người nước ngoài.",
-        "D": "Đúng vì theo Luật Doanh nghiệp 1999 (bối cảnh biên soạn bộ đề), người nước ngoài không thường trú tại Việt Nam bị hạn chế quyền thành lập doanh nghiệp, do đó điều kiện áp dụng là phải có thẻ thường trú tại Việt Nam."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định này phản ánh Luật Doanh nghiệp 1999 (yêu cầu người nước ngoài thường trú tại Việt Nam); theo Luật Doanh nghiệp 2020 và Luật Đầu tư 2020 hiện nay, nhà đầu tư nước ngoài không bắt buộc phải có thẻ thường trú để thành lập doanh nghiệp tại Việt Nam."
   },
   {
     "id": "q_0042",
@@ -1736,34 +1288,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0063",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Tố tụng & Khác",
-    "type": "mcq",
-    "question": "Theo quy định tại Khoản 1, Điều 271, Bộ luật hình sự Việt Nam 1999, nếu tội phạm có khung hình phạt từ 15 năm trở xuống thì thuộc thẩm quyền xét xử của:",
-    "options": {
-      "A": "Tòa án nhân dân huyện",
-      "B": "Tòa án nhân dân tỉnh",
-      "C": "Tòa án nhân dân tối cao",
-      "D": "Cả A, B và C đều đúng"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tội phạm có mức cao nhất của khung hình phạt từ 15 năm tù trở xuống (tội ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng, trừ ngoại lệ luật định) thuộc thẩm quyền xét xử sơ thẩm của Tòa án nhân dân cấp huyện.",
-      "options": {
-        "A": "Đúng vì theo quy định của Bộ luật Tố tụng hình sự (Điều 170 BLTTHS 2003, nay là Điều 268 BLTTHS 2015), Tòa án nhân dân cấp huyện có thẩm quyền xét xử sơ thẩm những vụ án hình sự về tội phạm ít nghiêm trọng, nghiêm trọng và rất nghiêm trọng (có mức cao nhất của khung hình phạt đến 15 năm tù), trừ một số tội đặc thù.",
-        "B": "Sai vì Tòa án nhân dân cấp tỉnh xét xử sơ thẩm các vụ án hình sự về tội phạm đặc biệt nghiêm trọng (mức cao nhất của khung hình phạt trên 15 năm tù, tù chung thân hoặc tử hình) và một số tội danh đặc biệt thuộc thẩm quyền luật định.",
-        "C": "Sai vì Tòa án nhân dân tối cao không xét xử sơ thẩm các vụ án hình sự thông thường có khung hình phạt từ 15 năm tù trở xuống.",
-        "D": "Sai vì phương án B và C không đúng với quy định phân định thẩm quyền xét xử sơ thẩm theo mức hình phạt nêu trên."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: Đề gốc trích nhầm điều luật thành Khoản 1 Điều 271 BLHS 1999; quy định về thẩm quyền xét xử sơ thẩm của TAND cấp huyện đối với tội phạm có mức cao nhất của khung hình phạt từ 15 năm tù trở xuống nằm tại Bộ luật Tố tụng hình sự (Điều 170 BLTTHS 2003; nay là Điều 268 BLTTHS 2015)."
-  },
-  {
     "id": "q_0064",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -1874,34 +1398,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: Từ Luật Ban hành VBQPPL 2015, trong hệ thống văn bản quy phạm pháp luật của UBND chỉ còn Quyết định (bỏ Chỉ thị khỏi hệ thống VBQPPL), tuy nhiên UBND và Chủ tịch UBND vẫn ban hành Quyết định và Chỉ thị trong hoạt động quản lý, điều hành hành chính."
-  },
-  {
-    "id": "q_0068",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp 1992, người có quyền công bố Hiến pháp và luật là:",
-    "options": {
-      "A": "Chủ tịch Quốc hội",
-      "B": "Chủ tịch nước",
-      "C": "Tổng bí thư",
-      "D": "Thủ tướng chính phủ"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Khoản 1 Điều 103 Hiến pháp 1992 (và nay là Điều 88 Hiến pháp 2013), Chủ tịch nước có quyền công bố Hiến pháp, luật, pháp lệnh.",
-      "options": {
-        "A": "Sai vì Chủ tịch Quốc hội ký chứng thực Hiến pháp, luật, nghị quyết của Quốc hội chứ không phải người công bố Hiến pháp và luật.",
-        "B": "Đúng vì theo Khoản 1 Điều 103 Hiến pháp 1992 (nay là Khoản 1 Điều 88 Hiến pháp 2013), Chủ tịch nước là người có quyền công bố Hiến pháp, luật và pháp lệnh.",
-        "C": "Sai vì Tổng Bí thư là người đứng đầu Đảng Cộng sản Việt Nam, không phải chức danh nhà nước thực hiện thẩm quyền công bố Hiến pháp và luật.",
-        "D": "Sai vì Thủ tướng Chính phủ là người đứng đầu Chính phủ (cơ quan hành pháp), không có thẩm quyền công bố Hiến pháp và luật."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định này được kế thừa tại Điều 88 Hiến pháp 2013."
   },
   {
     "id": "q_0069",
@@ -2380,62 +1876,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0086",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Luật tổ chức Quốc hội Việt Nam năm 2001:",
-    "options": {
-      "A": "Quốc hội Việt Nam hoạt động theo hình thức chuyên trách.",
-      "B": "Quốc hội Việt Nam hoạt động theo hình thức kiêm nhiệm.",
-      "C": "Quốc hội Việt Nam hoạt động theo hình thức vừa có các đại biểu kiêm nhiệm, vừa có các đại biểu chuyên trách.",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Luật Tổ chức Quốc hội Việt Nam năm 2001 (Điều 44), đại biểu Quốc hội gồm hai bộ phận là đại biểu hoạt động chuyên trách và đại biểu hoạt động không chuyên trách (kiêm nhiệm).",
-      "options": {
-        "A": "Sai vì theo Luật Tổ chức Quốc hội năm 2001, không phải toàn bộ đại biểu Quốc hội đều hoạt động chuyên trách mà vẫn có đại biểu hoạt động không chuyên trách (kiêm nhiệm).",
-        "B": "Sai vì bên cạnh các đại biểu hoạt động kiêm nhiệm (không chuyên trách), Quốc hội còn có đội ngũ đại biểu hoạt động chuyên trách.",
-        "C": "Đúng vì Luật Tổ chức Quốc hội năm 2001 quy định Quốc hội có đại biểu Quốc hội hoạt động chuyên trách và đại biểu Quốc hội hoạt động không chuyên trách (kiêm nhiệm).",
-        "D": "Sai vì phương án C đã phản ánh đúng cơ cấu đại biểu của Quốc hội theo Luật Tổ chức Quốc hội năm 2001."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Luật Tổ chức Quốc hội năm 2001 đã được thay thế bởi Luật Tổ chức Quốc hội năm 2014 (sửa đổi, bổ sung năm 2020)."
-  },
-  {
-    "id": "q_0087",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992:",
-    "options": {
-      "A": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân Thủ đô Hà Nội.",
-      "B": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân cả nước.",
-      "C": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân địa phương nơi đại biểu được bầu ra.",
-      "D": "Cả A và C"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (Điều 83), Quốc hội là cơ quan đại biểu cao nhất của nhân dân và là cơ quan quyền lực nhà nước cao nhất, đại diện cho quyền lợi của nhân dân cả nước.",
-      "options": {
-        "A": "Sai vì Quốc hội là cơ quan đại biểu cao nhất của nhân dân cả nước, không chỉ đại diện riêng cho nhân dân Thủ đô Hà Nội.",
-        "B": "Đúng vì theo Điều 83 Hiến pháp năm 1992, Quốc hội là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, đại diện cho ý chí và nguyện vọng của nhân dân cả nước.",
-        "C": "Sai vì đại biểu Quốc hội do cử tri ở địa phương bầu ra nhưng đại diện cho ý chí, nguyện vọng của nhân dân cả nước chứ không chỉ của nhân dân địa phương nơi mình ứng cử.",
-        "D": "Sai vì cả hai phương án A và C đều thu hẹp sai phạm vi đại diện của Quốc hội."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiến pháp năm 1992 đã được thay thế bởi Hiến pháp năm 2013 (nội dung tương tự được quy định tại Điều 69)."
-  },
-  {
     "id": "q_0088",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -2912,118 +2352,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0105",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Bộ máy hành chính của Nhà nước CHXHCN Việt Nam được chia thành mấy cấp:",
-    "options": {
-      "A": "2 cấp: cấp TW; cấp địa phương.",
-      "B": "3 cấp: cấp tỉnh; cấp huyện và cấp xã.",
-      "C": "4 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã.",
-      "D": "5 cấp: cấp TW; cấp tỉnh; cấp huyện; cấp xã; cấp thôn."
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo mô hình tổ chức bộ máy hành chính nhà nước truyền thống (Hiến pháp 1992 và Hiến pháp 2013), hệ thống hành chính Việt Nam gồm 4 cấp: Trung ương, cấp tỉnh, cấp huyện và cấp xã.",
-      "options": {
-        "A": "Sai vì cách phân chia chỉ gồm 2 cấp (trung ương và địa phương) không phản ánh đầy đủ 3 cấp hành chính ở địa phương là tỉnh, huyện và xã.",
-        "B": "Sai vì 3 cấp (tỉnh, huyện, xã) chỉ là các cấp chính quyền địa phương, chưa tính cấp trung ương (Chính phủ, các Bộ) trong bộ máy hành chính nhà nước.",
-        "C": "Đúng vì theo mô hình tổ chức bộ máy hành chính truyền thống theo Hiến pháp 1992 và Hiến pháp 2013, bộ máy hành chính Việt Nam được tổ chức thành 4 cấp: cấp Trung ương, cấp tỉnh, cấp huyện và cấp xã.",
-        "D": "Sai vì thôn, bản, ấp, tổ dân phố là tổ chức tự quản của cộng đồng dân cư dưới cấp xã, không phải một cấp trong bộ máy hành chính nhà nước."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án) theo Hiến pháp năm 1992, Hiến pháp năm 2013 và giáo trình Pháp luật đại cương truyền thống (trước chủ trương sắp xếp lại đơn vị hành chính các cấp từ năm 2025)."
-  },
-  {
-    "id": "q_0106",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, thì đâu là cấp chính quyền cơ sở:",
-    "options": {
-      "A": "Chính quyền địa phương",
-      "B": "Cấp huyện, quận, thị xã, thành phố trực thuộc tỉnh.",
-      "C": "Cấp xã, phường, thị trấn.",
-      "D": "Buôn, làng, thôn, phum, sóc, bản, mường, ấp."
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (cũng như Hiến pháp năm 2013), cấp xã, phường, thị trấn là cấp chính quyền cơ sở trong hệ thống chính quyền địa phương.",
-      "options": {
-        "A": "Sai vì “chính quyền địa phương” là khái niệm chung chỉ cả ba cấp hành chính ở địa phương (tỉnh, huyện, xã), không phải tên riêng của cấp chính quyền cơ sở.",
-        "B": "Sai vì huyện, quận, thị xã, thành phố thuộc tỉnh là đơn vị hành chính cấp trung gian (cấp huyện), không phải cấp cơ sở.",
-        "C": "Đúng vì theo Hiến pháp năm 1992, xã, phường, thị trấn là đơn vị hành chính – cấp chính quyền cơ sở trực tiếp gần dân nhất trong hệ thống chính quyền địa phương.",
-        "D": "Sai vì buôn, làng, thôn, phum, sóc, bản, mường, ấp là đơn vị dân cư tự quản dưới cấp xã, không phải một cấp chính quyền nhà nước."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định này tiếp tục được kế thừa tại Điều 110 Hiến pháp năm 2013."
-  },
-  {
-    "id": "q_0107",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Nhà nước CHXHCN Việt Nam hiện nay có:",
-    "options": {
-      "A": "4 thành phố trực thuộc trung ương",
-      "B": "5 thành phố trực thuộc trung ương",
-      "C": "6 thành phố trực thuộc trung ương",
-      "D": "7 thành phố trực thuộc trung ương"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Nghị quyết 175/2024/QH15 có hiệu lực từ ngày 01/01/2025, Việt Nam có 6 thành phố trực thuộc Trung ương là Hà Nội, TP. Hồ Chí Minh, Hải Phòng, Đà Nẵng, Cần Thơ và Huế (trước đó là 5 thành phố).",
-      "options": {
-        "A": "Sai vì số lượng 4 thành phố trực thuộc Trung ương là không đúng với thực tế đơn vị hành chính cấp tỉnh của Việt Nam (tính cả trước và sau năm 2025).",
-        "B": "Sai vì con số 5 thành phố trực thuộc Trung ương chỉ đúng cho giai đoạn trước ngày 01/01/2025 (khi chưa thành lập thành phố Huế trực thuộc Trung ương).",
-        "C": "Đúng vì kể từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15 của Quốc hội, Việt Nam có 6 thành phố trực thuộc Trung ương gồm Hà Nội, Thành phố Hồ Chí Minh, Hải Phòng, Đà Nẵng, Cần Thơ và Huế.",
-        "D": "Sai vì Việt Nam hiện có 6 thành phố trực thuộc Trung ương, không phải 7."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Trước ngày 01/01/2025 (theo đáp án gốc của bộ đề cũ), Việt Nam có 5 thành phố trực thuộc Trung ương (Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ); từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15, thành phố Huế trở thành thành phố trực thuộc Trung ương thứ 6."
-  },
-  {
-    "id": "q_0108",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Số lượng các tỉnh hiện nay của Nhà nước CHXHCN Việt Nam là:",
-    "options": {
-      "A": "55",
-      "B": "56",
-      "C": "57",
-      "D": "58"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15, tỉnh Thừa Thiên Huế trở thành thành phố Huế trực thuộc Trung ương nên Việt Nam có 57 tỉnh (trước năm 2025 là 58 tỉnh).",
-      "options": {
-        "A": "Sai vì 55 không phải số lượng tỉnh của Việt Nam.",
-        "B": "Sai vì 56 không phải số lượng tỉnh của Việt Nam.",
-        "C": "Đúng vì từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15 (thành lập thành phố Huế trực thuộc Trung ương trên cơ sở toàn bộ tỉnh Thừa Thiên Huế), số lượng tỉnh của Việt Nam là 57 tỉnh (cùng 6 thành phố trực thuộc Trung ương).",
-        "D": "Sai vì con số 58 tỉnh chỉ đúng cho giai đoạn trước ngày 01/01/2025 khi Thừa Thiên Huế vẫn là một tỉnh."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Trước ngày 01/01/2025 (theo đáp án gốc của bộ đề cũ), Việt Nam có 58 tỉnh và 5 thành phố trực thuộc Trung ương; từ 01/01/2025 theo Nghị quyết 175/2024/QH15 thành lập TP Huế trực thuộc Trung ương nên số lượng là 57 tỉnh và 6 thành phố trực thuộc Trung ương."
-  },
-  {
     "id": "q_0109",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -3078,34 +2406,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
-  },
-  {
-    "id": "q_0111",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, Chủ tịch Quốc hội Nước CHXHCN Việt Nam:",
-    "options": {
-      "A": "Do nhân dân bầu ra",
-      "B": "Do Quốc hội bầu ra",
-      "C": "Do Chủ tịch nước chỉ định",
-      "D": "Do ĐCS bầu ra"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (Điều 84) cũng như Hiến pháp năm 2013, Chủ tịch Quốc hội nước CHXHCN Việt Nam do Quốc hội bầu ra trong số các đại biểu Quốc hội.",
-      "options": {
-        "A": "Sai vì nhân dân trực tiếp bầu ra đại biểu Quốc hội, còn Chủ tịch Quốc hội do Quốc hội bầu trong số các đại biểu Quốc hội.",
-        "B": "Đúng vì theo Hiến pháp năm 1992 (Điều 84), Quốc hội có quyền bầu, miễn nhiệm, bãi nhiệm Chủ tịch Quốc hội trong số các đại biểu Quốc hội.",
-        "C": "Sai vì Chủ tịch nước không có quyền chỉ định Chủ tịch Quốc hội; cả Chủ tịch nước và Chủ tịch Quốc hội đều do Quốc hội bầu ra.",
-        "D": "Sai vì Đảng Cộng sản Việt Nam giới thiệu nhân sự, còn cơ quan có thẩm quyền bầu Chủ tịch Quốc hội theo Hiến pháp là Quốc hội."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiến pháp năm 2013 hiện hành tiếp tục quy định tương tự tại Điều 70."
   },
   {
     "id": "q_0112",
@@ -3304,34 +2604,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0119",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Tên gọi nào là tên gọi bộ của bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "Bộ thương binh và xã hội",
-      "B": "Bộ thanh, thiếu niên và nhi đồng",
-      "C": "Bộ văn hóa, thể thao và du lịch",
-      "D": "Bộ hợp tác quốc tế"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Trong cơ cấu Chính phủ nước CHXHCN Việt Nam, Bộ Văn hóa, Thể thao và Du lịch là tên gọi bộ hợp pháp và đang tồn tại trong bộ máy quản lý hành chính nhà nước. Các tên gọi ở các phương án còn lại đều không chính xác.",
-      "options": {
-        "A": "Sai vì không có bộ nào tên \"Bộ thương binh và xã hội\" (trước năm 2025 là Bộ Lao động - Thương binh và Xã hội, sau sắp xếp bộ máy năm 2025 đã hợp nhất/chuyển giao chức năng).",
-        "B": "Sai vì Việt Nam không có bộ nào mang tên \"Bộ thanh, thiếu niên và nhi đồng\".",
-        "C": "Đúng vì \"Bộ Văn hóa, Thể thao và Du lịch\" là tên gọi chính thức của một bộ thuộc Chính phủ nước CHXHCN Việt Nam hiện nay.",
-        "D": "Sai vì Việt Nam không có bộ mang tên \"Bộ hợp tác quốc tế\" (chức năng đối ngoại do Bộ Ngoại giao đảm nhiệm)."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
     "id": "q_0120",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -3416,34 +2688,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0123",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Bộ máy quản lý hành chính của Nhà nước CHXHCN Việt Nam hiện nay có bao nhiêu bộ:",
-    "options": {
-      "A": "16 Bộ",
-      "B": "17 Bộ",
-      "C": "18 Bộ",
-      "D": "19 Bộ"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Trong bộ đề truyền thống giai đoạn 2007–02/2025, Chính phủ Việt Nam có 18 Bộ (cùng 4 cơ quan ngang bộ). Tuy nhiên, theo Nghị quyết 176/2025/QH15 từ tháng 02/2025, cơ cấu Chính phủ đã tinh gọn còn 14 Bộ và 3 cơ quan ngang bộ.",
-      "options": {
-        "A": "Sai vì theo cơ cấu Chính phủ giai đoạn 2007–02/2025 là 18 Bộ (còn theo cơ cấu tinh gọn từ 02/2025 là 14 Bộ).",
-        "B": "Sai vì 17 là tổng số Bộ và cơ quan ngang bộ sau sắp xếp năm 2025 (14 Bộ + 3 cơ quan ngang bộ), không phải số lượng Bộ.",
-        "C": "Đúng nếu xét theo khung đáp án của bộ đề gốc giai đoạn 2007–02/2025 (Chính phủ gồm 18 Bộ và 4 cơ quan ngang bộ); hiện nay từ 02/2025 theo Nghị quyết 176/2025/QH15, Chính phủ có 14 Bộ và 3 cơ quan ngang bộ.",
-        "D": "Sai vì trong các giai đoạn tổ chức bộ máy Chính phủ Việt Nam hiện đại, số lượng Bộ là 18 (trước 02/2025) hoặc 14 (từ 02/2025), không phải 19 Bộ."
-      }
-    },
-    "note": "Đáp án tham khảo theo cơ cấu Chính phủ từ 2007 đến đầu 2025 là C (18 Bộ và 4 cơ quan ngang bộ) do đề không có phương án 14 Bộ. Lưu ý cập nhật: theo Nghị quyết 176/2025/QH15 (có hiệu lực từ 02/2025), Chính phủ Việt Nam được tinh gọn còn 14 Bộ và 3 cơ quan ngang bộ."
-  },
-  {
     "id": "q_0124",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -3470,34 +2714,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0125",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Điều 57 Hiến pháp Việt Nam 1992 quy định: “Công dân Việt Nam có quyền kinh doanh theo quy định của pháp luật”, nghĩa là:",
-    "options": {
-      "A": "Mọi công dân Việt Nam đều có quyền tự do kinh doanh theo quy định của pháp luật.",
-      "B": "Mọi công dân Việt Nam được quyền tự do kinh doanh theo quy định của pháp luật, trừ cán bộ, công chức.",
-      "C": "Mọi công dân Việt Nam được quyền tự do kinh doanh theo quy định của pháp luật, trừ đảng viên.",
-      "D": "Cả A và B đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Điều 57 Hiến pháp 1992 ghi nhận quyền tự do kinh doanh của mọi công dân Việt Nam \"theo quy định của pháp luật\", tức là việc thực hiện quyền này phải tuân theo các điều kiện và giới hạn của hệ thống pháp luật hiện hành (nay được kế thừa và mở rộng tại Điều 33 Hiến pháp 2013).",
-      "options": {
-        "A": "Đúng vì quy định tại Điều 57 Hiến pháp 1992 khẳng định mọi công dân Việt Nam đều có quyền tự do kinh doanh nhưng phải tuân thủ các điều kiện, giới hạn do pháp luật quy định (bao gồm cả các quy định hạn chế đối với một số chủ thể theo luật chuyên ngành).",
-        "B": "Sai vì cách diễn đạt \"trừ cán bộ, công chức\" vừa thiếu (ngoài cán bộ, công chức còn có các đối tượng khác bị hạn chế thành lập/quản lý doanh nghiệp như sĩ quan, người đang chấp hành án tù...) vừa không hoàn toàn chính xác vì cán bộ, công chức vẫn có một số quyền như mua cổ phần theo quy định của pháp luật.",
-        "C": "Sai vì pháp luật Việt Nam không cấm đảng viên tham gia kinh doanh, làm kinh tế tư nhân theo quy định của pháp luật và của Đảng.",
-        "D": "Sai vì phương án A phản ánh đúng nội dung và tinh thần của Điều 57 Hiến pháp 1992."
-      }
-    },
-    "note": "Đáp án tham khảo theo Điều 57 Hiến pháp 1992 (đề gốc không kèm đáp án). Hiện nay quyền tự do kinh doanh được quy định tại Điều 33 Hiến pháp 2013: \"Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm\"."
   },
   {
     "id": "q_0126",
@@ -3666,34 +2882,6 @@
       }
     },
     "note": "Đáp án tham khảo theo các phương án có sẵn của đề (Khóa XIII, nhiệm kỳ 2021–2026). Lưu ý tính thời điểm: bộ đề gốc xuất bản trước đây nên tùy thời điểm có thể từng đáp ứng Khóa XI/XII/XIII; từ Đại hội đại biểu toàn quốc lần thứ XIV (năm 2026) là Ban Chấp hành Trung ương Khóa XIV (chưa có trong các lựa chọn của đề)."
-  },
-  {
-    "id": "q_0132",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Cơ quan nào là cơ quan ngang bộ của bộ máy hành chính Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "Ủy ban thể dục, thể thao",
-      "B": "Ủy ban dân số gia đình và trẻ em",
-      "C": "Văn phòng chính phủ",
-      "D": "Cả A, B và C đều đúng"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Văn phòng Chính phủ là cơ quan ngang bộ trong cơ cấu Chính phủ nước CHXHCN Việt Nam. Ủy ban Thể dục Thể thao và Ủy ban Dân số, Gia đình và Trẻ em đã không còn là cơ quan ngang bộ từ năm 2007.",
-      "options": {
-        "A": "Sai vì Ủy ban Thể dục Thể thao đã giải thể từ năm 2007 (chức năng quản lý nhà nước về thể thao được chuyển về Bộ Văn hóa, Thể thao và Du lịch).",
-        "B": "Sai vì Ủy ban Dân số, Gia đình và Trẻ em đã giải thể từ năm 2007 (chức năng được chuyển về Bộ Y tế, Bộ Văn hóa, Thể thao và Du lịch và Bộ Lao động - Thương binh và Xã hội trước đây).",
-        "C": "Đúng vì Văn phòng Chính phủ là cơ quan ngang bộ trong cơ cấu tổ chức của Chính phủ nước CHXHCN Việt Nam hiện nay (kể cả sau sắp xếp bộ máy năm 2025).",
-        "D": "Sai vì hai cơ quan ở phương án A và B đều không còn tồn tại trong bộ máy hành chính nhà nước hiện nay."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
     "id": "q_0133",
@@ -4536,34 +3724,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án); giáo trình PLĐC truyền thống phân loại văn bản pháp luật (VBPL) thành 3 loại là văn bản chủ đạo, VBQPPL và văn bản ADPL."
   },
   {
-    "id": "q_0163",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Bộ trưởng có quyền ban hành những loại VBPL nào:",
-    "options": {
-      "A": "Nghị định, quyết định",
-      "B": "Nghị định, quyết định, thông tư",
-      "C": "Nghị định, quyết định, thông tư, chỉ thị",
-      "D": "Quyết định, thông tư, chỉ thị"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Bộ trưởng có quyền ban hành Thông tư (văn bản quy phạm pháp luật), Quyết định và Chỉ thị (văn bản hành chính/cá biệt); Bộ trưởng không có quyền ban hành Nghị định.",
-      "options": {
-        "A": "Sai vì Bộ trưởng không có quyền ban hành Nghị định (thuộc thẩm quyền của Chính phủ) và phương án này thiếu Thông tư, Chỉ thị.",
-        "B": "Sai vì Bộ trưởng không có thẩm quyền ban hành Nghị định và thiếu Chỉ thị.",
-        "C": "Sai vì Bộ trưởng không có thẩm quyền ban hành Nghị định.",
-        "D": "Đúng vì theo Luật Tổ chức Chính phủ và Luật Ban hành văn bản quy phạm pháp luật (kể cả quy định trước đây và hiện nay về văn bản hành chính), Bộ trưởng có quyền ban hành Quyết định, Thông tư và Chỉ thị."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án); từ Luật Ban hành VBQPPL 2008 đến nay, Bộ trưởng ban hành Thông tư (VBQPPL), còn Quyết định và Chỉ thị do Bộ trưởng ban hành là văn bản hành chính/cá biệt."
-  },
-  {
     "id": "q_0164",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -5348,34 +4508,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0192",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Nhóm thành phố nào sau đây có cùng cấp hành chính với nhau:",
-    "options": {
-      "A": "Thành phố Hồ Chí Minh, Huế, Hà Nội, Đà Nẵng",
-      "B": "Cần Thơ, Hải Phòng, Vũng Tàu, Nha Trang, Đà Nẵng",
-      "C": "Nha Trang, Vinh, Huế, Đà Lạt, Biên Hòa",
-      "D": "Nha Trang, thành phố Hồ Chí Minh, Hà Nội, Đà Nẵng"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Từ ngày 01/01/2025 theo Nghị quyết 175/2024/QH15, thành phố Huế trở thành thành phố trực thuộc Trung ương, cùng cấp hành chính với Hà Nội, Thành phố Hồ Chí Minh và Đà Nẵng.",
-      "options": {
-        "A": "Đúng vì theo Nghị quyết 175/2024/QH15 (có hiệu lực từ 01/01/2025), thành phố Huế trở thành thành phố trực thuộc Trung ương, do đó cả Thành phố Hồ Chí Minh, Huế, Hà Nội và Đà Nẵng đều là thành phố trực thuộc Trung ương (cùng cấp hành chính).",
-        "B": "Sai vì Cần Thơ, Hải Phòng, Đà Nẵng là thành phố trực thuộc Trung ương, còn Vũng Tàu và Nha Trang trước sắp xếp năm 2025 là thành phố thuộc tỉnh nên không cùng cấp.",
-        "C": "Sai vì kể từ ngày 01/01/2025 Huế đã là thành phố trực thuộc Trung ương, không còn cùng cấp với các đô thị từng là thành phố thuộc tỉnh như Nha Trang, Vinh, Đà Lạt, Biên Hòa.",
-        "D": "Sai vì Thành phố Hồ Chí Minh, Hà Nội và Đà Nẵng là thành phố trực thuộc Trung ương, không cùng cấp với Nha Trang."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý thay đổi pháp luật: Từ 01/01/2025, theo Nghị quyết 175/2024/QH15, thành phố Huế trở thành thành phố trực thuộc Trung ương (cùng cấp với Hà Nội, TP.HCM, Đà Nẵng), nên đáp án hiện hành là A; theo quy định trước 01/01/2025 khi Huế là thành phố thuộc tỉnh thì đáp án cũ là C."
-  },
-  {
     "id": "q_0193",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -5486,34 +4618,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0197",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, người được bầu vào chức danh Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, có nhiệm kỳ:",
-    "options": {
-      "A": "3 năm",
-      "B": "4 năm",
-      "C": "5 năm",
-      "D": "6 năm"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (và tiếp tục được giữ nguyên trong Hiến pháp năm 2013), nhiệm kỳ của Quốc hội cũng như Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng và Thủ trưởng cơ quan ngang bộ là 5 năm.",
-      "options": {
-        "A": "Sai vì theo Hiến pháp Việt Nam 1992, nhiệm kỳ của Quốc hội và các chức danh lãnh đạo chủ chốt của Nhà nước là 5 năm, không phải 3 năm.",
-        "B": "Sai vì nhiệm kỳ theo quy định của Hiến pháp 1992 dài hơn 4 năm và gắn với nhiệm kỳ 5 năm của Quốc hội.",
-        "C": "Đúng vì theo Hiến pháp Việt Nam 1992, nhiệm kỳ của Quốc hội là 5 năm và nhiệm kỳ của Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ đều theo nhiệm kỳ của Quốc hội (5 năm).",
-        "D": "Sai vì Hiến pháp Việt Nam 1992 quy định nhiệm kỳ của các chức danh này là 5 năm, không phải 6 năm."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiến pháp năm 2013 hiện hành vẫn giữ nguyên nhiệm kỳ 5 năm đối với các chức danh này."
   },
   {
     "id": "q_0198",
@@ -5656,34 +4760,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0203",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "Theo quy định của Bộ luật hình sự Việt Nam 1999, độ tuổi nhỏ nhất phải chịu trách nhiệm hình sự là:",
-    "options": {
-      "A": "Từ đủ 6 tuổi",
-      "B": "Từ đủ 14 tuổi",
-      "C": "Từ đủ 16 tuổi",
-      "D": "Từ đủ 18 tuổi"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 12 Bộ luật Hình sự năm 1999 (và cả Bộ luật Hình sự năm 2015 hiện hành), độ tuổi nhỏ nhất phải chịu trách nhiệm hình sự là từ đủ 14 tuổi.",
-      "options": {
-        "A": "Sai vì người dưới 14 tuổi chưa phải chịu trách nhiệm hình sự theo quy định của Bộ luật Hình sự.",
-        "B": "Đúng vì theo Điều 12 Bộ luật Hình sự năm 1999, người từ đủ 14 tuổi trở lên (nhưng chưa đủ 16 tuổi) đã phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng.",
-        "C": "Sai vì từ đủ 16 tuổi trở lên là độ tuổi phải chịu trách nhiệm hình sự về mọi tội phạm, còn độ tuổi nhỏ nhất bắt đầu phải chịu trách nhiệm hình sự (đối với một số tội nghiêm trọng) là từ đủ 14 tuổi.",
-        "D": "Sai vì từ đủ 18 tuổi là tuổi thành niên đầy đủ, không phải độ tuổi nhỏ nhất bắt đầu chịu trách nhiệm hình sự."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017) vẫn giữ ngưỡng tuổi nhỏ nhất chịu trách nhiệm hình sự là từ đủ 14 tuổi nhưng thu hẹp phạm vi tội danh cụ thể tại Khoản 2 Điều 12."
-  },
-  {
     "id": "q_0204",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -5710,34 +4786,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0205",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Ở Nhà nước CHXHCN Việt Nam, hiện tại là Quốc hội khóa:",
-    "options": {
-      "A": "Khóa 10",
-      "B": "Khóa 11",
-      "C": "Khóa 12",
-      "D": "Khóa 13"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo bối cảnh thời gian biên soạn bộ đề gốc (giai đoạn 2011–2016), đáp án là Quốc hội khóa XIII; hiện nay (năm 2026) là giai đoạn chuyển tiếp từ Quốc hội khóa XV sang khóa XVI.",
-      "options": {
-        "A": "Sai vì Quốc hội khóa X có nhiệm kỳ từ năm 1997 đến năm 2002, trước thời điểm biên soạn bộ đề này rất lâu.",
-        "B": "Sai vì Quốc hội khóa XI có nhiệm kỳ từ năm 2002 đến năm 2007, không phải đáp án của bộ đề gốc.",
-        "C": "Sai vì Quốc hội khóa XII có nhiệm kỳ từ năm 2007 đến năm 2011, đã kết thúc trước thời điểm bộ đề 700 câu phổ biến.",
-        "D": "Đúng vì trong phạm vi 4 phương án của bộ đề gốc (soạn vào giai đoạn 2011–2016), Quốc hội đương nhiệm lúc đó là Quốc hội khóa XIII; tuy nhiên thực tế hiện nay nhiệm kỳ 2021–2026 là Quốc hội khóa XV (tiến tới khóa XVI năm 2026)."
-      }
-    },
-    "note": "Đáp án tham khảo theo thời điểm biên soạn bộ đề gốc (nhiệm kỳ Quốc hội khóa XIII: 2011–2016). Dữ liệu trong câu hỏi này đã lỗi thời: nhiệm kỳ 2021–2026 là Quốc hội khóa XV và cuộc bầu cử Quốc hội khóa XVI diễn ra vào năm 2026."
   },
   {
     "id": "q_0206",
@@ -5822,34 +4870,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0209",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Cơ quan nào không phải là cơ quan ngang bộ của Nhà nước CHXHCN Việt Nam hiện nay:",
-    "options": {
-      "A": "Ngân hàng nhà nước",
-      "B": "Thanh tra chính phủ",
-      "C": "Ủy ban thể dục và thể thao",
-      "D": "Văn phòng chính phủ"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Ngân hàng Nhà nước, Thanh tra Chính phủ và Văn phòng Chính phủ đều là cơ quan ngang bộ; riêng Ủy ban Thể dục và Thể thao đã sáp nhập vào Bộ Văn hóa, Thể thao và Du lịch từ năm 2007.",
-      "options": {
-        "A": "Sai vì Ngân hàng Nhà nước Việt Nam hiện nay là một trong các cơ quan ngang bộ thuộc Chính phủ.",
-        "B": "Sai vì Thanh tra Chính phủ hiện nay là cơ quan ngang bộ thuộc cơ cấu tổ chức của Chính phủ.",
-        "C": "Đúng vì Ủy ban Thể dục và Thể thao không còn là cơ quan ngang bộ từ năm 2007 sau khi được hợp nhất vào Bộ Văn hóa, Thể thao và Du lịch.",
-        "D": "Sai vì Văn phòng Chính phủ hiện nay là cơ quan ngang bộ, thực hiện chức năng tham mưu, giúp việc cho Chính phủ và Thủ tướng Chính phủ."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Ủy ban Thể dục và Thể thao đã sáp nhập vào Bộ Văn hóa, Thể thao và Du lịch từ năm 2007."
   },
   {
     "id": "q_0210",
@@ -5990,34 +5010,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Theo Điều 33 Hiến pháp năm 2013 và Điều 7 Luật Doanh nghiệp năm 2020, doanh nghiệp được tự do kinh doanh ngành, nghề mà luật không cấm."
-  },
-  {
-    "id": "q_0215",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Lý luận Nhà nước & Pháp luật",
-    "type": "mcq",
-    "question": "Điều 57 Hiến pháp Việt Nam 1992, quy định: “Công dân Việt Nam có quyền tự do kinh doanh theo quy định của pháp luật” được hiểu là:",
-    "options": {
-      "A": "Quy định về NLPL của công dân",
-      "B": "Quy định về NLHV của công dân",
-      "C": "Quy định về NLPL và NLHV của công dân",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Việc Hiến pháp ghi nhận quyền tự do kinh doanh cho công dân là biểu hiện của năng lực pháp luật (khả năng có quyền và nghĩa vụ pháp lý), phân biệt với năng lực hành vi là khả năng tự mình thực hiện quyền đó.",
-      "options": {
-        "A": "Đúng vì quy định công dân có quyền tự do kinh doanh thể hiện khả năng được hưởng quyền do pháp luật trao cho mọi công dân, tức là quy định về năng lực pháp luật (NLPL) của công dân.",
-        "B": "Sai vì năng lực hành vi (NLHV) là khả năng công dân tự mình bằng hành vi của bản thân thực hiện quyền và nghĩa vụ (phụ thuộc độ tuổi, khả năng nhận thức), còn việc Hiến pháp ghi nhận quyền là thuộc về năng lực pháp luật.",
-        "C": "Sai vì điều luật này chỉ mới ghi nhận quyền của công dân (năng lực pháp luật), chưa đề cập đến điều kiện về độ tuổi hay nhận thức để tự mình thực hiện hoạt động kinh doanh (năng lực hành vi).",
-        "D": "Sai vì phương án A đã xác định đúng đây là quy định về năng lực pháp luật của công dân."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiện nay quyền tự do kinh doanh của mọi người được quy định tại Điều 33 Hiến pháp năm 2013."
   },
   {
     "id": "q_0216",
@@ -6494,34 +5486,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Tùy tính chất, mức độ nguy hiểm cho xã hội mà một hành vi gây rối trật tự công cộng cụ thể hoặc bị xử phạt vi phạm hành chính, hoặc bị truy cứu trách nhiệm hình sự (theo Điều 318 BLHS 2015, trước đây là Điều 245 BLHS 1999), không xử lý đồng thời cả hai đối với cùng một hành vi."
-  },
-  {
-    "id": "q_0233",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Tố tụng & Khác",
-    "type": "mcq",
-    "question": "Theo quy định tại Khoản 1, Điều 271, Bộ luật hình sự Việt Nam 1999, tòa án nhân dân cấp huyện có thẩm quyền xét xử sơ thẩm các vụ án hình sự về:",
-    "options": {
-      "A": "Tội phạm ít nghiêm trọng",
-      "B": "Tội phạm ít nghiêm trọng và tội phạm nghiêm trọng",
-      "C": "Tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và tội phạm rất nghiêm trọng",
-      "D": "Tội phạm ít nghiêm trọng, tội phạm nghiêm trọng, tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tòa án nhân dân cấp huyện có thẩm quyền xét xử sơ thẩm các vụ án hình sự về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và tội phạm rất nghiêm trọng (trừ một số tội đặc biệt theo luật định).",
-      "options": {
-        "A": "Sai vì thẩm quyền của TAND cấp huyện không chỉ giới hạn ở tội phạm ít nghiêm trọng mà còn bao gồm cả tội phạm nghiêm trọng và rất nghiêm trọng.",
-        "B": "Sai vì còn thiếu nhóm tội phạm rất nghiêm trọng (thuộc thẩm quyền xét xử sơ thẩm của TAND cấp huyện, trừ các tội đặc biệt luật định).",
-        "C": "Đúng vì theo pháp luật tố tụng hình sự Việt Nam (Khoản 1 Điều 170 BLTTHS 2003 và nay là Khoản 1 Điều 268 BLTTHS 2015), TAND cấp huyện có thẩm quyền xét xử sơ thẩm những vụ án về tội phạm ít nghiêm trọng, tội phạm nghiêm trọng và tội phạm rất nghiêm trọng (trừ một số tội thuộc thẩm quyền của TAND cấp tỉnh).",
-        "D": "Sai vì tội phạm đặc biệt nghiêm trọng thuộc thẩm quyền xét xử sơ thẩm của Tòa án nhân dân cấp tỉnh, không thuộc Tòa án nhân dân cấp huyện."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý đề gốc ghi nhầm tên điều luật (\"Khoản 1, Điều 271, Bộ luật hình sự Việt Nam 1999\"); thực tế thẩm quyền xét xử sơ thẩm của TAND cấp huyện được quy định tại Khoản 1 Điều 170 BLTTHS 2003 và hiện nay là Khoản 1 Điều 268 BLTTHS 2015."
   },
   {
     "id": "q_0234",
@@ -7448,34 +6412,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0267",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Thành phố nào sâu đây không phải là thành phố trực thuộc trung ương:",
-    "options": {
-      "A": "Thành phố Đà Nẵng",
-      "B": "Thành phố Hải Phòng",
-      "C": "Thành phố Nha Trang",
-      "D": "Thành phố Cần Thơ"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Trong các phương án nêu trên, Đà Nẵng, Hải Phòng và Cần Thơ đều là thành phố trực thuộc Trung ương; riêng Nha Trang là đô thị thuộc tỉnh Khánh Hòa.",
-      "options": {
-        "A": "Sai vì thành phố Đà Nẵng là thành phố trực thuộc Trung ương.",
-        "B": "Sai vì thành phố Hải Phòng là thành phố trực thuộc Trung ương.",
-        "C": "Đúng vì thành phố Nha Trang là thành phố trực thuộc tỉnh Khánh Hòa, không phải thành phố trực thuộc Trung ương.",
-        "D": "Sai vì thành phố Cần Thơ là thành phố trực thuộc Trung ương."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: Từ 01/01/2025, thành phố Huế cũng đã trở thành thành phố trực thuộc Trung ương theo Nghị quyết 175/2024/QH15."
-  },
-  {
     "id": "q_0268",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -7588,34 +6524,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0272",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Cấp chính quyền nào sau đây không phải là cấp chính quyền địa phương:",
-    "options": {
-      "A": "Tỉnh, thành phố trực thuộc trung ương",
-      "B": "Huyện, quận, thị xã, thành phố trực thuộc tỉnh",
-      "C": "Xã, phường, thị trấn",
-      "D": "Buôn, làng, bản, phum, sóc, thôn, mường, ấp"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Thôn, bản, buôn, làng, ấp... chỉ là cộng đồng dân cư tự quản dưới cấp xã, không phải đơn vị hành chính và không phải cấp chính quyền địa phương.",
-      "options": {
-        "A": "Sai vì tỉnh, thành phố trực thuộc Trung ương là đơn vị hành chính và là cấp chính quyền địa phương cao nhất ở địa phương theo Hiến pháp 2013.",
-        "B": "Sai vì theo Hiến pháp 2013 và Luật Tổ chức chính quyền địa phương 2015, huyện, quận, thị xã, thành phố thuộc tỉnh là một cấp đơn vị hành chính – chính quyền địa phương (cấp huyện).",
-        "C": "Sai vì xã, phường, thị trấn là cấp chính quyền địa phương cơ sở (cấp xã).",
-        "D": "Đúng vì buôn, làng, bản, phum, sóc, thôn, mường, ấp là tổ chức tự quản của cộng đồng dân cư dưới cấp xã, không phải là đơn vị hành chính và không phải cấp chính quyền địa phương."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: Từ năm 2025, mô hình chính quyền địa phương được sắp xếp theo hướng bỏ cấp huyện, nhưng các đơn vị thôn, bản, ấp... luôn không phải cấp chính quyền địa phương."
-  },
-  {
     "id": "q_0273",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -7642,34 +6550,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0274",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp 1992 của nước CHXHCN Việt Nam, Quốc hội, Chính phủ, Chủ tịch nước có nhiệm kỳ:",
-    "options": {
-      "A": "3 năm",
-      "B": "4 năm",
-      "C": "5 năm",
-      "D": "6 năm"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp 1992 (và giữ nguyên ở Hiến pháp 2013), nhiệm kỳ của Quốc hội, Chủ tịch nước và Chính phủ đều là 5 năm.",
-      "options": {
-        "A": "Sai vì Hiến pháp 1992 không quy định nhiệm kỳ 3 năm cho các thiết chế quyền lực này.",
-        "B": "Sai vì nhiệm kỳ theo Hiến pháp 1992 không phải là 4 năm.",
-        "C": "Đúng vì theo Hiến pháp 1992 (Điều 85, 102, 113), nhiệm kỳ mỗi khóa Quốc hội là 5 năm, và nhiệm kỳ của Chủ tịch nước, Chính phủ theo nhiệm kỳ của Quốc hội (cũng là 5 năm).",
-        "D": "Sai vì Hiến pháp 1992 không quy định nhiệm kỳ 6 năm."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định nhiệm kỳ 5 năm của Quốc hội, Chủ tịch nước và Chính phủ tiếp tục được giữ nguyên trong Hiến pháp 2013 hiện hành."
   },
   {
     "id": "q_0275",
@@ -8034,34 +6914,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0288",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, hệ thống tòa án nhân dân được chia thành mấy cấp:",
-    "options": {
-      "A": "2 cấp",
-      "B": "3 cấp",
-      "C": "4 cấp",
-      "D": "5 cấp"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (và Luật Tổ chức Tòa án nhân dân năm 2002), hệ thống Tòa án nhân dân được tổ chức theo 3 cấp hành chính tư pháp: tối cao, cấp tỉnh và cấp huyện.",
-      "options": {
-        "A": "Sai vì 2 cấp là hai cấp xét xử (sơ thẩm và phúc thẩm), không phải số cấp tổ chức hệ thống Tòa án nhân dân.",
-        "B": "Đúng vì theo Hiến pháp năm 1992 và Luật Tổ chức Tòa án nhân dân năm 2002, hệ thống Tòa án nhân dân được chia thành 3 cấp: Tòa án nhân dân tối cao, Tòa án nhân dân cấp tỉnh và Tòa án nhân dân cấp huyện (tương ứng với 3 cấp Tòa án quân sự).",
-        "C": "Sai vì mô hình 4 cấp (thêm Tòa án nhân dân cấp cao) được quy định từ Luật Tổ chức Tòa án nhân dân năm 2014 trên cơ sở Hiến pháp năm 2013, không phải theo Hiến pháp năm 1992.",
-        "D": "Sai vì hệ thống Tòa án nhân dân Việt Nam theo Hiến pháp năm 1992 không tổ chức thành 5 cấp."
-      }
-    },
-    "note": "Đáp án tham khảo theo Hiến pháp 1992 và Luật Tổ chức TAND 2002 (3 cấp). Lưu ý: sau Hiến pháp 2013, Luật Tổ chức TAND 2014 từng tổ chức hệ thống TAND thành 4 cấp (bổ sung TAND cấp cao)."
   },
   {
     "id": "q_0289",
@@ -8538,34 +7390,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Dù hai cá nhân cùng độ tuổi trưởng thành và có khả năng nhận thức bình thường có mức độ năng lực hành vi tương đồng, xét chung giữa các chủ thể (cá nhân ở các độ tuổi, trạng thái tâm thần khác nhau, pháp nhân, nhà nước) thì năng lực hành vi không đồng nhất như năng lực pháp luật."
-  },
-  {
-    "id": "q_0306",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, khi xét xử:",
-    "options": {
-      "A": "Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật.",
-      "B": "Hội thẩm phải phụ thuộc vào Thẩm phán trong quá trình xét xử, và tuân theo pháp luật.",
-      "C": "Thẩm phán phải phụ thuộc vào Hội thẩm trong quá trình xét xử, và phải tuân theo pháp luật.",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 130 Hiến pháp năm 1992 (và khoản 2 Điều 103 Hiến pháp năm 2013), khi xét xử, Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật.",
-      "options": {
-        "A": "Đúng vì Điều 130 Hiến pháp năm 1992 (cũng như khoản 2 Điều 103 Hiến pháp năm 2013) quy định nguyên tắc: \"Khi xét xử, Thẩm phán và Hội thẩm độc lập và chỉ tuân theo pháp luật\".",
-        "B": "Sai vì khi xét xử, Hội thẩm có vị thế độc lập, ngang quyền biểu quyết với Thẩm phán và chỉ tuân theo pháp luật, không phụ thuộc vào Thẩm phán.",
-        "C": "Sai vì Thẩm phán độc lập trong xét xử và chỉ tuân theo pháp luật, không phụ thuộc vào Hội thẩm.",
-        "D": "Sai vì phương án A trích đúng nguyên tắc hiến định về tính độc lập khi xét xử của Thẩm phán và Hội thẩm."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
     "id": "q_0307",
@@ -9324,34 +8148,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0334",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, Hội đồng nhân dân có mấy cấp:",
-    "options": {
-      "A": "2 cấp",
-      "B": "3 cấp",
-      "C": "4 cấp",
-      "D": "5 cấp"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp Việt Nam năm 1992, Hội đồng nhân dân được tổ chức ở 3 cấp hành chính địa phương: cấp tỉnh, cấp huyện và cấp xã.",
-      "options": {
-        "A": "Sai vì theo Hiến pháp 1992, đơn vị hành chính địa phương nước ta được chia thành 3 cấp, không phải 2 cấp.",
-        "B": "Đúng vì theo Điều 118 và Điều 119 Hiến pháp 1992, các đơn vị hành chính địa phương gồm 3 cấp (cấp tỉnh, cấp huyện, cấp xã) và Hội đồng nhân dân được tổ chức ở cả 3 cấp này.",
-        "C": "Sai vì toàn hệ thống cơ quan hành chính/chính quyền tính cả Trung ương mới là 4 cấp, còn Hội đồng nhân dân chỉ là cơ quan quyền lực nhà nước ở địa phương.",
-        "D": "Sai vì bộ máy hành chính theo Hiến pháp 1992 không tổ chức Hội đồng nhân dân ở 5 cấp."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Trả lời đúng theo quy định của Hiến pháp 1992 được nêu trong câu hỏi (3 cấp đơn vị hành chính địa phương)."
-  },
-  {
     "id": "q_0335",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -9487,34 +8283,6 @@
         "B": "Sai vì khái niệm phản ánh hình thức biểu hiện bên ngoài và tình trạng nguồn của pháp luật là hệ thống văn bản quy phạm pháp luật (hệ thống VBPL), không phải hệ thống pháp luật.",
         "C": "Sai vì phương án A đúng nhưng phương án B đã nhầm lẫn giữa hệ thống pháp luật với hệ thống văn bản pháp luật.",
         "D": "Sai vì phương án A nêu chính xác bản chất cơ cấu bên trong của hệ thống pháp luật."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0340",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Khẳng định nào sau đây là đúng:",
-    "options": {
-      "A": "Mỗi bản Hiến pháp Việt Nam được ban hành phản ánh bước ngoặt của một giai đoạn lịch sử xã hội Việt Nam.",
-      "B": "Hiến pháp 1946 và Hiến pháp 1992 mới phản ánh bước ngoặt của giai đoạn lịch sử xã hội Việt Nam.",
-      "C": "Chỉ có Hiến pháp 1946 mới phản ánh bước ngoặt của giai đoạn lịch sử xã hội Việt Nam.",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Các bản Hiến pháp Việt Nam qua các thời kỳ đều được ban hành tại những dấu mốc chuyển biến quan trọng, phản ánh từng bước ngoặt của lịch sử xã hội Việt Nam.",
-      "options": {
-        "A": "Đúng vì mỗi bản Hiến pháp Việt Nam (1946, 1959, 1980, 1992, 2013) đều ra đời gắn liền với một bước ngoặt phát triển lịch sử và nhiệm vụ cách mạng mới của đất nước.",
-        "B": "Sai vì các bản Hiến pháp 1959, 1980 và 2013 cũng phản ánh những bước ngoặt lịch sử quan trọng như xây dựng CNXH ở miền Bắc, thống nhất đất nước và đẩy mạnh hội nhập, đổi mới toàn diện.",
-        "C": "Sai vì không chỉ Hiến pháp 1946 mà các bản Hiến pháp kế tiếp đều đánh dấu những giai đoạn phát triển mang tính bước ngoặt của xã hội Việt Nam.",
-        "D": "Sai vì phương án A đã phản ánh đúng vai trò lịch sử của các bản Hiến pháp Việt Nam."
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
@@ -9856,34 +8624,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0353",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Thành phố nào sâu đây là thành phố trực thuộc trung ương:",
-    "options": {
-      "A": "Thành phố Đà Nẵng",
-      "B": "Thành phố Cần Thơ",
-      "C": "Cả A và B đều đúng",
-      "D": "Cả A và B đều sai"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Đà Nẵng và Cần Thơ đều là thành phố trực thuộc trung ương của Việt Nam (cùng với Hà Nội, TP. Hồ Chí Minh, Hải Phòng, và từ 01/01/2025 có thêm Thành phố Huế).",
-      "options": {
-        "A": "Sai vì chỉ chọn Đà Nẵng là thiếu sót do Cần Thơ cũng là thành phố trực thuộc trung ương.",
-        "B": "Sai vì chỉ chọn Cần Thơ là thiếu sót do Đà Nẵng cũng là thành phố trực thuộc trung ương.",
-        "C": "Đúng vì cả thành phố Đà Nẵng và thành phố Cần Thơ đều là các thành phố trực thuộc trung ương của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
-        "D": "Sai vì cả Đà Nẵng và Cần Thơ đều là thành phố trực thuộc trung ương nên không thể chọn phương án cả hai đều sai."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Từ ngày 01/01/2025, Việt Nam có thêm Thành phố Huế trở thành thành phố trực thuộc trung ương theo Nghị quyết 175/2024/QH15."
-  },
-  {
     "id": "q_0354",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -9994,62 +8734,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0358",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, người được bầu vào chức danh Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, có thể được làm tối đa mấy nhiệm kỳ:",
-    "options": {
-      "A": "1 nhiệm kỳ",
-      "B": "2 nhiệm kỳ",
-      "C": "3 nhiệm kỳ",
-      "D": "Không giới hạn nhiệm kỳ"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Hiến pháp năm 1992 (cũng như Hiến pháp năm 2013) không quy định giới hạn số nhiệm kỳ tối đa đối với Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ, Bộ trưởng và Thủ trưởng cơ quan ngang bộ.",
-      "options": {
-        "A": "Sai vì Hiến pháp 1992 không giới hạn các chức danh lãnh đạo chủ chốt của Nhà nước chỉ được giữ tối đa 1 nhiệm kỳ.",
-        "B": "Sai vì Hiến pháp 1992 chỉ quy định nhiệm kỳ của các chức danh này theo nhiệm kỳ Quốc hội (5 năm), không quy định giới hạn tối đa 2 nhiệm kỳ.",
-        "C": "Sai vì Hiến pháp 1992 không đặt ra trần tối đa 3 nhiệm kỳ đối với các chức danh nêu trên.",
-        "D": "Đúng vì Hiến pháp 1992 quy định nhiệm kỳ của Chủ tịch nước, Chủ tịch Quốc hội, Thủ tướng Chính phủ và các thành viên Chính phủ theo nhiệm kỳ Quốc hội, nhưng không giới hạn số nhiệm kỳ tối đa mà một người có thể đảm nhiệm."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Hiến pháp 2013 hiện hành cũng không quy định giới hạn số nhiệm kỳ tối đa đối với các chức danh này."
-  },
-  {
-    "id": "q_0359",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Hiến pháp Việt Nam 1992, Chính phủ Nước CHXHCN Việt Nam:",
-    "options": {
-      "A": "Do Chủ tịch nước giới thiệu",
-      "B": "Do QH bầu theo sự giới thiệu của Chủ tịch nước",
-      "C": "Do nhân dân bầu ra",
-      "D": "Do ĐCS bầu ra"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992, Chính phủ do Quốc hội thành lập thông qua việc bầu Thủ tướng Chính phủ theo đề nghị của Chủ tịch nước và phê chuẩn các thành viên Chính phủ theo đề nghị của Thủ tướng.",
-      "options": {
-        "A": "Sai vì Chủ tịch nước chỉ có quyền đề nghị Quốc hội bầu Thủ tướng Chính phủ và căn cứ vào nghị quyết của Quốc hội để bổ nhiệm thành viên khác của Chính phủ, không tự mình lập ra Chính phủ.",
-        "B": "Đúng vì theo Hiến pháp 1992, Chính phủ do Quốc hội thành lập (Quốc hội bầu Thủ tướng theo đề nghị/giới thiệu của Chủ tịch nước và phê chuẩn các thành viên khác của Chính phủ).",
-        "C": "Sai vì nhân dân trực tiếp bầu ra đại biểu Quốc hội và đại biểu HĐND, không trực tiếp bầu ra Chính phủ.",
-        "D": "Sai vì Đảng Cộng sản Việt Nam lãnh đạo Nhà nước và xã hội nhưng không phải cơ quan bầu ra Chính phủ; thẩm quyền bầu và phê chuẩn Chính phủ thuộc về Quốc hội."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Cụ thể theo Điều 84 và Điều 103 Hiến pháp 1992, Quốc hội bầu Thủ tướng Chính phủ theo đề nghị của Chủ tịch nước và phê chuẩn đề nghị của Thủ tướng về việc bổ nhiệm các thành viên khác của Chính phủ."
   },
   {
     "id": "q_0360",
@@ -10164,34 +8848,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0364",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo Điều 17 Hiến pháp Việt Nam 1992, quy định về chế độ sở hữu đối với đất đai, thì:",
-    "options": {
-      "A": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đối với đất đai.",
-      "B": "Tổ chức có quyền sở hữu đối với đất đai, còn cá nhân, hộ gia đình tổ hợp tác chỉ có quyền sử dụng đối với đất đai.",
-      "C": "Cá nhân, tổ chức, hộ gia đình, tổ hợp tác có quyền sở hữu đối với đất đai.",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 17 Hiến pháp 1992 (và Điều 53 Hiến pháp 2013), đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu; cá nhân, tổ chức, hộ gia đình và tổ hợp tác chỉ có quyền sử dụng đất.",
-      "options": {
-        "A": "Đúng vì theo Điều 17 và Điều 18 Hiến pháp 1992, đất đai thuộc sở hữu toàn dân do Nhà nước thống nhất quản lý, nên cá nhân, tổ chức, hộ gia đình, tổ hợp tác chỉ có quyền sử dụng đất.",
-        "B": "Sai vì tổ chức cũng không có quyền sở hữu đối với đất đai mà chỉ được Nhà nước giao đất hoặc cho thuê đất để sử dụng.",
-        "C": "Sai vì đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu, không thuộc quyền sở hữu của cá nhân, tổ chức, hộ gia đình hay tổ hợp tác.",
-        "D": "Sai vì phương án A đã nêu đúng nguyên tắc chế độ sở hữu đất đai theo Hiến pháp 1992."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định đất đai thuộc sở hữu toàn dân vẫn được giữ nguyên tại Điều 53 Hiến pháp 2013 và Luật Đất đai 2024."
-  },
-  {
     "id": "q_0365",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -10220,34 +8876,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
   },
   {
-    "id": "q_0366",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Bản Hiến pháp đang có hiệu lực của Nhà nước CHXHCN Việt Nam:",
-    "options": {
-      "A": "Hiến pháp 1992",
-      "B": "Hiến pháp 1992 và Hiến pháp 1980",
-      "C": "Hiến pháp 1992, Hiến pháp 1980 và Hiến pháp 1959",
-      "D": "Hiến pháp 1992, Hiến pháp 1980, Hiến pháp 1959 và Hiến pháp 1946"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tại mỗi thời điểm chỉ có một bản Hiến pháp có hiệu lực pháp lý cao nhất (trong bối cảnh đề gốc trước năm 2014 là Hiến pháp 1992; hiện nay là Hiến pháp 2013).",
-      "options": {
-        "A": "Đúng vì trong bốn phương án được liệt kê (tại thời điểm biên soạn bộ đề trước năm 2014), chỉ có Hiến pháp năm 1992 (đã được sửa đổi, bổ sung năm 2001) đang có hiệu lực thi hành, còn các bản Hiến pháp trước đó đã hết hiệu lực.",
-        "B": "Sai vì Hiến pháp năm 1980 đã hết hiệu lực khi Hiến pháp năm 1992 được ban hành; tại một thời điểm chỉ có một bản Hiến pháp có hiệu lực.",
-        "C": "Sai vì Hiến pháp năm 1959 và Hiến pháp năm 1980 đều đã hết hiệu lực, không còn song song tồn tại với Hiến pháp năm 1992.",
-        "D": "Sai vì các bản Hiến pháp 1946, 1959 và 1980 đều đã hết hiệu lực sau khi có bản Hiến pháp mới thay thế."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: Đề gốc biên soạn trước năm 2014 khi Hiến pháp 1992 còn hiệu lực; hiện nay bản Hiến pháp đang có hiệu lực là Hiến pháp năm 2013 (có hiệu lực từ ngày 01/01/2014)."
-  },
-  {
     "id": "q_0367",
     "source": "700 câu trắc nghiệm",
     "sources": [
@@ -10271,34 +8899,6 @@
         "B": "Đúng vì theo Quyết định 188/1999/QĐ-TTg về chế độ tuần làm việc 40 giờ và quy định của pháp luật lao động, cán bộ, công chức, viên chức làm việc 5 ngày/tuần (từ thứ Hai đến thứ Sáu, mỗi ngày 8 giờ, nghỉ thứ Bảy và Chủ nhật).",
         "C": "Sai vì chế độ làm việc 6 ngày/tuần áp dụng tối đa cho khu vực doanh nghiệp theo thời giờ làm việc 48 giờ/tuần, không phải chế độ chung của cán bộ, công chức, viên chức.",
         "D": "Sai vì pháp luật lao động quy định người lao động, cán bộ, công chức, viên chức phải có ít nhất 1 ngày nghỉ hàng tuần, không làm việc 7 ngày/tuần."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0368",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định Hiến pháp Việt Nam 1992, cơ quan nào sau đây có chức năng xét xử:",
-    "options": {
-      "A": "Chính phủ",
-      "B": "Quốc hội",
-      "C": "Tòa án nhân dân",
-      "D": "Cả A, B và C đều đúng"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp năm 1992 (Điều 127), Tòa án nhân dân là cơ quan duy nhất thực hiện chức năng xét xử của nước CHXHCN Việt Nam.",
-      "options": {
-        "A": "Sai vì Chính phủ là cơ quan chấp hành của Quốc hội, cơ quan hành chính nhà nước cao nhất, thực hiện chức năng hành pháp chứ không có chức năng xét xử.",
-        "B": "Sai vì Quốc hội là cơ quan đại biểu cao nhất của nhân dân, cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập hiến, lập pháp và giám sát tối cao chứ không thực hiện chức năng xét xử.",
-        "C": "Đúng vì theo Điều 127 Hiến pháp năm 1992 (nay là Điều 102 Hiến pháp năm 2013), Tòa án nhân dân là cơ quan xét xử của nước CHXHCN Việt Nam.",
-        "D": "Sai vì chỉ có Tòa án nhân dân có chức năng xét xử; Chính phủ và Quốc hội đều không có chức năng này nên A và B sai."
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
@@ -11450,34 +10050,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý về mặt thuật ngữ chuẩn, \"Sở\" là cơ quan chuyên môn thuộc UBND cấp tỉnh, không phải \"đơn vị hành chính\"."
-  },
-  {
-    "id": "q_0410",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Hiến pháp",
-    "type": "mcq",
-    "question": "Theo quy định của Hiến pháp Việt Nam 1992, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương:",
-    "options": {
-      "A": "Đại diện cho quyền lợi nhân dân địa phương nơi được bầu ra.",
-      "B": "Đại diện cho quyền lợi của nhân dân cả nước.",
-      "C": "Đại diện cho quyền lợi của nhân dân cả nước và đại diện cho quyền lợi của nhân dân địa phương nơi được bầu ra.",
-      "D": "Cả A, B và C đều sai"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Hiến pháp 1992, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho nhân dân địa phương nơi được bầu ra.",
-      "options": {
-        "A": "Đúng vì theo Điều 119 Hiến pháp 1992, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương bầu ra và đại diện cho ý chí, nguyện vọng, quyền lợi của nhân dân địa phương đó.",
-        "B": "Sai vì cơ quan đại diện cho ý chí, nguyện vọng của nhân dân cả nước là Quốc hội, không phải Hội đồng nhân dân.",
-        "C": "Sai vì Hội đồng nhân dân chỉ đại diện cho nhân dân ở đơn vị hành chính địa phương nơi bầu ra mình, không đại diện cho nhân dân cả nước.",
-        "D": "Sai vì phương án A đã nêu đúng vị trí đại diện của Hội đồng nhân dân."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Quy định tại Điều 119 Hiến pháp 1992 (sửa đổi, bổ sung 2001) và được kế thừa tại Điều 113 Hiến pháp 2013."
   },
   {
     "id": "q_0411",
@@ -13382,34 +11954,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
-  },
-  {
-    "id": "q_0479",
-    "source": "700 câu trắc nghiệm",
-    "sources": [
-      "700 câu trắc nghiệm"
-    ],
-    "topic": "Luật Tố tụng & Khác",
-    "type": "mcq",
-    "question": "Khi một vụ án dân sự không có ai khởi kiện, quyền khởi tố vụ án dân sự đó thuộc về:",
-    "options": {
-      "A": "Viện kiểm sát có quyền khởi tố để bảo vệ lợi ích chung.",
-      "B": "Tòa có quyền khởi tố để bảo vệ lợi ích chung.",
-      "C": "Cả A và B đều đúng",
-      "D": "Cả A và B đều sai"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Bộ luật Tố tụng dân sự 2015, cả Tòa án và Viện kiểm sát đều không có quyền khởi tố vụ án dân sự khi không có ai khởi kiện.",
-      "options": {
-        "A": "Sai vì theo Bộ luật Tố tụng dân sự 2015, Viện kiểm sát thực hiện chức năng kiểm sát việc tuân theo pháp luật trong tố tụng dân sự chứ không có quyền khởi tố vụ án dân sự (hơn nữa tố tụng dân sự dùng thuật ngữ khởi kiện, không dùng khởi tố).",
-        "B": "Sai vì Tòa án chỉ thụ lý giải quyết vụ việc dân sự khi có đơn khởi kiện, đơn yêu cầu hợp pháp, không có quyền tự mình khởi tố hay khởi kiện vụ án dân sự.",
-        "C": "Sai vì theo BLTTDS 2015 cả A và B đều không đúng.",
-        "D": "Đúng vì theo BLTTDS 2015, cả Tòa án và Viện kiểm sát đều không có quyền khởi tố vụ án dân sự; quyền khởi kiện để bảo vệ lợi ích công cộng thuộc về các cơ quan, tổ chức theo quy định tại Điều 187 BLTTDS 2015."
-      }
-    },
-    "note": "Đáp án tham khảo theo Bộ luật Tố tụng dân sự 2015 (đề gốc không kèm đáp án). Lưu ý: Pháp lệnh Thủ tục giải quyết các vụ án dân sự 1989 từng cho phép Viện kiểm sát khởi tố vụ án dân sự (nếu theo luật cũ sẽ là A); từ BLTTDS 2004 và 2015, Tòa án và VKS không khởi tố vụ án dân sự mà quyền khởi kiện bảo vệ lợi ích chung thuộc về các cơ quan, tổ chức, cá nhân theo Điều 187 BLTTDS 2015 (từ 01/01/2026 có thí điểm VKS khởi kiện dân sự công ích tại một số địa phương theo NQ 205/2025/QH15)."
   },
   {
     "id": "q_0480",
@@ -17280,34 +15824,6 @@
     "note": "Lưu ý lỗi đáp án gốc trong đề PDF: theo Hiến pháp 2013 (Điều 70, 88), Quốc hội mới có quyền bầu, miễn nhiệm, bãi nhiệm Thủ tướng, Chánh án TAND tối cao, Viện trưởng VKSND tối cao và phê chuẩn đề nghị bổ nhiệm, miễn nhiệm, cách chức Bộ trưởng; Chủ tịch nước chỉ căn cứ nghị quyết của Quốc hội để ra quyết định bổ nhiệm, miễn nhiệm, cách chức các Bộ trưởng (không phải bầu, miễn nhiệm, bãi nhiệm)."
   },
   {
-    "id": "q_0621",
-    "source": "Tổng hợp câu hỏi trắc nghiệm",
-    "sources": [
-      "Tổng hợp câu hỏi trắc nghiệm"
-    ],
-    "topic": "Lý luận Nhà nước & Pháp luật",
-    "type": "mcq",
-    "question": "Một công ty xả chất thải ra sông làm cá chết hàng loạt, gây ô nhiễm nặng môi trường. Trách nhiệm pháp lý áp dụng đối với công ty này là:",
-    "options": {
-      "A": "Trách nhiệm hành chính.",
-      "B": "Trách nhiệm hình sự.",
-      "C": "Trách nhiệm hành chính và trách nhiệm dân sự.",
-      "D": "Trách nhiệm hình sự và trách nhiệm dân sự."
-    },
-    "correct": "C",
-    "correct_from_pdf": true,
-    "explanation": {
-      "summary": "Hành vi xả thải gây ô nhiễm môi trường nghiêm trọng có thể làm phát sinh trách nhiệm công (hành chính hoặc hình sự đối với pháp nhân thương mại theo BLHS 2015) đồng thời với trách nhiệm dân sự bồi thường thiệt hại ngoài hợp đồng.",
-      "options": {
-        "A": "Sai vì ngoài việc bị xử phạt vi phạm hành chính, công ty còn phải chịu trách nhiệm dân sự bồi thường thiệt hại về nguồn lợi thủy sản và môi trường cho các bên bị ảnh hưởng.",
-        "B": "Sai vì trong bộ đề truyền thống dựa trên BLHS 1999, pháp nhân không chịu trách nhiệm hình sự; kể cả theo BLHS 2015, bên cạnh trách nhiệm hình sự (nếu cấu thành tội phạm) công ty vẫn phải bồi thường thiệt hại dân sự.",
-        "C": "Đúng vì theo đáp án gốc (dựa trên pháp luật giai đoạn BLHS 1999), hành vi xả thải gây ô nhiễm của công ty làm phát sinh đồng thời trách nhiệm hành chính (nộp phạt, khắc phục hậu quả) và trách nhiệm dân sự (bồi thường thiệt hại cho người dân nuôi, đánh bắt cá).",
-        "D": "Sai vì tại thời điểm biên soạn đề (trước khi BLHS 2015 có hiệu lực), pháp nhân chưa bị truy cứu trách nhiệm hình sự; trường hợp xét theo BLHS 2015 thì khi đã xử lý hình sự pháp nhân về cùng hành vi sẽ không xử phạt vi phạm hành chính trùng lặp."
-      }
-    },
-    "note": "Theo BLHS 1999 (thời điểm biên soạn bộ đề gốc), pháp nhân không phải chủ thể của tội phạm nên chỉ chịu trách nhiệm hành chính và dân sự. Hiện nay theo BLHS 2015 (sửa đổi, bổ sung 2017), pháp nhân thương mại có thể phải chịu trách nhiệm hình sự về tội gây ô nhiễm môi trường (Điều 235) nếu đủ yếu tố cấu thành tội phạm."
-  },
-  {
     "id": "q_0622",
     "source": "Tổng hợp câu hỏi trắc nghiệm",
     "sources": [
@@ -18442,36 +16958,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0665",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Lao động",
-    "type": "mcq",
-    "question": "Người lao động làm việc theo hợp đồng lao động nào sau đây có quyền đơn phương chấm dứt hợp đồng lao động, nhưng phải báo cho người sử dụng lao động biết trước ít nhất 45 ngày?",
-    "options": {
-      "A": "Hợp đồng lao động không xác định thời hạn",
-      "B": "Hợp đồng lao động xác định thời hạn từ đủ 12 tháng đến 36 tháng",
-      "C": "Hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng.",
-      "D": "A, B đúng",
-      "E": "A, B và C đúng"
-    },
-    "correct": "A",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Người lao động làm việc theo hợp đồng lao động không xác định thời hạn khi đơn phương chấm dứt hợp đồng phải báo trước ít nhất 45 ngày (Điều 35 BLLĐ 2019, Điều 37 BLLĐ 2012).",
-      "options": {
-        "A": "Đúng vì theo khoản 3 Điều 37 BLLĐ 2012 (và điểm a khoản 1 Điều 35 BLLĐ 2019), người lao động làm việc theo hợp đồng lao động không xác định thời hạn có quyền đơn phương chấm dứt hợp đồng nhưng phải báo trước ít nhất 45 ngày.",
-        "B": "Sai vì hợp đồng lao động xác định thời hạn từ đủ 12 tháng đến 36 tháng chỉ phải báo trước ít nhất 30 ngày (hoặc 03 ngày trong một số trường hợp theo BLLĐ 2012).",
-        "C": "Sai vì hợp đồng lao động theo mùa vụ hoặc công việc nhất định dưới 12 tháng (BLLĐ 2012) chỉ phải báo trước ít nhất 03 ngày làm việc (hoặc 30 ngày tùy trường hợp, hiện nay là 03 ngày làm việc với HĐLĐ dưới 12 tháng theo BLLĐ 2019).",
-        "D": "Sai vì A đúng nhưng B sai về thời hạn báo trước (30 ngày chứ không phải 45 ngày).",
-        "E": "Sai vì chỉ có A đúng, còn B và C đều có thời hạn báo trước ngắn hơn 45 ngày."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Đề dùng phân loại 3 loại HĐLĐ của BLLĐ 2012 (từ 01/01/2021 theo BLLĐ 2019 chỉ còn 2 loại HĐLĐ là không xác định thời hạn và xác định thời hạn, nhưng thời hạn báo trước ít nhất 45 ngày đối với HĐLĐ không xác định thời hạn vẫn giữ nguyên tại Điều 35 BLLĐ 2019)."
-  },
-  {
     "id": "q_0666",
     "source": "Đề thi cuối kì (tham khảo)",
     "sources": [
@@ -18562,36 +17048,6 @@
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)."
   },
   {
-    "id": "q_0669",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "Trần M bị xét xử theo khoản 1 Điều 136 BLHS “Người nào cướp giật tài sản của người khác, thì bị phạt tù từ một năm đến năm năm”. Vậy Tòa có thể xem xét cho Trần M hưởng án treo được không?",
-    "options": {
-      "A": "Có thể, nếu Trần M bị kết án ba năm tù",
-      "B": "Có thể, nếu Trần M bị kết án dưới ba năm tù",
-      "C": "Có thể, nếu Trần M không phạm tội mới trong thời gian thử thách",
-      "D": "A và B đúng",
-      "E": "A, B và C đúng"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tòa án có thể xem xét cho hưởng án treo khi mức phạt tù được tuyên không quá 03 năm (tức dưới 03 năm hoặc bằng 03 năm) kèm các điều kiện về nhân thân, giảm nhẹ (Điều 65 BLHS 2015).",
-      "options": {
-        "A": "Sai vì chưa đầy đủ, mức phạt tù \"không quá 03 năm\" bao gồm cả trường hợp bị kết án dưới 03 năm tù (phương án B).",
-        "B": "Sai vì chưa đầy đủ, trường hợp bị kết án đúng 03 năm tù (phương án A) vẫn thỏa mãn điều kiện \"không quá 03 năm\".",
-        "C": "Sai vì việc không phạm tội mới trong thời gian thử thách là nghĩa vụ sau khi đã được cho hưởng án treo, không phải điều kiện để Tòa xem xét tuyên án treo.",
-        "D": "Đúng vì theo khoản 1 Điều 65 BLHS 2015 (và khoản 1 Điều 60 BLHS 1999), Tòa án có thể xem xét cho hưởng án treo khi xử phạt tù không quá 03 năm (tức là dưới 03 năm tù hoặc bằng 03 năm tù) nếu đáp ứng đủ các điều kiện khác về nhân thân và tình tiết giảm nhẹ.",
-        "E": "Sai vì A và B đúng nhưng C sai về bản chất điều kiện xét hưởng án treo."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Điều 136 được trích theo BLHS 1999 (tương ứng Điều 171 BLHS 2015); điều kiện mức phạt tù không quá 03 năm để xét hưởng án treo vẫn giữ nguyên."
-  },
-  {
     "id": "q_0670",
     "source": "Đề thi cuối kì (tham khảo)",
     "sources": [
@@ -18618,94 +17074,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Cách tính quy đổi tạm giam và tổng hợp hình phạt nhiều bản án áp dụng giống nhau theo cả BLHS 1999 và BLHS 2015."
-  },
-  {
-    "id": "q_0671",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "Nam (19 tuổi) phạm tội theo khoản 1 Điều 110 BLHS “Người nào đối xử tàn ác với người lệ thuộc mình thì bị phạt cảnh cáo, cải tạo không giam giữ đến một năm hoặc phạt tù từ ba tháng đến hai năm” nên bị Tòa phạt ba tháng cải tạo không giam giữ. Việc Tòa tuyên án như vậy đúng hay sai?",
-    "options": {
-      "A": "Đúng, vì khoản 1 Điều 110 BLHS có quy định hình phạt cải tạo không giam giữ",
-      "B": "Đúng, vì hình phạt cải tạo không giam giữ được áp dụng cho tội ít nghiêm trọng;",
-      "C": "Sai, vì khoản 1 Điều 110 BLHS quy định phải phạt đến 1 năm cải tạo không giam giữ",
-      "D": "Sai, vì Nam 19 tuổi nên không được áp dụng hình phạt cải tạo không giam giữ",
-      "E": "A, B, C và D đều sai"
-    },
-    "correct": "E",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Tòa tuyên phạt 03 tháng cải tạo không giam giữ là sai vì mức tối thiểu của hình phạt này theo luật là 06 tháng (Điều 36 BLHS 2015); do đó cả 4 phương án A, B, C, D đều sai.",
-      "options": {
-        "A": "Sai vì dù khoản 1 Điều 110 có quy định hình phạt cải tạo không giam giữ, Tòa tuyên mức 03 tháng là trái luật do mức tối thiểu của hình phạt này là 06 tháng (Điều 36 BLHS 2015, Điều 31 BLHS 1999).",
-        "B": "Sai vì việc tuyên phạt 03 tháng cải tạo không giam giữ vẫn sai do vi phạm mức sàn 06 tháng của loại hình phạt này.",
-        "C": "Sai vì \"đến 01 năm\" là mức trần tối đa của khung hình phạt trong điều luật, không có nghĩa Tòa bắt buộc phải tuyên đủ 01 năm.",
-        "D": "Sai vì Nam 19 tuổi là người đã thành niên, hoàn toàn đủ điều kiện bị áp dụng hình phạt cải tạo không giam giữ nếu phạm tội ít nghiêm trọng hoặc nghiêm trọng.",
-        "E": "Đúng vì cả A, B, C và D đều lập luận sai (Tòa tuyên 03 tháng cải tạo không giam giữ là sai luật vì mức tối thiểu của hình phạt này là 06 tháng, không phải vì các lý do nêu ở C hay D)."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Điều 110 được trích theo BLHS 1999 (tương ứng Điều 140 BLHS 2015); mức tối thiểu của hình phạt cải tạo không giam giữ vẫn là 06 tháng theo cả hai Bộ luật."
-  },
-  {
-    "id": "q_0672",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "Lê A (15 tuổi) chủ động rủ rê Nguyễn H (19 tuổi) cướp giật tài sản nên bị tòa xử theo khoản 1 Điều 136 BLHS (người nào cướp giật tài sản của người khác, thì bị phạt tù từ một năm đến năm năm). Tòa tuyên phạt Lê A một năm rưỡi tù và Nguyễn H hai năm tù. Việc tuyên án này sai ở nội dung nào sau đây?",
-    "options": {
-      "A": "Sai, vì Lê A chủ động rủ rê Nguyễn H phạm tội nên hình phạt Lê A phải nặng hơn",
-      "B": "Sai, vì hai người cùng phạm tội nên hình phạt phải bằng nhau",
-      "C": "Sai, vì Lê A mới 15 tuổi nên không bị áp dụng hình phạt trong tình huống này",
-      "D": "Sai, vì đây là tội nghiêm trọng nên chỉ áp dụng cho người đã thành niên",
-      "E": "A, B, C và D đúng"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Người từ đủ 14 tuổi đến dưới 16 tuổi không phải chịu trách nhiệm hình sự về khoản 1 tội cướp giật tài sản (tội phạm nghiêm trọng có mức cao nhất 05 năm tù), nên Lê A không bị áp dụng hình phạt (Điều 12 BLHS 2015).",
-      "options": {
-        "A": "Sai vì Lê A mới 15 tuổi và khoản 1 Điều 136 là tội phạm nghiêm trọng nên Lê A không phải chịu trách nhiệm hình sự trong trường hợp này.",
-        "B": "Sai vì trong đồng phạm không bắt buộc hình phạt phải bằng nhau mà phải cá thể hóa theo tính chất, mức độ tham gia và nhân thân, độ tuổi từng người; hơn nữa Lê A không phải chịu TNHS.",
-        "C": "Đúng vì theo khoản 2 Điều 12 BLHS 2015 (và BLHS 1999), người từ đủ 14 tuổi đến dưới 16 tuổi chỉ chịu TNHS về tội phạm rất nghiêm trọng hoặc đặc biệt nghiêm trọng; khoản 1 Điều 136 có khung tối đa 05 năm tù là tội phạm nghiêm trọng nên Lê A (15 tuổi) không bị truy cứu TNHS và không bị áp dụng hình phạt.",
-        "D": "Sai vì người từ đủ 16 tuổi đến dưới 18 tuổi (chưa thành niên) vẫn phải chịu trách nhiệm hình sự về mọi tội phạm, kể cả tội nghiêm trọng.",
-        "E": "Sai vì chỉ có C đúng, còn A, B và D đều sai."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Điều 136 được trích theo BLHS 1999 (tương ứng Điều 171 BLHS 2015); theo cả hai Bộ luật, người từ đủ 14 đến dưới 16 tuổi không phải chịu TNHS về khoản 1 tội cướp giật tài sản."
-  },
-  {
-    "id": "q_0673",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "Tín phạm tội hành hạ người khác theo khoản 1 Điều 110 BLHS “Người nào đối xử tàn ác với người lệ thuộc mình thì bị phạt cảnh cáo, cải tạo không giam giữ đến một năm hoặc phạt tù từ ba tháng đến hai năm” vào ngày 1.9.2004 nhưng không bị bắt cũng không bỏ trốn. Ngày 1.4.2007, Tín phạm tội trộm cắp (tội rất nghiêm trọng). Đến ngày 1.3.2014, cơ quan chức năng có quyền khởi tố Tín về tội hành hạ người khác được không?",
-    "options": {
-      "A": "Không, vì tội này có thời hiệu truy cứu trách nhiệm hình sự là 5 năm, kể từ ngày 1.9.2004;",
-      "B": "Không, vì tội này có thời hiệu truy cứu trách nhiệm hình sự là 5 năm, kể từ ngày 1.4.2007",
-      "C": "Được, vì thời hiệu truy cứu trách nhiệm hình sự đối với tội này vẫn còn;",
-      "D": "A và B đúng"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Điều 23 BLHS 1999 (nay là Điều 27 BLHS 2015), nếu trong thời hiệu truy cứu TNHS người phạm tội lại phạm tội mới có khung hình phạt cao nhất trên 1 năm tù thì thời hiệu đối với tội cũ được tính lại kể từ ngày phạm tội mới. Do đó thời hiệu 5 năm đối với tội hành hạ người khác được tính lại từ 1.4.2007 và đã hết vào 1.4.2012.",
-      "options": {
-        "A": "Sai vì thời hiệu truy cứu trách nhiệm hình sự 5 năm ban đầu kể từ ngày 1.9.2004 đã bị ngắt quãng và phải tính lại khi Tín phạm tội mới rất nghiêm trọng vào ngày 1.4.2007.",
-        "B": "Đúng vì tội hành hạ người khác theo khoản 1 Điều 110 BLHS 1999 có khung tối đa 2 năm tù (tội ít nghiêm trọng, thời hiệu 5 năm), nhưng ngày 1.4.2007 Tín lại phạm tội mới rất nghiêm trọng nên thời gian đã qua không tính và thời hiệu 5 năm được tính lại từ ngày 1.4.2007, hết hạn vào ngày 1.4.2012 (trước ngày 1.3.2014).",
-        "C": "Sai vì tính từ ngày phạm tội mới 1.4.2007 đến ngày 1.3.2014 đã gần 7 năm, vượt quá thời hiệu 5 năm của tội ít nghiêm trọng nên không còn quyền khởi tố.",
-        "D": "Sai vì phương án A nêu sai mốc bắt đầu tính lại thời hiệu (phải tính lại từ ngày 1.4.2007 chứ không phải 1.9.2004)."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Điều 110 BLHS 1999 (nay tương ứng Điều 140 BLHS 2015); quy định tính lại thời hiệu truy cứu TNHS tương ứng Điều 23 BLHS 1999 và Điều 27 BLHS 2015."
   },
   {
     "id": "q_0674",
@@ -18736,36 +17104,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Căn cứ theo thủ tục giám đốc thẩm quy định tại BLTTHS 2003 (Điều 273) và BLTTHS 2015 (Điều 371)."
-  },
-  {
-    "id": "q_0675",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Hình sự",
-    "type": "mcq",
-    "question": "A phạm tội theo khoản 1 Điều 120 BLHS (có khung hình phạt từ từ 3 năm đến 10 năm). Tại Tòa, Viện kiểm sát đề nghị mức án từ 5 đến 7 năm tù giam. Trong tình huống này Hội đồng xét xử không có quyền phạt A:",
-    "options": {
-      "A": "Dưới 5 năm tù",
-      "B": "Trên 7 năm tù",
-      "C": "Trên 10 năm tù",
-      "D": "A, B, C sai",
-      "E": "A, B, C đúng"
-    },
-    "correct": "C",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Khi xét xử, Hội đồng xét xử độc lập và không bị ràng buộc bởi mức hình phạt do Viện kiểm sát đề nghị, nhưng không được tuyên mức phạt vượt quá giới hạn tối đa của khung hình phạt áp dụng (10 năm tù).",
-      "options": {
-        "A": "Sai vì Tòa án xét xử độc lập, không bị ràng buộc bởi mức án 5–7 năm do Viện kiểm sát đề nghị nên vẫn có quyền phạt A dưới 5 năm tù (trong khung 3–10 năm hoặc dưới khung nếu đủ điều kiện giảm nhẹ đặc biệt).",
-        "B": "Sai vì Hội đồng xét xử không bị giới hạn bởi mức trần 7 năm do Viện kiểm sát đề nghị và hoàn toàn có quyền tuyên phạt trên 7 năm (đến 10 năm tù) theo khung hình phạt của khoản 1 Điều 120.",
-        "C": "Đúng vì khi xét xử và kết tội A theo khoản 1 Điều 120 BLHS (khung hình phạt từ 3 đến 10 năm tù), Hội đồng xét xử không được phép quyết định hình phạt vượt quá mức cao nhất của khung hình phạt là 10 năm tù.",
-        "D": "Sai vì phương án C đúng (Hội đồng xét xử không được phạt trên 10 năm tù theo khoản 1 Điều 120).",
-        "E": "Sai vì các phương án A và B đều sai do Hội đồng xét xử không bị ràng buộc vào mức án đề nghị của Viện kiểm sát."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Nguyên tắc quyết định hình phạt trong khung hình phạt quy định tại BLHS 1999 / BLHS 2015 và nguyên tắc xét xử độc lập tại BLTTHS."
   },
   {
     "id": "q_0676",
@@ -19088,36 +17426,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Theo Điều 654 BLDS 2005 (nay là Điều 632 BLDS 2015), người thừa kế theo di chúc hoặc theo pháp luật (bao gồm cả các hàng thừa kế) không được làm chứng lập di chúc."
-  },
-  {
-    "id": "q_0687",
-    "source": "Đề thi cuối kì (tham khảo)",
-    "sources": [
-      "Đề thi cuối kì (tham khảo)"
-    ],
-    "topic": "Luật Dân sự & Thừa kế",
-    "type": "mcq",
-    "question": "Ông Trần Lâm lập di chúc ngày 1.1.2000. Trong di chúc ông Lâm nêu rõ việc chia thừa kế chỉ được thực hiện sớm nhất sau ba năm ông chết. Ngày 1.9.2001 ông Lâm chết. Ngày 1.3.2010 những người thừa kế tiến hành chia di sản. Trong trường hợp do có nhiều bất đồng trong việc chia thừa kế nên ngày 7.1.2014 những người thừa kế nộp đơn yêu cầu thì Tòa có được giải quyết không?",
-    "options": {
-      "A": "Có, vì đây là tranh chấp liên quan đến pháp luật nên Tòa phải giải quyết",
-      "B": "Có, vì thời hiệu chia thừa kế trong tình huống này vẫn còn",
-      "C": "Không, vì đã hết thời hiệu để yêu cầu Tòa giải quyết chia thừa kế",
-      "D": "A, B đúng",
-      "E": "A, B, và C đều sai"
-    },
-    "correct": "B",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Do di chúc hạn chế chia di sản trong 3 năm sau khi chết (đến 1.9.2004) và các đồng thừa kế đã tiến hành chia di sản vào ngày 1.3.2010 (trong hạn 10 năm), đến ngày 7.1.2014 thời hiệu yêu cầu Tòa án giải quyết chia thừa kế vẫn còn.",
-      "options": {
-        "A": "Sai vì lý do \"là tranh chấp liên quan đến pháp luật nên Tòa phải giải quyết\" là không chính xác; việc Tòa án thụ lý, giải quyết còn phụ thuộc vào thẩm quyền, điều kiện khởi kiện và thời hiệu theo quy định của pháp luật tố tụng.",
-        "B": "Đúng vì di chúc hạn chế chia di sản trong 3 năm đầu (đến 1.9.2004 mới được chia) và ngày 1.3.2010 các thừa kế đã tiến hành chia di sản (trong thời hạn 10 năm, làm phát sinh sự thừa nhận/bắt đầu lại thời hiệu theo Điều 162 BLDS 2005), nên đến ngày 7.1.2014 thời hiệu chia thừa kế vẫn còn.",
-        "C": "Sai vì không thể chỉ cộng máy móc 10 năm từ ngày 1.9.2001 mà bỏ qua thời gian 3 năm di chúc hạn chế phân chia cũng như sự kiện ngày 1.3.2010 các thừa kế đã tiến hành chia di sản.",
-        "D": "Sai vì lý giải ở phương án A không đúng về căn cứ pháp lý để Tòa án giải quyết vụ án.",
-        "E": "Sai vì phương án B là nhận định đúng."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Tại thời điểm 7.1.2014 áp dụng BLDS 2005: thời hiệu chưa hết do 3 năm đầu (1.9.2001–1.9.2004) bị di chúc hạn chế chưa được phân chia và ngày 1.3.2010 các thừa kế đã tiến hành chia (làm bắt đầu lại thời hiệu theo Điều 162 BLDS 2005). Lưu ý hiện nay theo Điều 623 BLDS 2015, thời hiệu yêu cầu chia di sản là 30 năm đối với bất động sản và 10 năm đối với động sản."
   },
   {
     "id": "q_0688",
@@ -19510,34 +17818,6 @@
       }
     },
     "note": "Đáp án tham khảo (đề gốc không kèm đáp án)"
-  },
-  {
-    "id": "q_0702",
-    "source": "Đề thi mẫu PLĐC (8038)",
-    "sources": [
-      "Đề thi mẫu PLĐC (8038)"
-    ],
-    "topic": "Luật Hành chính",
-    "type": "mcq",
-    "question": "Bộ Giáo dục và Đào tạo có quyền ban hành:",
-    "options": {
-      "A": "Quyết định, thông tư, chỉ thị",
-      "B": "Quyết định, thông tư",
-      "C": "Quyết định, chỉ thị",
-      "D": "Không được quyền ban hành văn bản quy phạm pháp luật"
-    },
-    "correct": "D",
-    "correct_from_pdf": false,
-    "explanation": {
-      "summary": "Theo Luật Ban hành văn bản quy phạm pháp luật, Bộ trưởng mới là chủ thể có thẩm quyền ban hành thông tư, còn bản thân Bộ (như Bộ Giáo dục và Đào tạo) không có quyền ban hành văn bản quy phạm pháp luật.",
-      "options": {
-        "A": "Sai vì Bộ Giáo dục và Đào tạo (với tư cách cơ quan hành chính) không phải chủ thể ban hành văn bản quy phạm pháp luật; đồng thời theo Luật Ban hành văn bản quy phạm pháp luật hiện hành, Bộ trưởng chỉ ban hành thông tư chứ không ban hành quyết định, chỉ thị là văn bản quy phạm pháp luật.",
-        "B": "Sai vì thẩm quyền ban hành văn bản quy phạm pháp luật thuộc về Bộ trưởng (chỉ ban hành thông tư), không thuộc về Bộ và không bao gồm quyết định.",
-        "C": "Sai vì cả quyết định và chỉ thị đều không còn là hình thức văn bản quy phạm pháp luật của Bộ trưởng theo quy định hiện hành, và Bộ cũng không có thẩm quyền này.",
-        "D": "Đúng vì theo Luật Ban hành văn bản quy phạm pháp luật, chủ thể có thẩm quyền ban hành văn bản quy phạm pháp luật (Thông tư) là Bộ trưởng Bộ Giáo dục và Đào tạo, chứ không phải Bộ Giáo dục và Đào tạo."
-      }
-    },
-    "note": "Đáp án tham khảo (đề gốc không kèm đáp án). Lưu ý: thẩm quyền ban hành văn bản quy phạm pháp luật (Thông tư) thuộc về cá nhân Bộ trưởng Bộ Giáo dục và Đào tạo, không thuộc về tập thể Bộ; ngoài ra theo Luật Ban hành VBQPPL hiện hành, Bộ trưởng cũng chỉ ban hành Thông tư chứ không còn ban hành Quyết định, Chỉ thị dưới dạng VBQPPL."
   },
   {
     "id": "q_0703",

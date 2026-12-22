@@ -1,4 +1,5 @@
 import json
+import math
 import random
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -25,16 +26,17 @@ def main() -> None:
     for topic in sorted(buckets):
         rng.shuffle(buckets[topic])
 
-    # Stratified round-robin distribution across all 18 exam slots so every exam has balanced topics!
-    slots: list[list[dict]] = [[] for _ in range(18)]
+    # Stratified round-robin distribution across all exam slots so every exam has balanced topics!
+    num_exams = math.ceil(len(questions) / EXAM_SIZE)
+    slots: list[list[dict]] = [[] for _ in range(num_exams)]
     topic_names = sorted(buckets.keys(), key=lambda t: -len(buckets[t]))
     cursor = 0
     for t in topic_names:
         for q in buckets[t]:
-            # Place into next slot that isn't full (40), prioritizing fewest questions so far
+            # Place into next slot that isn't full (40)
             placed = False
-            for _ in range(18):
-                s_idx = cursor % 18
+            for _ in range(num_exams):
+                s_idx = cursor % num_exams
                 cursor += 1
                 if len(slots[s_idx]) < EXAM_SIZE:
                     slots[s_idx].append(q)
@@ -78,7 +80,7 @@ def main() -> None:
         )
 
     # Strict validation assertions
-    assert len(exams) == 18, f"Expected 18 exams, got {len(exams)}"
+    assert len(exams) == num_exams, f"Expected {num_exams} exams, got {len(exams)}"
     covered: set[str] = set()
     for ex in exams:
         qids = ex["question_ids"]
