@@ -935,20 +935,24 @@ def render_practice_mode(all_qs: list[dict], filtered: list[dict], progress: dic
     if progress.get("last_qid") != qid:
         progress["last_qid"] = qid
 
+    jump_key = "practice_jump_input"
+    st.session_state[jump_key] = idx + 1
+
+    def _on_practice_jump() -> None:
+        val = int(st.session_state.get(jump_key, 1))
+        st.session_state["practice_idx"] = max(0, min(val - 1, len(filtered) - 1))
+
     top1, top2, top3 = st.columns([1.4, 1.4, 1.4])
     with top1:
-        jump = st.number_input(
+        st.number_input(
             "Nhảy đến câu",
             min_value=1,
             max_value=len(filtered),
-            value=idx + 1,
             step=1,
             label_visibility="collapsed",
-            key=f"jump_input_{len(filtered)}",
+            key=jump_key,
+            on_change=_on_practice_jump,
         )
-        if jump - 1 != idx:
-            st.session_state["practice_idx"] = int(jump - 1)
-            st.rerun()
     with top2:
         st.caption(f"Câu **{idx + 1} / {len(filtered)}**")
     with top3:
