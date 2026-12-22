@@ -15,11 +15,13 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 QUESTIONS_PATH = DATA_DIR / "questions.json"
 EXAMS_PATH = DATA_DIR / "exams_40.json"
+STUDY_GUIDE_PATH = DATA_DIR / "on_tap_261.md"
 
-MODE_EXAMS = "📝 Bộ đề 40 câu"
+MODE_EXAMS = "📝 Bộ đề"
+MODE_STUDY = "📚 Ôn tập 261"
 MODE_PRACTICE = "📖 Luyện tập"
-MODE_MOCK = "🎯 Thi thử ngẫu nhiên"
-ALL_MODES = [MODE_EXAMS, MODE_PRACTICE, MODE_MOCK]
+MODE_MOCK = "🎯 Thi thử"
+ALL_MODES = [MODE_EXAMS, MODE_STUDY, MODE_PRACTICE, MODE_MOCK]
 
 STATUS_OPTIONS = [
     "Tất cả",
@@ -45,6 +47,13 @@ def load_exams() -> list[dict]:
     if not EXAMS_PATH.exists():
         return []
     return json.loads(EXAMS_PATH.read_text(encoding="utf-8"))
+
+
+@st.cache_data(show_spinner=False)
+def load_study_guide() -> str:
+    if not STUDY_GUIDE_PATH.exists():
+        return ""
+    return STUDY_GUIDE_PATH.read_text(encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------
@@ -644,61 +653,67 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
 
     # Overview Grid of Exams
     if active_exam_num is None:
-        st.markdown(f"## 📝 Bộ {len(exams)} Đề Thi 40 Câu")
-        st.caption(f"Mỗi đề gồm 40 câu phân bổ đều các chuyên đề (bao phủ trọn {len(all_qs)} câu hiện hành).")
+        hcmut_exams = [e for e in exams if e.get("group") == "hcmut_261"]
+        other_exams = [e for e in exams if e.get("group") != "hcmut_261"]
 
-        done_exams = 0
-        for ex in exams:
-            qids = ex["question_ids"]
-            if sum(1 for qid in qids if qid in answers) == len(qids):
-                done_exams += 1
-        st.info(f"Tiến độ bộ đề: **{done_exams}/{len(exams)}** đề hoàn thành · Chọn đề bên dưới để bắt đầu hoặc làm tiếp.")
+        def _render_exam_cards(group_exams: list[dict]) -> None:
+            for row_start in range(0, len(group_exams), 2):
+                cols = st.columns(2)
+                for j in range(2):
+                    i = row_start + j
+                    if i >= len(group_exams):
+                        break
+                    ex = group_exams[i]
+                    qids = ex["question_ids"]
+                    answered_cnt = sum(1 for qid in qids if qid in answers)
+                    correct_cnt = sum(1 for qid in qids if qid in answers and answers[qid].get("is_correct"))
+                    total = len(qids)
+                    pct = answered_cnt / total if total else 0.0
 
-        # 2-column responsive layout (stacks nicely on iPhone 15!)
-        for row_start in range(0, len(exams), 2):
-            cols = st.columns(2)
-            for j in range(2):
-                i = row_start + j
-                if i >= len(exams):
-                    break
-                ex = exams[i]
-                qids = ex["question_ids"]
-                answered_cnt = sum(1 for qid in qids if qid in answers)
-                correct_cnt = sum(1 for qid in qids if qid in answers and answers[qid].get("is_correct"))
-                total = len(qids)
-                pct = answered_cnt / total if total else 0.0
+                    if answered_cnt == total:
+                        badge = '<span class="badge badge-done">✅ Hoàn thành</span>'
+                        btn_label = f"Xem lại {ex['title']}"
+                    elif answered_cnt > 0:
+                        badge = '<span class="badge badge-doing">⏳ Đang làm</span>'
+                        btn_label = f"Làm tiếp {ex['title']}"
+                    else:
+                        badge = '<span class="badge badge-todo">Mới</span>'
+                        btn_label = f"Bắt đầu {ex['title']}"
 
-                if answered_cnt == total:
-                    badge = '<span class="badge badge-done">✅ Hoàn thành</span>'
-                    btn_label = f"Xem lại {ex['title']}"
-                elif answered_cnt > 0:
-                    badge = '<span class="badge badge-doing">⏳ Đang làm</span>'
-                    btn_label = f"Làm tiếp {ex['title']}"
-                else:
-                    badge = '<span class="badge badge-todo">Mới</span>'
-                    btn_label = f"Bắt đầu {ex['title']}"
+                    with cols[j]:
+                        st.markdown(
+                            '<div class="exam-card">'
+                            '<div style="display:flex; justify-content:space-between; align-items:center;">'
+                            f'<div class="exam-title">{escape_html(ex["title"])}</div>{badge}</div>'
+                            f'<div class="exam-sub">{escape_html(ex["subtitle"])}</div>'
+                            f'<div class="exam-stat">Đã làm: {answered_cnt}/{total} &nbsp;·&nbsp; Đúng: {correct_cnt}/{answered_cnt if answered_cnt else total}</div>'
+                            '</div>',
+                            unsafe_allow_html=True,
+                        )
+                        st.progress(pct)
+                        if st.button(btn_label, key=f"open_exam_{ex['id']}", use_container_width=True):
+                            st.session_state["active_exam_num"] = ex["number"]
+                            first_un = next((idx for idx, qid in enumerate(qids) if qid not in answers), 0)
+                            st.session_state["exam_q_idx"] = first_un
+                            st.session_state["exam_full_submitted"] = False
+                            progress["last_exam"] = ex["number"]
+                            progress["last_idx"] = first_un
+                            persist_progress(progress, all_qs)
+                            st.rerun()
 
-                with cols[j]:
-                    st.markdown(
-                        '<div class="exam-card">'
-                        '<div style="display:flex; justify-content:space-between; align-items:center;">'
-                        f'<div class="exam-title">{escape_html(ex["title"])}</div>{badge}</div>'
-                        f'<div class="exam-sub">{escape_html(ex["subtitle"])}</div>'
-                        f'<div class="exam-stat">Đã làm: {answered_cnt}/{total} &nbsp;·&nbsp; Đúng: {correct_cnt}/{answered_cnt if answered_cnt else total}</div>'
-                        '</div>',
-                        unsafe_allow_html=True,
-                    )
-                    st.progress(pct)
-                    if st.button(btn_label, key=f"open_exam_{ex['id']}", use_container_width=True):
-                        st.session_state["active_exam_num"] = ex["number"]
-                        # Jump to first unanswered question inside this exam
-                        first_un = next((idx for idx, qid in enumerate(qids) if qid not in answers), 0)
-                        st.session_state["exam_q_idx"] = first_un
-                        st.session_state["exam_full_submitted"] = False
-                        progress["last_exam"] = ex["number"]
-                        progress["last_idx"] = first_un
-                        persist_progress(progress, all_qs)
-                        st.rerun()
+        if hcmut_exams:
+            st.markdown("## 🎓 Bộ 3 Đề Chuẩn HCMUT 261 (Theo Video & Slide)")
+            st.caption("120 câu độc lập không trùng lặp · 40 câu / 50 phút · Độ dài 4 phương án tương đương · Giải thích chi tiết từng đáp án A/B/C/D.")
+            done_h = sum(1 for ex in hcmut_exams if sum(1 for qid in ex["question_ids"] if qid in answers) == len(ex["question_ids"]))
+            st.success(f"Tiến độ bộ đề chuẩn HCMUT 261: **{done_h}/{len(hcmut_exams)}** đề hoàn thành.")
+            _render_exam_cards(hcmut_exams)
+            st.divider()
+
+        st.markdown(f"## 📝 Bộ {len(other_exams)} Đề Tổng Hợp 40 Câu")
+        st.caption(f"Ngân hàng hiện hành: {len(all_qs)} câu (đã gộp 647 câu gốc + 120 câu mới từ video & slide HK251–253).")
+        done_exams = sum(1 for ex in other_exams if sum(1 for qid in ex["question_ids"] if qid in answers) == len(ex["question_ids"]))
+        st.info(f"Tiến độ bộ đề tổng hợp: **{done_exams}/{len(other_exams)}** đề hoàn thành.")
+        _render_exam_cards(other_exams)
         return
 
     # Inside Selected Exam
@@ -716,9 +731,10 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
     with hdr2:
         st.markdown(f"### {ex['title']} · {ans_cnt}/{total} câu (Đúng {cor_cnt})")
 
+    full_sheet_label = f"📄 Làm trọn đề {total} câu rồi nộp"
     sub_mode = st.radio(
         "Cách làm đề:",
-        ["⚡ Giải thích ngay từng câu", "📄 Làm trọn đề 40 câu rồi nộp"],
+        ["⚡ Giải thích ngay từng câu", full_sheet_label],
         horizontal=True,
         key=f"exam_submode_{ex['id']}",
     )
@@ -1165,6 +1181,50 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
 
 
 # ---------------------------------------------------------------------------
+# Mode 4: Study Guide HK261 (Video + 5 Slide PDFs)
+# ---------------------------------------------------------------------------
+def render_study_mode() -> None:
+    content = load_study_guide()
+    if not content.strip():
+        st.error(f"Không tìm thấy tài liệu ôn tập tại `{STUDY_GUIDE_PATH}`.")
+        return
+
+    top1, top2 = st.columns([2.6, 1.4])
+    with top1:
+        st.markdown("## 📚 Tài Liệu Ôn Tập Trọng Tâm HK261")
+    with top2:
+        st.download_button(
+            "⬇ Tải file ôn tập (.md)",
+            data=content.encode("utf-8"),
+            file_name="on_tap_261.md",
+            mime="text/markdown",
+            use_container_width=True,
+        )
+
+    # Split markdown into top-level sections by '## '
+    parts = content.split("\n## ")
+    intro = parts[0].strip()
+    sections: list[tuple[str, str]] = []
+    for raw in parts[1:]:
+        lines = raw.splitlines()
+        title = lines[0].strip()
+        body = "## " + raw
+        sections.append((title, body))
+
+    options = ["📄 Xem toàn bộ tài liệu"] + [t for t, _ in sections]
+    picked = st.selectbox("Chuyển nhanh tới chương / mục:", options, key="study_section_pick")
+
+    if picked == "📄 Xem toàn bộ tài liệu":
+        st.markdown(content)
+    else:
+        for title, body in sections:
+            if title == picked:
+                st.caption(intro.splitlines()[-1] if intro else "")
+                st.markdown(body)
+                break
+
+
+# ---------------------------------------------------------------------------
 # Entry Point
 # ---------------------------------------------------------------------------
 def main() -> None:
@@ -1195,7 +1255,7 @@ def main() -> None:
 
     # Top mode switcher (accessible directly on iPhone without opening sidebar)
     active_mode = st.session_state.get("top_mode", MODE_EXAMS)
-    cols = st.columns(3)
+    cols = st.columns(4)
     for col, m in zip(cols, ALL_MODES):
         if col.button(
             m,
@@ -1210,6 +1270,8 @@ def main() -> None:
 
     if active_mode == MODE_EXAMS:
         render_exams_mode(all_qs, exams, progress)
+    elif active_mode == MODE_STUDY:
+        render_study_mode()
     elif active_mode == MODE_PRACTICE:
         render_practice_mode(all_qs, filtered, progress)
     else:
