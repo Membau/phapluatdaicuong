@@ -362,34 +362,24 @@ def escape_html(text: str) -> str:
 
 
 def render_question_card(q: dict, display_idx: int, total: int, extra_badge: str = "") -> None:
-    type_badge = (
-        '<span class="badge badge-tf">Đúng / Sai</span>'
-        if q.get("type") == "true_false"
-        else ""
-    )
     src_label = escape_html(q.get("source", ""))
     if len(q.get("sources", [])) > 1:
         src_label += f" (+{len(q['sources']) - 1} nguồn)"
-    extra_html = (
-        f'<span class="badge badge-num">{escape_html(extra_badge)}</span>'
-        if extra_badge
-        else ""
+    badges = []
+    if extra_badge:
+        badges.append(f'<span class="badge badge-num">{escape_html(extra_badge)}</span>')
+    badges.append(f'<span class="badge badge-num">Câu {display_idx}/{total}</span>')
+    badges.append(f'<span class="badge badge-topic">📚 {escape_html(q.get("topic", "Khác"))}</span>')
+    badges.append(f'<span class="badge badge-src">📄 {src_label}</span>')
+    if q.get("type") == "true_false":
+        badges.append('<span class="badge badge-tf">Đúng / Sai</span>')
+    html = (
+        '<div class="q-card">'
+        f'<div class="q-badges">{"".join(badges)}</div>'
+        f'<p class="q-text">{escape_html(q["question"])}</p>'
+        '</div>'
     )
-    st.markdown(
-        f"""
-        <div class="q-card">
-            <div class="q-badges">
-                {extra_html}
-                <span class="badge badge-num">Câu {display_idx}/{total}</span>
-                <span class="badge badge-topic">📚 {escape_html(q.get('topic', 'Khác'))}</span>
-                <span class="badge badge-src">📄 {src_label}</span>
-                {type_badge}
-            </div>
-            <p class="q-text">{escape_html(q['question'])}</p>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
+    st.markdown(html, unsafe_allow_html=True)
 
 
 def render_explanation_panel(q: dict, selected_key: str | None) -> None:
@@ -411,21 +401,13 @@ def render_explanation_panel(q: dict, selected_key: str | None) -> None:
 
     if summary:
         st.markdown(
-            f"""
-            <div class="summary-box">
-                <strong>💡 Kiến thức trọng tâm:</strong> {escape_html(summary)}
-            </div>
-            """,
+            f'<div class="summary-box"><strong>💡 Kiến thức trọng tâm:</strong> {escape_html(summary)}</div>',
             unsafe_allow_html=True,
         )
 
     if note:
         st.markdown(
-            f"""
-            <div class="note-box">
-                <strong>⚠️ Lưu ý pháp lý / nguồn đề:</strong> {escape_html(note)}
-            </div>
-            """,
+            f'<div class="note-box"><strong>⚠️ Lưu ý pháp lý / nguồn đề:</strong> {escape_html(note)}</div>',
             unsafe_allow_html=True,
         )
 
@@ -445,12 +427,10 @@ def render_explanation_panel(q: dict, selected_key: str | None) -> None:
             tag = "❌ Sai"
 
         st.markdown(
-            f"""
-            <div class="{css_cls}">
-                <div class="exp-title">{tag} · {escape_html(key)}. {escape_html(opt_text)}</div>
-                <div class="exp-reason">{escape_html(reason)}</div>
-            </div>
-            """,
+            f'<div class="{css_cls}">'
+            f'<div class="exp-title">{tag} · {escape_html(key)}. {escape_html(opt_text)}</div>'
+            f'<div class="exp-reason">{escape_html(reason)}</div>'
+            f'</div>',
             unsafe_allow_html=True,
         )
 
@@ -464,15 +444,13 @@ def render_question_grid(
     cols_per_row: int = 8,
 ) -> int | None:
     st.markdown(
-        """
-        <div style="font-size:0.82rem; color:#475569; margin-bottom:0.5rem;">
-            <span class="legend-dot" style="background:#2563eb;"></span>Đang xem &nbsp;
-            <span class="legend-dot" style="background:#16a34a;"></span>Đúng &nbsp;
-            <span class="legend-dot" style="background:#dc2626;"></span>Sai &nbsp;
-            <span class="legend-dot" style="background:#cbd5e1;"></span>Chưa làm &nbsp;
-            ⭐ Đánh dấu
-        </div>
-        """,
+        '<div style="font-size:0.82rem; color:#475569; margin-bottom:0.5rem;">'
+        '<span class="legend-dot" style="background:#2563eb;"></span>Đang xem &nbsp; '
+        '<span class="legend-dot" style="background:#16a34a;"></span>Đúng &nbsp; '
+        '<span class="legend-dot" style="background:#dc2626;"></span>Sai &nbsp; '
+        '<span class="legend-dot" style="background:#cbd5e1;"></span>Chưa làm &nbsp; '
+        '⭐ Đánh dấu'
+        '</div>',
         unsafe_allow_html=True,
     )
     page_size = 80
@@ -702,16 +680,12 @@ def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> 
 
                 with cols[j]:
                     st.markdown(
-                        f"""
-                        <div class="exam-card">
-                            <div style="display:flex; justify-content:space-between; align-items:center;">
-                                <div class="exam-title">{escape_html(ex['title'])}</div>
-                                {badge}
-                            </div>
-                            <div class="exam-sub">{escape_html(ex['subtitle'])}</div>
-                            <div class="exam-stat">Đã làm: {answered_cnt}/{total} &nbsp;·&nbsp; Đúng: {correct_cnt}/{answered_cnt if answered_cnt else total}</div>
-                        </div>
-                        """,
+                        '<div class="exam-card">'
+                        '<div style="display:flex; justify-content:space-between; align-items:center;">'
+                        f'<div class="exam-title">{escape_html(ex["title"])}</div>{badge}</div>'
+                        f'<div class="exam-sub">{escape_html(ex["subtitle"])}</div>'
+                        f'<div class="exam-stat">Đã làm: {answered_cnt}/{total} &nbsp;·&nbsp; Đúng: {correct_cnt}/{answered_cnt if answered_cnt else total}</div>'
+                        '</div>',
                         unsafe_allow_html=True,
                     )
                     st.progress(pct)
