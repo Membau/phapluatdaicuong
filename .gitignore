@@ -1,0 +1,19 @@
+# Raw source PDFs (kept local only)
+Trắc nghiệm cuối kì/
+
+# Local runtime state & intermediate build artifacts
+data/progress.json
+data/progress.json.tmp
+data/raw_questions.json
+data/explanations/
+data/manual_*.json
+data/parse_700_issues.txt
+data/missing_ids.json
+
+# Python / virtualenv / secrets
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

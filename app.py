@@ -1,10 +1,12 @@
 import json
-import os
 import random
 from datetime import datetime
 from pathlib import Path
 
 import streamlit as st
+import streamlit.components.v1 as components
+
+import progress_store as ps
 
 # ---------------------------------------------------------------------------
 # Paths & Constants
@@ -12,7 +14,12 @@ import streamlit as st
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 QUESTIONS_PATH = DATA_DIR / "questions.json"
-PROGRESS_PATH = DATA_DIR / "progress.json"
+EXAMS_PATH = DATA_DIR / "exams_40.json"
+
+MODE_EXAMS = "📝 18 Đề 40 câu"
+MODE_PRACTICE = "📖 Luyện tập 708 câu"
+MODE_MOCK = "🎯 Thi thử ngẫu nhiên"
+ALL_MODES = [MODE_EXAMS, MODE_PRACTICE, MODE_MOCK]
 
 STATUS_OPTIONS = [
     "Tất cả",
@@ -24,45 +31,8 @@ STATUS_OPTIONS = [
 
 
 # ---------------------------------------------------------------------------
-# Persistence Helpers (atomic JSON writes)
+# Cached Data Loaders
 # ---------------------------------------------------------------------------
-def default_progress() -> dict:
-    return {
-        "answers": {},      # qid -> {selected, is_correct, attempts, timestamp}
-        "bookmarks": [],    # list of qid
-        "last_qid": None,
-        "mock_history": [], # list of {timestamp, score, total, pct, filter_desc}
-    }
-
-
-def load_progress() -> dict:
-    if not PROGRESS_PATH.exists():
-        return default_progress()
-    try:
-        data = json.loads(PROGRESS_PATH.read_text(encoding="utf-8"))
-        base = default_progress()
-        base.update(data if isinstance(data, dict) else {})
-        if not isinstance(base.get("answers"), dict):
-            base["answers"] = {}
-        if not isinstance(base.get("bookmarks"), list):
-            base["bookmarks"] = []
-        if not isinstance(base.get("mock_history"), list):
-            base["mock_history"] = []
-        return base
-    except Exception:
-        return default_progress()
-
-
-def save_progress(progress: dict) -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    tmp_path = PROGRESS_PATH.with_suffix(".json.tmp")
-    tmp_path.write_text(
-        json.dumps(progress, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    os.replace(tmp_path, PROGRESS_PATH)
-
-
 @st.cache_data(show_spinner=False)
 def load_questions() -> list[dict]:
     if not QUESTIONS_PATH.exists():
@@ -70,38 +40,123 @@ def load_questions() -> list[dict]:
     return json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
 
 
+@st.cache_data(show_spinner=False)
+def load_exams() -> list[dict]:
+    if not EXAMS_PATH.exists():
+        return []
+    return json.loads(EXAMS_PATH.read_text(encoding="utf-8"))
+
+
 # ---------------------------------------------------------------------------
-# Styling (Zero external CDN, clean readable Vietnamese cards)
+# Progress Sync Coordinator (4 Layers)
+# ---------------------------------------------------------------------------
+def init_progress(all_qs: list[dict]) -> dict:
+    """Hydrate progress on cold session start from URL ?p=, local file, and optional Gist."""
+    base = ps.load_local_file()
+
+    # Layer 1: URL ?p=
+    url_token = st.query_params.get("p")
+    has_url_p = bool(url_token)
+    if url_token:
+        dec = ps.decode_state(url_token, all_qs)
+        if dec:
+            base = ps.merge_progress(base, dec)
+    st.session_state["_had_url_p"] = has_url_p
+
+    # Layer 4: Optional GitHub Gist
+    gist_tok, gist_id = ps.get_gist_config(st.secrets)
+    st.session_state["_gist_enabled"] = bool(gist_tok and gist_id)
+    if gist_tok and gist_id and not st.session_state.get("_gist_loaded"):
+        st.session_state["_gist_loaded"] = True
+        remote = ps.load_from_gist(gist_tok, gist_id)
+        if remote:
+            base = ps.merge_progress(base, remote)
+
+    return base
+
+
+def persist_progress(progress: dict, all_qs: list[dict], push_gist: bool = False) -> str:
+    """Persist progress to URL ?p=, local file, and optionally GitHub Gist. Returns token."""
+    tok = ps.encode_state(progress, all_qs)
+
+    # Layer 1: URL query param (zero-setup persistence on streamlit.app & iPhone reload)
+    try:
+        if progress.get("answers") or progress.get("bookmarks"):
+            if st.query_params.get("p") != tok:
+                st.query_params["p"] = tok
+        else:
+            if "p" in st.query_params:
+                del st.query_params["p"]
+    except Exception:
+        pass
+
+    # Layer 3: Local JSON file (safe no-op if cloud FS is read-only)
+    ps.save_local_file(progress)
+
+    # Layer 4: Optional GitHub Gist
+    if push_gist:
+        gist_tok, gist_id = ps.get_gist_config(st.secrets)
+        if gist_tok and gist_id:
+            ok, msg = ps.save_to_gist(gist_tok, gist_id, progress)
+            st.session_state["_last_gist_msg"] = msg if ok else f"⚠️ {msg}"
+
+    st.session_state["_current_token"] = tok if (progress.get("answers") or progress.get("bookmarks")) else ""
+    return tok
+
+
+# ---------------------------------------------------------------------------
+# Responsive CSS + iPhone 15 Anti-Pull-to-Refresh Styling
 # ---------------------------------------------------------------------------
 def inject_css() -> None:
     st.markdown(
         """
         <style>
-        .block-container {
-            padding-top: 1.5rem;
-            padding-bottom: 3rem;
-            max-width: 980px;
+        /* Anti-pull-to-refresh on iPhone 15 Safari / Chrome */
+        html, body, .stApp,
+        [data-testid="stAppViewContainer"],
+        [data-testid="stMain"],
+        [data-testid="stMainBlockContainer"] {
+            overscroll-behavior-y: none !important;
+            overscroll-behavior: none !important;
+            -webkit-overflow-scrolling: touch;
+            overflow-x: hidden;
         }
+        body {
+            touch-action: pan-y;
+        }
+        .block-container {
+            padding-top: 1.1rem;
+            padding-bottom: 4.5rem;
+            max-width: 960px;
+        }
+        /* Hide Streamlit default footer/menu noise */
+        footer { visibility: hidden; }
+        /* Prevent iOS Safari auto-zoom on input focus */
+        input, select, textarea {
+            font-size: 16px !important;
+        }
+
+        /* Question Card */
         .q-card {
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            border-radius: 14px;
-            padding: 1.25rem 1.4rem;
-            margin-bottom: 1rem;
-            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+            border-radius: 16px;
+            padding: 1.15rem 1.3rem;
+            margin-bottom: 0.9rem;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
         }
         .q-badges {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.45rem;
-            margin-bottom: 0.7rem;
+            gap: 0.4rem;
+            margin-bottom: 0.65rem;
             align-items: center;
         }
         .badge {
             display: inline-block;
-            padding: 0.2rem 0.6rem;
+            padding: 0.22rem 0.62rem;
             border-radius: 999px;
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             font-weight: 600;
             line-height: 1.3;
         }
@@ -109,17 +164,74 @@ def inject_css() -> None:
         .badge-src { background: #f1f5f9; color: #334155; }
         .badge-topic { background: #ede9fe; color: #5b21b6; }
         .badge-tf { background: #fef3c7; color: #92400e; }
+        .badge-done { background: #dcfce7; color: #166534; }
+        .badge-doing { background: #fef3c7; color: #92400e; }
+        .badge-todo { background: #f1f5f9; color: #475569; }
         .q-text {
-            font-size: 1.08rem;
+            font-size: 1.07rem;
             font-weight: 600;
             color: #0f172a;
-            line-height: 1.6;
+            line-height: 1.62;
             margin: 0;
         }
+
+        /* Touch-friendly Radio Option Cards */
+        div[role="radiogroup"] {
+            gap: 0.5rem !important;
+        }
+        div[role="radiogroup"] > label {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.78rem 0.95rem !important;
+            margin: 0 !important;
+            min-height: 48px;
+            align-items: flex-start !important;
+            cursor: pointer;
+            transition: border-color 0.15s ease, background 0.15s ease;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+        }
+        div[role="radiogroup"] > label:hover {
+            border-color: #2563eb;
+            background: #eff6ff;
+        }
+        div[role="radiogroup"] > label p {
+            font-size: 0.98rem !important;
+            line-height: 1.48 !important;
+            color: #0f172a !important;
+        }
+
+        /* Exam Overview Card */
+        .exam-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 0.95rem 1.05rem 0.7rem 1.05rem;
+            margin-bottom: 0.45rem;
+            box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+        }
+        .exam-title {
+            font-size: 1.04rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 0.2rem;
+        }
+        .exam-sub {
+            font-size: 0.82rem;
+            color: #475569;
+            margin-bottom: 0.4rem;
+        }
+        .exam-stat {
+            font-size: 0.84rem;
+            color: #1e293b;
+            font-weight: 600;
+        }
+
+        /* Explanation Panels */
         .exp-box {
             border-radius: 12px;
-            padding: 0.9rem 1.1rem;
-            margin: 0.5rem 0;
+            padding: 0.85rem 1rem;
+            margin: 0.48rem 0;
             border-left: 5px solid #94a3b8;
             background: #f8fafc;
             color: #1e293b;
@@ -127,29 +239,26 @@ def inject_css() -> None:
         }
         .exp-correct {
             background: #ecfdf5;
-            border-left-color: #10b981;
             border: 1px solid #a7f3d0;
-            border-left-width: 5px;
+            border-left: 5px solid #10b981;
         }
         .exp-wrong-picked {
             background: #fef2f2;
-            border-left-color: #ef4444;
             border: 1px solid #fecaca;
-            border-left-width: 5px;
+            border-left: 5px solid #ef4444;
         }
         .exp-wrong-other {
             background: #fffbeb;
-            border-left-color: #f59e0b;
             border: 1px solid #fde68a;
-            border-left-width: 5px;
+            border-left: 5px solid #f59e0b;
         }
         .exp-title {
             font-weight: 700;
             margin-bottom: 0.25rem;
-            font-size: 0.96rem;
+            font-size: 0.95rem;
         }
         .exp-reason {
-            font-size: 0.93rem;
+            font-size: 0.92rem;
             color: #334155;
         }
         .summary-box {
@@ -157,8 +266,8 @@ def inject_css() -> None:
             border: 1px solid #bfdbfe;
             border-left: 5px solid #2563eb;
             border-radius: 10px;
-            padding: 0.85rem 1.05rem;
-            margin: 0.65rem 0;
+            padding: 0.85rem 1rem;
+            margin: 0.6rem 0;
             color: #1e3a8a;
             line-height: 1.55;
         }
@@ -167,10 +276,10 @@ def inject_css() -> None:
             border: 1px solid #fed7aa;
             border-left: 5px solid #ea580c;
             border-radius: 10px;
-            padding: 0.7rem 1rem;
+            padding: 0.7rem 0.95rem;
             margin: 0.5rem 0;
             color: #9a3412;
-            font-size: 0.9rem;
+            font-size: 0.89rem;
             line-height: 1.5;
         }
         .legend-dot {
@@ -181,14 +290,62 @@ def inject_css() -> None:
             margin-right: 4px;
             vertical-align: middle;
         }
+        .stButton > button {
+            min-height: 44px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        /* Mobile (iPhone 15: 393px width) */
+        @media (max-width: 768px) {
+            .block-container {
+                padding-top: 0.7rem !important;
+                padding-left: 0.75rem !important;
+                padding-right: 0.75rem !important;
+                padding-bottom: 5rem !important;
+            }
+            .q-card {
+                padding: 0.95rem 1rem;
+                border-radius: 14px;
+            }
+            .q-text {
+                font-size: 1rem;
+                line-height: 1.55;
+            }
+            div[role="radiogroup"] > label {
+                padding: 0.72rem 0.85rem !important;
+                min-height: 46px;
+            }
+            div[role="radiogroup"] > label p {
+                font-size: 0.95rem !important;
+            }
+            .stButton > button {
+                min-height: 46px;
+                font-size: 0.93rem;
+                padding: 0.45rem 0.6rem;
+            }
+            h1 { font-size: 1.45rem !important; }
+            h2 { font-size: 1.25rem !important; }
+            h3 { font-size: 1.1rem !important; }
+        }
         </style>
         """,
         unsafe_allow_html=True,
     )
 
 
+def inject_browser_bridge() -> None:
+    tok = st.session_state.get("_current_token", "")
+    has_p = bool(st.session_state.get("_had_url_p", False))
+    components.html(
+        ps.build_browser_bridge_html(tok, has_p),
+        height=0,
+        scrolling=False,
+    )
+
+
 # ---------------------------------------------------------------------------
-# UI Components
+# Reusable UI Components
 # ---------------------------------------------------------------------------
 def escape_html(text: str) -> str:
     return (
@@ -200,7 +357,7 @@ def escape_html(text: str) -> str:
     )
 
 
-def render_question_card(q: dict, display_idx: int, total: int) -> None:
+def render_question_card(q: dict, display_idx: int, total: int, extra_badge: str = "") -> None:
     type_badge = (
         '<span class="badge badge-tf">Đúng / Sai</span>'
         if q.get("type") == "true_false"
@@ -209,13 +366,19 @@ def render_question_card(q: dict, display_idx: int, total: int) -> None:
     src_label = escape_html(q.get("source", ""))
     if len(q.get("sources", [])) > 1:
         src_label += f" (+{len(q['sources']) - 1} nguồn)"
+    extra_html = (
+        f'<span class="badge badge-num">{escape_html(extra_badge)}</span>'
+        if extra_badge
+        else ""
+    )
     st.markdown(
         f"""
         <div class="q-card">
             <div class="q-badges">
-                <span class="badge badge-num">Câu {display_idx}/{total} · {escape_html(q['id'])}</span>
-                <span class="badge badge-src">📄 {src_label}</span>
+                {extra_html}
+                <span class="badge badge-num">Câu {display_idx}/{total}</span>
                 <span class="badge badge-topic">📚 {escape_html(q.get('topic', 'Khác'))}</span>
+                <span class="badge badge-src">📄 {src_label}</span>
                 {type_badge}
             </div>
             <p class="q-text">{escape_html(q['question'])}</p>
@@ -289,11 +452,12 @@ def render_explanation_panel(q: dict, selected_key: str | None) -> None:
 
 
 def render_question_grid(
-    filtered_qs: list[dict],
+    qs: list[dict],
     current_idx: int,
     answers: dict,
     bookmarks: set[str],
     key_prefix: str = "grid",
+    cols_per_row: int = 8,
 ) -> int | None:
     st.markdown(
         """
@@ -302,17 +466,15 @@ def render_question_grid(
             <span class="legend-dot" style="background:#16a34a;"></span>Đúng &nbsp;
             <span class="legend-dot" style="background:#dc2626;"></span>Sai &nbsp;
             <span class="legend-dot" style="background:#cbd5e1;"></span>Chưa làm &nbsp;
-            ⭐ Đã đánh dấu
+            ⭐ Đánh dấu
         </div>
         """,
         unsafe_allow_html=True,
     )
-    cols_per_row = 10
-    # Paginate grid if very large so UI stays snappy
-    page_size = 100
-    total = len(filtered_qs)
+    page_size = 80
+    total = len(qs)
     total_pages = max(1, (total + page_size - 1) // page_size)
-    default_page = current_idx // page_size
+    default_page = min(current_idx // page_size, total_pages - 1)
     if total_pages > 1:
         page = st.selectbox(
             "Trang câu hỏi",
@@ -333,7 +495,7 @@ def render_question_grid(
             idx = row_start + j
             if idx >= end:
                 break
-            q = filtered_qs[idx]
+            q = qs[idx]
             qid = q["id"]
             ans = answers.get(qid)
             star = "⭐" if qid in bookmarks else ""
@@ -346,7 +508,7 @@ def render_question_grid(
             label = f"{idx + 1}{icon}{star}"
             if cols[j].button(
                 label,
-                key=f"{key_prefix}_btn_{qid}",
+                key=f"{key_prefix}_btn_{idx}_{qid}",
                 use_container_width=True,
                 type="primary" if idx == current_idx else "secondary",
             ):
@@ -355,9 +517,9 @@ def render_question_grid(
 
 
 # ---------------------------------------------------------------------------
-# Sidebar
+# Sidebar (Stats + Persistence / Sync + Filters)
 # ---------------------------------------------------------------------------
-def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]:
+def render_sidebar(all_qs: list[dict], progress: dict, active_mode: str) -> list[dict]:
     answers = progress["answers"]
     bookmarks = set(progress["bookmarks"])
     total_all = len(all_qs)
@@ -370,8 +532,6 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
 
     with st.sidebar:
         st.title("⚖️ Quiz PLĐC")
-        st.caption("Tự động lưu tiến trình vào `data/progress.json`")
-
         c1, c2 = st.columns(2)
         c1.metric("Đã làm", f"{answered_all}/{total_all}")
         c2.metric("Tỷ lệ đúng", f"{acc:.1f}%")
@@ -379,23 +539,15 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
         c3.metric("Đúng ✅", correct_all)
         c4.metric("Sai ❌", wrong_all)
         st.progress(answered_all / total_all if total_all else 0.0)
-        st.caption(f"⭐ Đã đánh dấu: **{len(bookmarks)}** câu")
-
-        st.divider()
-        mode = st.radio(
-            "Chế độ học",
-            ["Luyện tập", "Thi thử"],
-            index=0,
-            key="app_mode",
-        )
+        st.caption(f"⭐ Đánh dấu: **{len(bookmarks)}** câu")
 
         filtered = all_qs
-        if mode == "Luyện tập":
-            st.subheader("🔎 Bộ lọc câu hỏi")
+        if active_mode == MODE_PRACTICE:
+            st.divider()
+            st.subheader("🔎 Bộ lọc 708 câu")
             sources = ["Tất cả"] + sorted({q["source"] for q in all_qs})
             topics = ["Tất cả"] + sorted({q.get("topic", "Khác") for q in all_qs})
-
-            sel_source = st.selectbox("Bộ đề", sources, key="flt_source")
+            sel_source = st.selectbox("Bộ đề gốc", sources, key="flt_source")
             sel_topic = st.selectbox("Chủ đề", topics, key="flt_topic")
             sel_status = st.selectbox("Trạng thái", STATUS_OPTIONS, key="flt_status")
             keyword = st.text_input("Tìm từ khóa", placeholder="VD: di chúc, án treo...", key="flt_kw")
@@ -408,17 +560,13 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
                 filtered = [q for q in filtered if q["id"] not in answers]
             elif sel_status == "Làm sai":
                 filtered = [
-                    q
-                    for q in filtered
-                    if q["id"] in answers and not answers[q["id"]].get("is_correct")
+                    q for q in filtered if q["id"] in answers and not answers[q["id"]].get("is_correct")
                 ]
             elif sel_status == "Đã đánh dấu ⭐":
                 filtered = [q for q in filtered if q["id"] in bookmarks]
             elif sel_status == "Đã làm đúng":
                 filtered = [
-                    q
-                    for q in filtered
-                    if q["id"] in answers and answers[q["id"]].get("is_correct")
+                    q for q in filtered if q["id"] in answers and answers[q["id"]].get("is_correct")
                 ]
             if keyword.strip():
                 kw = keyword.strip().lower()
@@ -431,7 +579,37 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
             st.caption(f"Khớp bộ lọc: **{len(filtered)}** câu")
 
         st.divider()
-        with st.expander("💾 Sao lưu / Khôi phục tiến trình"):
+        st.subheader("☁️ Lưu & Đồng bộ tiến trình")
+        gist_on = st.session_state.get("_gist_enabled", False)
+        if gist_on:
+            st.success("✅ Tự động lưu: URL + Trình duyệt + GitHub Gist")
+            if st.button("☁️ Đồng bộ Gist ngay", use_container_width=True):
+                persist_progress(progress, all_qs, push_gist=True)
+                st.toast(st.session_state.get("_last_gist_msg", "Đã đồng bộ!"))
+        else:
+            st.info("✅ Tự động lưu: **URL (`?p=...`) + Trình duyệt (`localStorage`)**\n\nKéo tải lại hoặc đóng tab trên iPhone 15 vẫn giữ nguyên tiến trình.")
+
+        with st.expander("📲 Mã đồng bộ nhanh (iPhone ↔ PC)"):
+            cur_tok = ps.encode_state(progress, all_qs)
+            st.caption("Sao chép mã này (hoặc copy thẳng đường link trên thanh địa chỉ) gửi sang thiết bị khác:")
+            st.code(cur_tok, language=None)
+            paste_tok = st.text_input(
+                "Dán mã đồng bộ từ thiết bị khác",
+                placeholder="v1.eJz...",
+                key="sync_code_input",
+            )
+            if st.button("Áp dụng mã đồng bộ", disabled=not paste_tok.strip(), use_container_width=True):
+                dec = ps.decode_state(paste_tok.strip(), all_qs)
+                if dec:
+                    merged = ps.merge_progress(progress, dec)
+                    st.session_state["progress"] = merged
+                    persist_progress(merged, all_qs, push_gist=True)
+                    st.success(f"Đã gộp thành công! Hiện có {len(merged['answers'])} câu đã làm.")
+                    st.rerun()
+                else:
+                    st.error("Mã không hợp lệ. Kiểm tra lại nhé MemBau!")
+
+        with st.expander("💾 Sao lưu / Khôi phục JSON"):
             st.download_button(
                 "⬇ Tải progress.json",
                 data=json.dumps(progress, ensure_ascii=False, indent=2),
@@ -439,19 +617,14 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
                 mime="application/json",
                 use_container_width=True,
             )
-            uploaded = st.file_uploader(
-                "⬆ Khôi phục từ file JSON",
-                type=["json"],
-                key="upload_progress",
-            )
+            uploaded = st.file_uploader("⬆ Khôi phục từ JSON", type=["json"], key="upload_progress")
             if uploaded is not None and st.button("Áp dụng file đã tải", use_container_width=True):
                 try:
                     loaded = json.loads(uploaded.getvalue().decode("utf-8"))
                     if isinstance(loaded, dict) and isinstance(loaded.get("answers"), dict):
-                        base = default_progress()
-                        base.update(loaded)
-                        st.session_state["progress"] = base
-                        save_progress(base)
+                        merged = ps.merge_progress(ps.default_progress(), loaded)
+                        st.session_state["progress"] = merged
+                        persist_progress(merged, all_qs, push_gist=True)
                         st.success("Đã khôi phục tiến trình!")
                         st.rerun()
                     else:
@@ -460,29 +633,307 @@ def render_sidebar(all_qs: list[dict], progress: dict) -> tuple[str, list[dict]]
                     st.error(f"Lỗi đọc file: {e}")
 
         with st.expander("🗑️ Đặt lại tiến trình"):
-            st.warning("Thao tác này sẽ xóa toàn bộ câu đã làm và đánh dấu.")
-            confirm = st.checkbox("Tôi chắc chắn muốn xóa toàn bộ tiến trình", key="confirm_reset")
+            st.warning("Xóa toàn bộ câu đã làm và đánh dấu.")
+            confirm = st.checkbox("Tôi chắc chắn muốn xóa toàn bộ", key="confirm_reset")
             if st.button("Xóa tiến trình", disabled=not confirm, use_container_width=True):
-                fresh = default_progress()
+                fresh = ps.default_progress()
                 st.session_state["progress"] = fresh
                 st.session_state["practice_idx"] = 0
+                st.session_state["exam_q_idx"] = 0
                 st.session_state["retry_ids"] = set()
-                save_progress(fresh)
+                persist_progress(fresh, all_qs, push_gist=True)
                 st.rerun()
 
-    return mode, filtered
+    return filtered
 
 
 # ---------------------------------------------------------------------------
-# Practice Mode
+# Mode 1: 18 Balanced 40-Question Exams
 # ---------------------------------------------------------------------------
-def render_practice_mode(filtered: list[dict], progress: dict) -> None:
-    st.markdown("## 📖 Luyện tập Pháp luật Đại cương")
-    if not filtered:
-        st.info("Không có câu hỏi nào khớp với bộ lọc hiện tại. MemBau thử đổi bộ lọc bên trái nhé!")
+def render_exams_mode(all_qs: list[dict], exams: list[dict], progress: dict) -> None:
+    if not exams:
+        st.error("Không tìm thấy `data/exams_40.json`. Hãy chạy `scripts/build_exams.py`.")
         return
 
-    # Track filter signature so index resets cleanly when filters change
+    q_map = {q["id"]: q for q in all_qs}
+    answers = progress["answers"]
+    bookmarks = set(progress["bookmarks"])
+    active_exam_num = st.session_state.get("active_exam_num")
+
+    # Overview Grid of 18 Exams
+    if active_exam_num is None:
+        st.markdown("## 📝 Bộ 18 Đề Thi 40 Câu")
+        st.caption("Mỗi đề gồm 40 câu phân bổ đều các chuyên đề (bao phủ trọn 708 câu duy nhất).")
+
+        done_exams = 0
+        for ex in exams:
+            qids = ex["question_ids"]
+            if sum(1 for qid in qids if qid in answers) == len(qids):
+                done_exams += 1
+        st.info(f"Tiến độ bộ đề: **{done_exams}/{len(exams)}** đề hoàn thành · Chọn đề bên dưới để bắt đầu hoặc làm tiếp.")
+
+        # 2-column responsive layout (stacks nicely on iPhone 15!)
+        for row_start in range(0, len(exams), 2):
+            cols = st.columns(2)
+            for j in range(2):
+                i = row_start + j
+                if i >= len(exams):
+                    break
+                ex = exams[i]
+                qids = ex["question_ids"]
+                answered_cnt = sum(1 for qid in qids if qid in answers)
+                correct_cnt = sum(1 for qid in qids if qid in answers and answers[qid].get("is_correct"))
+                total = len(qids)
+                pct = answered_cnt / total if total else 0.0
+
+                if answered_cnt == total:
+                    badge = '<span class="badge badge-done">✅ Hoàn thành</span>'
+                    btn_label = f"Xem lại {ex['title']}"
+                elif answered_cnt > 0:
+                    badge = '<span class="badge badge-doing">⏳ Đang làm</span>'
+                    btn_label = f"Làm tiếp {ex['title']}"
+                else:
+                    badge = '<span class="badge badge-todo">Mới</span>'
+                    btn_label = f"Bắt đầu {ex['title']}"
+
+                with cols[j]:
+                    st.markdown(
+                        f"""
+                        <div class="exam-card">
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <div class="exam-title">{escape_html(ex['title'])}</div>
+                                {badge}
+                            </div>
+                            <div class="exam-sub">{escape_html(ex['subtitle'])}</div>
+                            <div class="exam-stat">Đã làm: {answered_cnt}/{total} &nbsp;·&nbsp; Đúng: {correct_cnt}/{answered_cnt if answered_cnt else total}</div>
+                        </div>
+                        """,
+                        unsafe_allow_html=True,
+                    )
+                    st.progress(pct)
+                    if st.button(btn_label, key=f"open_exam_{ex['id']}", use_container_width=True):
+                        st.session_state["active_exam_num"] = ex["number"]
+                        # Jump to first unanswered question inside this exam
+                        first_un = next((idx for idx, qid in enumerate(qids) if qid not in answers), 0)
+                        st.session_state["exam_q_idx"] = first_un
+                        st.session_state["exam_full_submitted"] = False
+                        progress["last_exam"] = ex["number"]
+                        progress["last_idx"] = first_un
+                        persist_progress(progress, all_qs)
+                        st.rerun()
+        return
+
+    # Inside Selected Exam
+    ex = next((e for e in exams if e["number"] == active_exam_num), exams[0])
+    exam_qs = [q_map[qid] for qid in ex["question_ids"] if qid in q_map]
+    total = len(exam_qs)
+    ans_cnt = sum(1 for q in exam_qs if q["id"] in answers)
+    cor_cnt = sum(1 for q in exam_qs if q["id"] in answers and answers[q["id"]].get("is_correct"))
+
+    hdr1, hdr2 = st.columns([1.2, 2.8])
+    with hdr1:
+        if st.button("⬅ Danh sách 18 đề", use_container_width=True):
+            st.session_state["active_exam_num"] = None
+            st.rerun()
+    with hdr2:
+        st.markdown(f"### {ex['title']} · {ans_cnt}/{total} câu (Đúng {cor_cnt})")
+
+    sub_mode = st.radio(
+        "Cách làm đề:",
+        ["⚡ Giải thích ngay từng câu", "📄 Làm trọn đề 40 câu rồi nộp"],
+        horizontal=True,
+        key=f"exam_submode_{ex['id']}",
+    )
+
+    if sub_mode == "⚡ Giải thích ngay từng câu":
+        idx = max(0, min(int(st.session_state.get("exam_q_idx", 0)), total - 1))
+        st.session_state["exam_q_idx"] = idx
+        q = exam_qs[idx]
+        qid = q["id"]
+        retry_ids: set[str] = st.session_state.setdefault("retry_ids", set())
+
+        # Quick bar
+        t1, t2 = st.columns([2.2, 1.3])
+        with t1:
+            st.progress((idx + 1) / total)
+        with t2:
+            is_bm = qid in bookmarks
+            if st.button(
+                "★ Bỏ dấu" if is_bm else "☆ Đánh dấu",
+                key=f"ex_bm_{qid}",
+                use_container_width=True,
+            ):
+                if is_bm:
+                    progress["bookmarks"] = [b for b in progress["bookmarks"] if b != qid]
+                else:
+                    progress["bookmarks"].append(qid)
+                persist_progress(progress, all_qs, push_gist=True)
+                st.rerun()
+
+        render_question_card(q, idx + 1, total, extra_badge=ex["title"])
+
+        ans_record = answers.get(qid)
+        is_locked = ans_record is not None and qid not in retry_ids
+        opt_keys = list(q["options"].keys())
+        def_idx = None
+        if ans_record and ans_record.get("selected") in opt_keys and qid not in retry_ids:
+            def_idx = opt_keys.index(ans_record["selected"])
+
+        choice = st.radio(
+            "Chọn đáp án của bạn:",
+            options=opt_keys,
+            index=def_idx,
+            format_func=lambda k: f"{k}. {q['options'][k]}",
+            key=f"ex_rad_{ex['id']}_{qid}_{1 if qid in retry_ids else 0}",
+            disabled=is_locked,
+            label_visibility="collapsed",
+        )
+
+        # Mobile-friendly 2x2 or 4-col navigation
+        n1, n2 = st.columns(2)
+        with n1:
+            if not is_locked:
+                if st.button(
+                    "✅ Kiểm tra đáp án",
+                    type="primary",
+                    disabled=choice is None,
+                    use_container_width=True,
+                    key=f"ex_check_{qid}",
+                ):
+                    prev_att = ans_record.get("attempts", 0) if ans_record else 0
+                    progress["answers"][qid] = {
+                        "selected": choice,
+                        "is_correct": choice == q["correct"],
+                        "attempts": prev_att + 1,
+                        "timestamp": datetime.now().isoformat(timespec="seconds"),
+                    }
+                    progress["last_exam"] = ex["number"]
+                    progress["last_idx"] = idx
+                    retry_ids.discard(qid)
+                    persist_progress(progress, all_qs, push_gist=True)
+                    st.rerun()
+            else:
+                if st.button("🔄 Làm lại câu này", use_container_width=True, key=f"ex_retry_{qid}"):
+                    retry_ids.add(qid)
+                    st.rerun()
+        with n2:
+            if st.button(
+                "Câu tiếp ➡",
+                disabled=idx >= total - 1,
+                use_container_width=True,
+                type="primary" if is_locked and idx < total - 1 else "secondary",
+                key=f"ex_next_{qid}",
+            ):
+                st.session_state["exam_q_idx"] = idx + 1
+                progress["last_exam"] = ex["number"]
+                progress["last_idx"] = idx + 1
+                persist_progress(progress, all_qs)
+                st.rerun()
+
+        n3, n4 = st.columns(2)
+        with n3:
+            if st.button("⬅ Câu trước", disabled=idx == 0, use_container_width=True, key=f"ex_prev_{qid}"):
+                st.session_state["exam_q_idx"] = idx - 1
+                st.rerun()
+        with n4:
+            next_un = next((i for i in range(idx + 1, total) if exam_qs[i]["id"] not in answers), None)
+            if next_un is None:
+                next_un = next((i for i in range(0, idx) if exam_qs[i]["id"] not in answers), None)
+            if st.button(
+                "⏭ Câu chưa làm",
+                disabled=next_un is None,
+                use_container_width=True,
+                key=f"ex_nextun_{qid}",
+            ):
+                st.session_state["exam_q_idx"] = next_un
+                st.rerun()
+
+        if is_locked and ans_record is not None:
+            st.divider()
+            render_explanation_panel(q, ans_record.get("selected"))
+
+        st.divider()
+        with st.expander(f"🗂️ Bảng câu hỏi {ex['title']} ({ans_cnt}/{total})", expanded=False):
+            clicked = render_question_grid(exam_qs, idx, answers, bookmarks, key_prefix=f"exgrid_{ex['id']}", cols_per_row=8)
+            if clicked is not None:
+                st.session_state["exam_q_idx"] = clicked
+                st.rerun()
+    else:
+        # Full 40-question sheet mode (every selection auto-saved to progress & URL!)
+        submitted = st.session_state.get("exam_full_submitted", False)
+        if not submitted:
+            st.caption("Mỗi lựa chọn được tự động lưu ngay vào URL & trình duyệt — lỡ tải lại trang trên iPhone vẫn không mất bài.")
+            for i, q in enumerate(exam_qs, 1):
+                qid = q["id"]
+                st.markdown(f"**Câu {i}.** {q['question']}")
+                st.caption(f"📚 {q.get('topic', 'Khác')}")
+                opt_keys = list(q["options"].keys())
+                prev_sel = answers.get(qid, {}).get("selected")
+                cur_idx = opt_keys.index(prev_sel) if prev_sel in opt_keys else None
+                picked = st.radio(
+                    f"Đáp án câu {i}",
+                    options=opt_keys,
+                    index=cur_idx,
+                    format_func=lambda k, q=q: f"{k}. {q['options'][k]}",
+                    key=f"full_{ex['id']}_{qid}",
+                    label_visibility="collapsed",
+                )
+                if picked is not None and picked != prev_sel:
+                    prev_att = answers.get(qid, {}).get("attempts", 0)
+                    progress["answers"][qid] = {
+                        "selected": picked,
+                        "is_correct": picked == q["correct"],
+                        "attempts": prev_att + 1,
+                        "timestamp": datetime.now().isoformat(timespec="seconds"),
+                    }
+                    persist_progress(progress, all_qs)
+                st.divider()
+
+            if st.button(f"📨 Nộp bài {ex['title']} & Xem giải thích", type="primary", use_container_width=True):
+                now = datetime.now().isoformat(timespec="seconds")
+                score = sum(1 for q in exam_qs if q["id"] in progress["answers"] and progress["answers"][q["id"]].get("is_correct"))
+                pct = (score / total * 100) if total else 0.0
+                progress["mock_history"].append(
+                    {
+                        "timestamp": now.replace("T", " "),
+                        "score": score,
+                        "total": total,
+                        "pct": pct,
+                        "filter_desc": ex["title"],
+                    }
+                )
+                persist_progress(progress, all_qs, push_gist=True)
+                st.session_state["exam_full_submitted"] = True
+                st.rerun()
+        else:
+            score = sum(1 for q in exam_qs if q["id"] in answers and answers[q["id"]].get("is_correct"))
+            pct = (score / total * 100) if total else 0.0
+            st.success(f"🎉 **Kết quả {ex['title']}: {score}/{total} câu đúng ({pct:.1f}%)**")
+            c1, c2 = st.columns(2)
+            only_wrong = c1.checkbox("Chỉ xem câu sai / bỏ trống", value=True)
+            if c2.button("🔄 Làm lại chế độ tờ đề", use_container_width=True):
+                st.session_state["exam_full_submitted"] = False
+                st.rerun()
+            st.divider()
+            for i, q in enumerate(exam_qs, 1):
+                qid = q["id"]
+                sel = answers.get(qid, {}).get("selected")
+                if only_wrong and sel == q["correct"]:
+                    continue
+                render_question_card(q, i, total, extra_badge=ex["title"])
+                render_explanation_panel(q, sel)
+                st.divider()
+
+
+# ---------------------------------------------------------------------------
+# Mode 2: Practice All 708 Questions with Filters
+# ---------------------------------------------------------------------------
+def render_practice_mode(all_qs: list[dict], filtered: list[dict], progress: dict) -> None:
+    st.markdown("## 📖 Luyện tập 708 câu")
+    if not filtered:
+        st.info("Không có câu hỏi nào khớp với bộ lọc hiện tại. MemBau thử mở thanh bên trái đổi bộ lọc nhé!")
+        return
+
     flt_sig = (
         st.session_state.get("flt_source", "Tất cả"),
         st.session_state.get("flt_topic", "Tất cả"),
@@ -491,13 +942,10 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
     )
     if st.session_state.get("last_flt_sig") != flt_sig:
         st.session_state["last_flt_sig"] = flt_sig
-        # Resume at last_qid if present in filtered list
-        last_qid = progress.get("last_qid")
         id_to_idx = {q["id"]: i for i, q in enumerate(filtered)}
-        st.session_state["practice_idx"] = id_to_idx.get(last_qid, 0)
+        st.session_state["practice_idx"] = id_to_idx.get(progress.get("last_qid"), 0)
 
-    idx = int(st.session_state.get("practice_idx", 0))
-    idx = max(0, min(idx, len(filtered) - 1))
+    idx = max(0, min(int(st.session_state.get("practice_idx", 0)), len(filtered) - 1))
     st.session_state["practice_idx"] = idx
 
     q = filtered[idx]
@@ -506,14 +954,11 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
     bookmarks = set(progress["bookmarks"])
     retry_ids: set[str] = st.session_state.setdefault("retry_ids", set())
 
-    # Persist last viewed question
     if progress.get("last_qid") != qid:
         progress["last_qid"] = qid
-        save_progress(progress)
 
-    # Top bar: bookmark + jump
-    top_c1, top_c2, top_c3 = st.columns([2, 2, 1.4])
-    with top_c1:
+    top1, top2, top3 = st.columns([1.4, 1.4, 1.4])
+    with top1:
         jump = st.number_input(
             "Nhảy đến câu",
             min_value=1,
@@ -526,12 +971,12 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
         if jump - 1 != idx:
             st.session_state["practice_idx"] = int(jump - 1)
             st.rerun()
-    with top_c2:
-        st.caption(f"Đang xem câu **{idx + 1} / {len(filtered)}**")
-    with top_c3:
+    with top2:
+        st.caption(f"Câu **{idx + 1} / {len(filtered)}**")
+    with top3:
         is_bm = qid in bookmarks
         if st.button(
-            "★ Bỏ đánh dấu" if is_bm else "☆ Đánh dấu",
+            "★ Bỏ dấu" if is_bm else "☆ Đánh dấu",
             key=f"bm_{qid}",
             use_container_width=True,
         ):
@@ -539,14 +984,13 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
                 progress["bookmarks"] = [b for b in progress["bookmarks"] if b != qid]
             else:
                 progress["bookmarks"].append(qid)
-            save_progress(progress)
+            persist_progress(progress, all_qs, push_gist=True)
             st.rerun()
 
-    render_question_card(q, idx + 1, len(filtered))
+    render_question_card(q, idx + 1, len(filtered), extra_badge=q["id"])
 
     ans_record = answers.get(qid)
     is_locked = ans_record is not None and qid not in retry_ids
-
     opt_keys = list(q["options"].keys())
     default_index = None
     if ans_record and ans_record.get("selected") in opt_keys and qid not in retry_ids:
@@ -559,14 +1003,11 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
         format_func=lambda k: f"{k}. {q['options'][k]}",
         key=f"radio_{qid}_{1 if qid in retry_ids else 0}",
         disabled=is_locked,
+        label_visibility="collapsed",
     )
 
-    nav1, nav2, nav3, nav4 = st.columns([1.2, 1.8, 1.3, 1.2])
-    with nav1:
-        if st.button("⬅ Câu trước", disabled=idx == 0, use_container_width=True):
-            st.session_state["practice_idx"] = idx - 1
-            st.rerun()
-    with nav2:
+    n1, n2 = st.columns(2)
+    with n1:
         if not is_locked:
             if st.button(
                 "✅ Kiểm tra đáp án",
@@ -574,42 +1015,41 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
                 disabled=choice is None,
                 use_container_width=True,
             ):
-                is_corr = choice == q["correct"]
-                prev_attempts = ans_record.get("attempts", 0) if ans_record else 0
+                prev_att = ans_record.get("attempts", 0) if ans_record else 0
                 progress["answers"][qid] = {
                     "selected": choice,
-                    "is_correct": is_corr,
-                    "attempts": prev_attempts + 1,
+                    "is_correct": choice == q["correct"],
+                    "attempts": prev_att + 1,
                     "timestamp": datetime.now().isoformat(timespec="seconds"),
                 }
                 retry_ids.discard(qid)
-                save_progress(progress)
+                persist_progress(progress, all_qs, push_gist=True)
                 st.rerun()
         else:
             if st.button("🔄 Làm lại câu này", use_container_width=True):
                 retry_ids.add(qid)
                 st.rerun()
-    with nav3:
-        # Next unanswered question shortcut
-        next_un = next(
-            (i for i in range(idx + 1, len(filtered)) if filtered[i]["id"] not in answers),
-            None,
-        )
-        if next_un is None:
-            next_un = next(
-                (i for i in range(0, idx) if filtered[i]["id"] not in answers),
-                None,
-            )
+    with n2:
         if st.button(
-            "⏭ Câu chưa làm",
-            disabled=next_un is None,
+            "Câu tiếp ➡",
+            disabled=idx >= len(filtered) - 1,
             use_container_width=True,
+            type="primary" if is_locked and idx < len(filtered) - 1 else "secondary",
         ):
-            st.session_state["practice_idx"] = next_un
-            st.rerun()
-    with nav4:
-        if st.button("Câu tiếp ➡", disabled=idx >= len(filtered) - 1, use_container_width=True):
             st.session_state["practice_idx"] = idx + 1
+            st.rerun()
+
+    n3, n4 = st.columns(2)
+    with n3:
+        if st.button("⬅ Câu trước", disabled=idx == 0, use_container_width=True):
+            st.session_state["practice_idx"] = idx - 1
+            st.rerun()
+    with n4:
+        next_un = next((i for i in range(idx + 1, len(filtered)) if filtered[i]["id"] not in answers), None)
+        if next_un is None:
+            next_un = next((i for i in range(0, idx) if filtered[i]["id"] not in answers), None)
+        if st.button("⏭ Câu chưa làm", disabled=next_un is None, use_container_width=True):
+            st.session_state["practice_idx"] = next_un
             st.rerun()
 
     if is_locked and ans_record is not None:
@@ -617,22 +1057,21 @@ def render_practice_mode(filtered: list[dict], progress: dict) -> None:
         render_explanation_panel(q, ans_record.get("selected"))
 
     st.divider()
-    with st.expander("🗂️ Danh sách & trạng thái các câu hỏi", expanded=False):
-        clicked = render_question_grid(filtered, idx, answers, bookmarks, key_prefix="prac_grid")
+    with st.expander("🗂️ Danh sách & trạng thái câu hỏi", expanded=False):
+        clicked = render_question_grid(filtered, idx, answers, bookmarks, key_prefix="prac_grid", cols_per_row=8)
         if clicked is not None:
             st.session_state["practice_idx"] = clicked
             st.rerun()
 
 
 # ---------------------------------------------------------------------------
-# Mock Exam Mode
+# Mode 3: Random Mock Exam
 # ---------------------------------------------------------------------------
 def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
-    st.markdown("## 🎯 Thi thử (Mock Exam)")
+    st.markdown("## 🎯 Thi thử ngẫu nhiên")
     mock_state = st.session_state.get("mock_exam")
 
     if not mock_state:
-        st.write("Chọn số lượng câu hỏi và phạm vi để tạo đề thi thử ngẫu nhiên:")
         c1, c2, c3 = st.columns(3)
         sources = ["Tất cả bộ đề"] + sorted({q["source"] for q in all_qs})
         topics = ["Tất cả chủ đề"] + sorted({q.get("topic", "Khác") for q in all_qs})
@@ -647,18 +1086,13 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
             pool = [q for q in pool if q.get("topic") == sel_top]
 
         st.caption(f"Ngân hàng khả dụng: **{len(pool)}** câu")
-        if st.button(
-            "🚀 Bắt đầu làm bài",
-            type="primary",
-            disabled=len(pool) == 0,
-        ):
+        if st.button("🚀 Bắt đầu thi thử", type="primary", disabled=len(pool) == 0, use_container_width=True):
             picked = random.sample(pool, min(n_q, len(pool)))
             st.session_state["mock_exam"] = {
                 "ids": [q["id"] for q in picked],
                 "selections": {},
                 "submitted": False,
                 "filter_desc": f"{sel_src} | {sel_top}",
-                "started_at": datetime.now().isoformat(timespec="seconds"),
             }
             st.rerun()
 
@@ -667,7 +1101,7 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
             st.subheader("📈 Lịch sử thi thử gần đây")
             for h in reversed(progress["mock_history"][-10:]):
                 st.write(
-                    f"- **{h['timestamp']}** — Điểm: **{h['score']}/{h['total']}** ({h['pct']:.1f}%) · {h.get('filter_desc', '')}"
+                    f"- **{h['timestamp']}** — **{h['score']}/{h['total']}** ({h['pct']:.1f}%) · {h.get('filter_desc', '')}"
                 )
         return
 
@@ -675,16 +1109,11 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
     mock_qs = [q_map[qid] for qid in mock_state["ids"] if qid in q_map]
     selections: dict[str, str] = mock_state["selections"]
 
-    top_l, top_r = st.columns([3, 1])
-    with top_l:
-        done_cnt = len(selections)
-        st.caption(
-            f"Đã chọn: **{done_cnt}/{len(mock_qs)}** câu · Phạm vi: {mock_state['filter_desc']}"
-        )
-    with top_r:
-        if st.button("🆕 Tạo đề khác", use_container_width=True):
-            st.session_state.pop("mock_exam", None)
-            st.rerun()
+    t1, t2 = st.columns([2.5, 1.5])
+    t1.caption(f"Đã chọn: **{len(selections)}/{len(mock_qs)}** · {mock_state['filter_desc']}")
+    if t2.button("🆕 Tạo đề khác", use_container_width=True):
+        st.session_state.pop("mock_exam", None)
+        st.rerun()
 
     if not mock_state["submitted"]:
         for i, q in enumerate(mock_qs, 1):
@@ -733,7 +1162,7 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
                     "filter_desc": mock_state["filter_desc"],
                 }
             )
-            save_progress(progress)
+            persist_progress(progress, all_qs, push_gist=True)
             mock_state["submitted"] = True
             mock_state["score"] = score
             st.rerun()
@@ -741,14 +1170,12 @@ def render_mock_mode(all_qs: list[dict], progress: dict) -> None:
         score = mock_state.get("score", 0)
         total = len(mock_qs)
         pct = (score / total * 100) if total else 0.0
-        st.success(f"🎉 **Kết quả bài thi thử: {score} / {total} câu đúng ({pct:.1f}%)**")
-
-        only_wrong = st.checkbox("Chỉ hiển thị câu làm sai / bỏ trống", value=False)
+        st.success(f"🎉 **Kết quả: {score} / {total} câu đúng ({pct:.1f}%)**")
+        only_wrong = st.checkbox("Chỉ hiển thị câu sai / bỏ trống", value=False)
         for i, q in enumerate(mock_qs, 1):
             qid = q["id"]
             sel = selections.get(qid)
-            is_corr = sel == q["correct"]
-            if only_wrong and is_corr:
+            if only_wrong and sel == q["correct"]:
                 continue
             render_question_card(q, i, total)
             render_explanation_panel(q, sel)
@@ -763,26 +1190,51 @@ def main() -> None:
         page_title="Quiz Pháp luật Đại cương",
         page_icon="⚖️",
         layout="wide",
-        initial_sidebar_state="expanded",
+        initial_sidebar_state="auto",
     )
     inject_css()
 
     all_qs = load_questions()
+    exams = load_exams()
     if not all_qs:
-        st.error(
-            f"Không tìm thấy dữ liệu câu hỏi tại `{QUESTIONS_PATH}`. Hãy chạy script tạo dữ liệu trước."
-        )
+        st.error(f"Không tìm thấy dữ liệu câu hỏi tại `{QUESTIONS_PATH}`.")
         return
 
     if "progress" not in st.session_state:
-        st.session_state["progress"] = load_progress()
+        st.session_state["progress"] = init_progress(all_qs)
     progress = st.session_state["progress"]
 
-    mode, filtered = render_sidebar(all_qs, progress)
-    if mode == "Luyện tập":
-        render_practice_mode(filtered, progress)
+    # Always keep current token synced for localStorage bridge
+    st.session_state["_current_token"] = (
+        ps.encode_state(progress, all_qs)
+        if (progress.get("answers") or progress.get("bookmarks"))
+        else ""
+    )
+
+    # Top mode switcher (accessible directly on iPhone without opening sidebar)
+    active_mode = st.session_state.get("top_mode", MODE_EXAMS)
+    cols = st.columns(3)
+    for col, m in zip(cols, ALL_MODES):
+        if col.button(
+            m,
+            key=f"mode_btn_{m}",
+            type="primary" if active_mode == m else "secondary",
+            use_container_width=True,
+        ):
+            st.session_state["top_mode"] = m
+            st.rerun()
+
+    filtered = render_sidebar(all_qs, progress, active_mode)
+
+    if active_mode == MODE_EXAMS:
+        render_exams_mode(all_qs, exams, progress)
+    elif active_mode == MODE_PRACTICE:
+        render_practice_mode(all_qs, filtered, progress)
     else:
         render_mock_mode(all_qs, progress)
+
+    # Inject anti-pull-to-refresh + localStorage bridge (single 0-height iframe)
+    inject_browser_bridge()
 
 
 if __name__ == "__main__":
