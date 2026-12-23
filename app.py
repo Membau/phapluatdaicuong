@@ -33,27 +33,42 @@ STATUS_OPTIONS = [
 
 
 # ---------------------------------------------------------------------------
-# Cached Data Loaders
+# Cached Data Loaders (auto-invalidate when file mtime/size changes)
 # ---------------------------------------------------------------------------
+def _file_sig(path: Path) -> tuple[int, int]:
+    try:
+        st_info = path.stat()
+        return (st_info.st_mtime_ns, st_info.st_size)
+    except OSError:
+        return (0, 0)
+
+
 @st.cache_data(show_spinner=False)
-def load_questions() -> list[dict]:
-    if not QUESTIONS_PATH.exists():
+def _load_json_cached(path_str: str, sig: tuple[int, int]) -> list[dict]:
+    path = Path(path_str)
+    if not path.exists():
         return []
-    return json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 @st.cache_data(show_spinner=False)
-def load_exams() -> list[dict]:
-    if not EXAMS_PATH.exists():
-        return []
-    return json.loads(EXAMS_PATH.read_text(encoding="utf-8"))
-
-
-@st.cache_data(show_spinner=False)
-def load_study_guide() -> str:
-    if not STUDY_GUIDE_PATH.exists():
+def _load_text_cached(path_str: str, sig: tuple[int, int]) -> str:
+    path = Path(path_str)
+    if not path.exists():
         return ""
-    return STUDY_GUIDE_PATH.read_text(encoding="utf-8")
+    return path.read_text(encoding="utf-8")
+
+
+def load_questions() -> list[dict]:
+    return _load_json_cached(str(QUESTIONS_PATH), _file_sig(QUESTIONS_PATH))
+
+
+def load_exams() -> list[dict]:
+    return _load_json_cached(str(EXAMS_PATH), _file_sig(EXAMS_PATH))
+
+
+def load_study_guide() -> str:
+    return _load_text_cached(str(STUDY_GUIDE_PATH), _file_sig(STUDY_GUIDE_PATH))
 
 
 # ---------------------------------------------------------------------------
