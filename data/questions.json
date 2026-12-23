@@ -22486,5 +22486,4485 @@
       }
     },
     "note": "Nguồn: Đề thi thật SP1007 HK211 Ca 3 (08/12/2021) — Câu 40"
+  },
+  {
+    "id": "sp1007_m04_01",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Văn bản nào sau đây LÀ văn bản quy phạm pháp luật theo Luật Ban hành VBQPPL năm 2025?",
+    "options": {
+      "A": "Công văn chỉ đạo phòng chống dịch bệnh của Chủ tịch UBND cấp tỉnh.",
+      "B": "Thông báo kết luận cuộc họp giao ban của Bộ trưởng Bộ Tư pháp.",
+      "C": "Quyết định của Thủ tướng Chính phủ quy định cơ chế, chính sách chung.",
+      "D": "Biên bản xử phạt vi phạm hành chính của Cảnh sát giao thông."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 4 Luật Ban hành VBQPPL 2025, Quyết định của Thủ tướng Chính phủ là một trong các loại VBQPPL.",
+      "options": {
+        "A": "Sai vì công văn chỉ đạo là văn bản hành chính thông thường.",
+        "B": "Sai vì thông báo kết luận họp là văn bản hành chính nội bộ.",
+        "C": "Đúng theo khoản 6 Điều 4 Luật Ban hành VBQPPL 2025.",
+        "D": "Sai vì biên bản xử phạt là văn bản áp dụng pháp luật cho vụ việc cụ thể."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_02",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Trong bộ máy nhà nước Việt Nam hiện hành, nhận định nào sau đây là ĐÚNG về tính chất của Chính phủ?",
+    "options": {
+      "A": "Chính phủ là cơ quan quyền lực nhà nước cao nhất của đất nước.",
+      "B": "Chính phủ là cơ quan chấp hành của Quốc hội, thực hiện quyền hành pháp.",
+      "C": "Chính phủ là cơ quan thực hiện cả quyền hành pháp và quyền tư pháp.",
+      "D": "Chính phủ do cử tri cả nước trực tiếp bầu ra theo nhiệm kỳ 05 năm."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 94 Hiến pháp 2013 quy định rõ vị trí, tính chất của Chính phủ.",
+      "options": {
+        "A": "Sai vì cơ quan quyền lực nhà nước cao nhất là Quốc hội.",
+        "B": "Đúng theo Điều 94 Hiến pháp 2013.",
+        "C": "Sai vì quyền tư pháp thuộc về Tòa án nhân dân.",
+        "D": "Sai vì Thủ tướng do Quốc hội bầu; các thành viên khác do Quốc hội phê chuẩn bổ nhiệm."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_03",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây là SAI khi nói về tổ chức bộ máy nhà nước CHXHCN Việt Nam (cập nhật 2025)?",
+    "options": {
+      "A": "Quốc hội là cơ quan duy nhất có quyền lập hiến và lập pháp.",
+      "B": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương.",
+      "C": "Hệ thống Tòa án nhân dân địa phương gồm cấp tỉnh và khu vực.",
+      "D": "Viện kiểm sát nhân dân là cơ quan thực hiện quyền tư pháp và xét xử."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 102 & Điều 109 Hiến pháp 2013, chỉ TAND thực hiện quyền tư pháp và xét xử; VKSND thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+      "options": {
+        "A": "Sai vì đây là nhận định đúng theo Điều 69 HP 2013.",
+        "B": "Sai vì đây là nhận định đúng theo Điều 113 HP 2013.",
+        "C": "Sai vì đây là nhận định đúng theo mô hình TAND cập nhật 2025.",
+        "D": "Đúng (nhận định sai): VKSND không có quyền tư pháp và không xét xử."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1 (Cập nhật 2025)"
+  },
+  {
+    "id": "sp1007_m04_04",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Xét quy phạm: \"Người từ đủ 18 tuổi trở lên khi điều khiển xe mô tô hai bánh có dung tích xi-lanh từ 50 cm3 trở lên phải có giấy phép lái xe phù hợp\". Bộ phận giả định là:",
+    "options": {
+      "A": "phải có giấy phép lái xe phù hợp.",
+      "B": "Người từ đủ 18 tuổi trở lên khi điều khiển xe mô tô hai bánh có dung tích xi-lanh từ 50 cm3 trở lên.",
+      "C": "quy phạm trên không có bộ phận giả định.",
+      "D": "khi điều khiển xe mô tô hai bánh."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Giả định xác định chủ thể ('Người từ đủ 18 tuổi trở lên') và hoàn cảnh/điều kiện ('khi điều khiển xe mô tô... từ 50 cm3 trở lên').",
+      "options": {
+        "A": "Sai vì đây là bộ phận quy định (cách thức xử sự).",
+        "B": "Đúng vì nêu đầy đủ chủ thể và hoàn cảnh áp dụng.",
+        "C": "Sai vì có bộ phận giả định đầy đủ ở đầu câu.",
+        "D": "Sai vì cắt thiếu chủ thể và thông số dung tích xi-lanh."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_05",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Đặc trưng nào sau đây cho thấy sự khác biệt căn bản giữa Nhà nước với tổ chức thị tộc trong xã hội công xã nguyên thủy?",
+    "options": {
+      "A": "Nhà nước quản lý dân cư theo huyết thống và dòng tộc.",
+      "B": "Nhà nước phân chia dân cư theo đơn vị hành chính – lãnh thổ.",
+      "C": "Nhà nước chỉ dựa vào uy tín cá nhân của tù trưởng để điều hành.",
+      "D": "Nhà nước không có quyền quy định và thu thuế bắt buộc."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "5 đặc trưng Nhà nước: quyền lực công cộng đặc biệt, phân chia theo lãnh thổ, chủ quyền quốc gia, ban hành pháp luật, thu thuế bắt buộc.",
+      "options": {
+        "A": "Sai vì quản lý theo huyết thống là đặc điểm của tổ chức thị tộc.",
+        "B": "Đúng theo đặc trưng cơ bản của Nhà nước (Slide 253 tr.14).",
+        "C": "Sai vì Nhà nước có bộ máy cưỡng chế chuyên nghiệp, không chỉ dựa vào uy tín.",
+        "D": "Sai vì Nhà nước có quyền quy định và thu thuế bắt buộc."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_06",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Cơ quan nào sau đây có thẩm quyền ban hành Pháp lệnh?",
+    "options": {
+      "A": "Quốc hội nước CHXHCN Việt Nam.",
+      "B": "Ủy ban Thường vụ Quốc hội.",
+      "C": "Chủ tịch nước CHXHCN Việt Nam.",
+      "D": "Chính phủ nước CHXHCN Việt Nam."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo khoản 3 Điều 4 Luật Ban hành VBQPPL 2025, Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành.",
+      "options": {
+        "A": "Sai vì Quốc hội ban hành Hiến pháp, Bộ luật, Luật, Nghị quyết.",
+        "B": "Đúng theo bảng 12 chủ thể ban hành VBQPPL.",
+        "C": "Sai vì Chủ tịch nước ban hành Lệnh, Quyết định.",
+        "D": "Sai vì Chính phủ ban hành Nghị định, Nghị quyết."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_07",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo quy định hiện hành tại Việt Nam, văn bản nào sau đây thuộc loại văn bản ÁP DỤNG pháp luật?",
+    "options": {
+      "A": "Bộ luật Dân sự năm 2015 do Quốc hội ban hành.",
+      "B": "Quyết định bổ nhiệm ông Nguyễn Văn A giữ chức vụ Giám đốc Sở.",
+      "C": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông.",
+      "D": "Thông tư hướng dẫn chế độ kế toán doanh nghiệp của Bộ trưởng Bộ Tài chính."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Văn bản áp dụng pháp luật giải quyết vụ việc/cá nhân cụ thể và áp dụng một lần (như quyết định bổ nhiệm, bản án, quyết định xử phạt cá biệt).",
+      "options": {
+        "A": "Sai vì Bộ luật là VBQPPL.",
+        "B": "Đúng vì chỉ áp dụng cá biệt một lần đối với ông Nguyễn Văn A.",
+        "C": "Sai vì Nghị định là VBQPPL.",
+        "D": "Sai vì Thông tư là VBQPPL."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m04_08",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Bộ luật Hình sự năm 2015, hành vi nào sau đây KHÔNG bị coi là tội phạm?",
+    "options": {
+      "A": "Hành vi gây hậu quả chết người xảy ra trong trường hợp sự kiện bất ngờ.",
+      "B": "Hành vi gây thương tích xảy ra trong trạng thái mất nhận thức do uống rượu.",
+      "C": "Hành vi phạm tội của người 15 tuổi thuộc tội đặc biệt nghiêm trọng danh mục luật định.",
+      "D": "Hành vi chuẩn bị phạm tội cướp tài sản của người từ đủ 18 tuổi."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 20 BLHS 2015: sự kiện bất ngờ (không thể thấy trước hoặc không buộc phải thấy trước hậu quả) thì không có lỗi và không phải chịu TNHS.",
+      "options": {
+        "A": "Đúng theo Điều 20 BLHS 2015.",
+        "B": "Sai vì theo Điều 13 BLHS, phạm tội do say rượu vẫn chịu TNHS bình thường.",
+        "C": "Sai vì người 14–<16 tuổi vẫn chịu TNHS về tội đặc biệt nghiêm trọng thuộc danh mục Đ.12.",
+        "D": "Sai vì người chuẩn bị phạm tội Điều 168 (Cướp tài sản) vẫn chịu TNHS theo K2 Đ.14."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m04_09",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 9 BLHS 2015, nếu khoản 2 một điều luật có khung hình phạt tù từ 02 năm đến 07 năm, thì tội phạm quy định tại khoản này thuộc loại:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng.",
+      "B": "Tội phạm nghiêm trọng.",
+      "C": "Tội phạm rất nghiêm trọng.",
+      "D": "Tội phạm đặc biệt nghiêm trọng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phân loại tội phạm căn cứ MỨC CAO NHẤT của khung hình phạt: đến 3 năm (ít NT); trên 3 đến 7 năm (NT); trên 7 đến 15 năm (rất NT); trên 15–20/chung thân/tử hình (đặc biệt NT).",
+      "options": {
+        "A": "Sai vì mức cao nhất là 07 năm (> 03 năm).",
+        "B": "Đúng: mức cao nhất là 07 năm thuộc khung 'trên 03 năm đến 07 năm' → nghiêm trọng.",
+        "C": "Sai vì tội rất nghiêm trọng phải trên 07 năm.",
+        "D": "Sai vì tội đặc biệt nghiêm trọng phải trên 15 năm."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m04_10",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "A là thợ hàn, dù nhìn thấy gần nơi hàn có nhiều thùng xăng hở nắp và biết tia lửa có thể gây cháy nổ nhưng A vẫn chủ quan cho rằng mình hàn khéo nên sẽ không bắn lửa sang. Kết quả kho xăng phát nổ làm 1 người chết. Lỗi của A là:",
+    "options": {
+      "A": "Lỗi cố ý trực tiếp.",
+      "B": "Lỗi cố ý gián tiếp.",
+      "C": "Lỗi vô ý vì quá tự tin.",
+      "D": "Lỗi vô ý vì cẩu thả."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Thấy trước hậu quả nguy hiểm có thể xảy ra nhưng cho rằng sẽ không xảy ra hoặc có thể ngăn ngừa được → vô ý vì quá tự tin (K1 Đ.11 BLHS).",
+      "options": {
+        "A": "Sai vì A không mong muốn cháy nổ xảy ra.",
+        "B": "Sai vì A không bỏ mặc hậu quả mà tin vào tay nghề của mình để không xảy ra.",
+        "C": "Đúng theo khoản 1 Điều 11 BLHS 2015.",
+        "D": "Sai vì A đã nhìn thấy rõ thùng xăng hở nắp và nhận thức trước nguy cơ."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m04_11",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Chủ thể của tội phạm theo Bộ luật Hình sự 2015 sửa đổi, bổ sung 2017 bao gồm:",
+    "options": {
+      "A": "Chỉ duy nhất cá nhân có năng lực trách nhiệm hình sự.",
+      "B": "Cá nhân có năng lực TNHS và mọi loại pháp nhân (kể cả phi thương mại).",
+      "C": "Cá nhân có năng lực TNHS và pháp nhân thương mại phạm các tội tại Điều 76.",
+      "D": "Tất cả các tổ chức, hộ gia đình, doanh nghiệp tư nhân và cá nhân."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "BLHS 2015 bổ sung pháp nhân thương mại chịu TNHS nhưng chỉ giới hạn trong 33 tội danh quy định tại Điều 76.",
+      "options": {
+        "A": "Sai vì còn có pháp nhân thương mại.",
+        "B": "Sai vì pháp nhân phi thương mại không chịu TNHS.",
+        "C": "Đúng theo Điều 8 và Điều 76 BLHS 2015.",
+        "D": "Sai vì hộ gia đình và DNTN không phải pháp nhân thương mại."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m04_12",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Tòa án xét xử đồng thời 02 tội của ông P: tội thứ nhất bị tuyên phạt 02 năm cải tạo không giam giữ; tội thứ hai bị tuyên phạt 04 năm tù giam. Trước khi xét xử ông P đã bị tạm giam 02 tháng. Hình phạt chung ông P còn phải chấp hành là:",
+    "options": {
+      "A": "04 năm 06 tháng tù giam.",
+      "B": "04 năm 08 tháng tù giam.",
+      "C": "05 năm 10 tháng tù giam.",
+      "D": "06 năm 00 tháng tù giam."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng Điều 55 BLHS: quy đổi 3 ngày CTKGG = 1 ngày tù; trừ 1 ngày tạm giam = 1 ngày tù.",
+      "options": {
+        "A": "Đúng: 2 năm (24 tháng) CTKGG = 8 tháng tù. Tổng = 4 năm 8 tháng tù. Trừ 2 tháng tạm giam = 4 năm 6 tháng tù giam.",
+        "B": "Sai vì chưa trừ 02 tháng tạm giam.",
+        "C": "Sai vì không quy đổi CTKGG sang tù.",
+        "D": "Sai vì cộng trực tiếp 2 + 4 mà không quy đổi và không trừ tạm giam."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2 (Đ.55 BLHS)"
+  },
+  {
+    "id": "sp1007_m04_13",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "K đang chấp hành bản án 12 năm tù giam. Sau khi chấp hành được 04 năm, K phạm tội mới và bị Tòa án tuyên phạt 10 năm tù. Tổng hợp hình phạt chung K còn phải chấp hành là:",
+    "options": {
+      "A": "14 năm tù giam.",
+      "B": "18 năm tù giam.",
+      "C": "22 năm tù giam.",
+      "D": "26 năm tù giam."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 2 Điều 56 BLHS (tội mới): Còn phải chấp hành = (12 − 4) + 10 = 18 năm (dưới trần 30 năm).",
+      "options": {
+        "A": "Sai vì 14 = 4 + 10 (lấy nhầm thời gian đã chấp hành thay vì chưa chấp hành).",
+        "B": "Đúng: (12 − 4) + 10 = 8 + 10 = 18 năm tù.",
+        "C": "Sai vì chưa trừ 04 năm đã chấp hành bản án trước.",
+        "D": "Sai vì cộng nhầm 4 năm đã chấp hành."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2 (K2 Đ.56 BLHS)"
+  },
+  {
+    "id": "sp1007_m04_14",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Q đang chấp hành bản án 06 năm tù giam, đã ở tù được 02 năm thì bị đưa ra xét xử về một tội CŨ (thực hiện trước khi có bản án 06 năm) và bị tuyên phạt 09 năm tù. Hình phạt Q còn phải chấp hành là:",
+    "options": {
+      "A": "11 năm tù giam.",
+      "B": "13 năm tù giam.",
+      "C": "15 năm tù giam.",
+      "D": "09 năm tù giam."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Điều 56 BLHS (tội cũ): Còn phải chấp hành = (6 + 9) − 2 = 13 năm tù.",
+      "options": {
+        "A": "Sai vì 11 = 9 + 2 (tính sai).",
+        "B": "Đúng: (6 + 9) − 2 = 13 năm tù giam.",
+        "C": "Sai vì chưa trừ 02 năm đã chấp hành của bản án trước.",
+        "D": "Sai vì chưa tổng hợp với bản án 06 năm."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2 (K1 Đ.56 BLHS)"
+  },
+  {
+    "id": "sp1007_m04_15",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Tòa án tuyên phạt B mức án 01 năm 06 tháng tù nhưng cho hưởng án treo. Thời gian thử thách tối đa Tòa án có thể ấn định cho B là:",
+    "options": {
+      "A": "01 năm 06 tháng.",
+      "B": "03 năm 00 tháng.",
+      "C": "04 năm 06 tháng.",
+      "D": "05 năm 00 tháng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 65 BLHS 2015, thời gian thử thách bằng 02 lần mức phạt tù (không dưới 01 năm và không quá 05 năm).",
+      "options": {
+        "A": "Sai vì phải nhân đôi mức hình phạt tù.",
+        "B": "Đúng: 18 tháng × 2 = 36 tháng = 03 năm (nằm trong khung 1–5 năm).",
+        "C": "Sai vì gấp 3 lần là sai quy định.",
+        "D": "Sai vì 05 năm chỉ là mức trần tối đa."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 2 (Đ.65 BLHS)"
+  },
+  {
+    "id": "sp1007_m04_16",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Trong tố tụng dân sự Việt Nam, Hội đồng xét xử SƠ THẨM thông thường gồm những thành phần nào?",
+    "options": {
+      "A": "Ba Thẩm phán và không có Hội thẩm nhân dân.",
+      "B": "Một Thẩm phán và hai Hội thẩm nhân dân.",
+      "C": "Hai Thẩm phán và ba Hội thẩm nhân dân.",
+      "D": "Một Thẩm phán và một Kiểm sát viên."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 63 BLTTDS 2015: HĐXX sơ thẩm thông thường gồm 01 Thẩm phán và 02 Hội thẩm nhân dân (trường hợp đặc biệt: 02 Thẩm phán và 03 HTND).",
+      "options": {
+        "A": "Sai vì 03 Thẩm phán là thành phần HĐXX phúc thẩm (Đ.64).",
+        "B": "Đúng theo Điều 63 BLTTDS 2015.",
+        "C": "Sai vì đây là trường hợp sơ thẩm đặc biệt (vụ án có đương sự là người chưa thành niên hoặc đặc biệt phức tạp).",
+        "D": "Sai vì Kiểm sát viên không thuộc Hội đồng xét xử."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Tố tụng dân sự"
+  },
+  {
+    "id": "sp1007_m04_17",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Quan hệ nào sau đây thuộc đối tượng điều chỉnh của ngành Luật Dân sự Việt Nam?",
+    "options": {
+      "A": "Công dân khiếu nại quyết định thu hồi đất của UBND cấp tỉnh.",
+      "B": "Người phạm tội bị Tòa án tuyên phạt 05 năm tù giam.",
+      "C": "Hai cá nhân ký hợp đồng chuyển nhượng quyền sử dụng đất ở.",
+      "D": "Doanh nghiệp nộp thuế thu nhập doanh nghiệp cho Chi cục Thuế."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Luật Dân sự điều chỉnh quan hệ tài sản và nhân thân trên cơ sở bình đẳng, thỏa thuận, tự định đoạt.",
+      "options": {
+        "A": "Sai vì đây là quan hệ hành chính.",
+        "B": "Sai vì đây là quan hệ pháp luật hình sự.",
+        "C": "Đúng vì đây là quan hệ tài sản bình đẳng thỏa thuận giữa hai cá nhân.",
+        "D": "Sai vì đây là quan hệ thuế/tài chính công (mệnh lệnh hành chính)."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m04_18",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây là ĐÚNG về năng lực pháp luật dân sự (NLPLDS) của cá nhân theo BLDS 2015?",
+    "options": {
+      "A": "NLPLDS của cá nhân chỉ phát sinh khi cá nhân đạt đủ 18 tuổi.",
+      "B": "NLPLDS của cá nhân có thể bị hạn chế bởi quyết định của UBND xã.",
+      "C": "Mọi cá nhân đều có NLPLDS như nhau từ khi sinh ra đến khi chết.",
+      "D": "Người mắc bệnh tâm thần thì mất hoàn toàn cả NLPLDS lẫn NLHVDS."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 16 và Điều 18 BLDS 2015, NLPLDS có từ khi sinh ra, chấm dứt khi chết, như nhau giữa mọi cá nhân và không bị hạn chế trừ khi BLDS hoặc luật khác quy định.",
+      "options": {
+        "A": "Sai vì NLPLDS có ngay từ khi sinh ra.",
+        "B": "Sai vì chỉ Bộ luật Dân sự hoặc Luật mới có thể hạn chế NLPLDS.",
+        "C": "Đúng theo Điều 16 BLDS 2015.",
+        "D": "Sai vì người bệnh tâm thần bị Tòa tuyên bố chỉ mất NLHVDS, không mất NLPLDS."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m04_19",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Tổ chức nào sau đây KHÔNG có tư cách pháp nhân theo pháp luật Việt Nam hiện hành?",
+    "options": {
+      "A": "Công ty cổ phần đã được cấp Giấy chứng nhận đăng ký doanh nghiệp.",
+      "B": "Trường Đại học Bách khoa – ĐHQG-HCM.",
+      "C": "Doanh nghiệp tư nhân kinh doanh vật liệu xây dựng.",
+      "D": "Hợp tác xã vận tải thành lập theo Luật Hợp tác xã."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Luật Doanh nghiệp, Doanh nghiệp tư nhân (do 1 cá nhân làm chủ và chịu trách nhiệm vô hạn bằng toàn bộ tài sản) không có tư cách pháp nhân.",
+      "options": {
+        "A": "Sai vì công ty cổ phần là pháp nhân thương mại.",
+        "B": "Sai vì trường đại học công lập là pháp nhân phi thương mại.",
+        "C": "Đúng: Doanh nghiệp tư nhân không có tư cách pháp nhân.",
+        "D": "Sai vì hợp tác xã có tư cách pháp nhân."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m04_20",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Bình (14 tuổi) muốn tự dùng tiền lì xì để mua một chiếc xe đạp thể thao giá 3 triệu đồng (giao dịch không phải sinh hoạt hằng ngày). Theo Điều 21 BLDS 2015:",
+    "options": {
+      "A": "Bình được tự xác lập vì giao dịch không liên quan đến bất động sản.",
+      "B": "Bình phải được người đại diện theo pháp luật đồng ý mới có hiệu lực.",
+      "C": "Bình hoàn toàn không được phép sở hữu xe đạp thể thao riêng.",
+      "D": "Giao dịch phải được công chứng tại văn phòng công chứng nhà nước."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 3 Điều 21 BLDS 2015: người từ đủ 6 đến chưa đủ 15 tuổi khi xác lập, thực hiện giao dịch phải được người đại diện theo PL đồng ý (trừ nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi).",
+      "options": {
+        "A": "Sai vì đó là quy định của nhóm 15 đến chưa đủ 18 tuổi.",
+        "B": "Đúng theo khoản 3 Điều 21 BLDS 2015.",
+        "C": "Sai vì Bình có NLPLDS nên hoàn toàn có quyền sở hữu tài sản.",
+        "D": "Sai vì mua bán xe đạp không bắt buộc công chứng."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m04_21",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông A và bà B có tài sản chung 1 tỷ đồng; ông A còn có tài sản riêng 280 triệu đồng. Hàng thừa kế thứ nhất của ông A gồm bà B (vợ), bà Hòa (mẹ ruột), và 4 người con đẻ: Dinh, Định (mất khả năng lao động), Lan, Toàn. Ông A chết không để lại di chúc. Phần di sản mỗi người được hưởng là:",
+    "options": {
+      "A": "130 triệu đồng.",
+      "B": "156 triệu đồng.",
+      "C": "160 triệu đồng.",
+      "D": "213,3 triệu đồng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Lấy cảm hứng từ file 'Bài tập Thừa kế.PDF'. Di sản ông A = 1.000/2 + 280 = 780 triệu. Hàng 1 gồm 6 người (B, Hòa, Dinh, Định, Lan, Toàn) hưởng phần bằng nhau.",
+      "options": {
+        "A": "Đúng: 780 / 6 = 130 triệu đồng mỗi người.",
+        "B": "Sai vì bỏ sót 1 người (780 / 5 = 156tr).",
+        "C": "Sai vì tính sai di sản của ông A.",
+        "D": "Sai vì chia sai số người hàng 1."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế (chuyển thể từ Bài tập Thừa kế.PDF)"
+  },
+  {
+    "id": "sp1007_m04_22",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông A có di sản riêng 600 triệu đồng; hàng thừa kế thứ nhất gồm vợ B, mẹ Hòa và 3 con đã thành niên khỏe mạnh (Dinh, Định, Lan). Ông A lập di chúc hợp pháp cho Dinh 300 triệu và cho em trai C 300 triệu. Xác định phần di sản thực tế anh Dinh được nhận sau khi tính Điều 644 BLDS 2015:",
+    "options": {
+      "A": "300 triệu đồng.",
+      "B": "220 triệu đồng.",
+      "C": "160 triệu đồng.",
+      "D": "140 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "1 suất PL = 600 / 5 = 120tr → 2/3 suất = 80tr. Vợ B và mẹ Hòa không được chia trong di chúc nên mỗi người hưởng 80tr (tổng bù 160tr). Rút bù từ Dinh (300) và C (300) theo tỷ lệ 1:1 → mỗi người bù 80tr.",
+      "options": {
+        "A": "Sai vì chưa trích bù cho bà B và bà Hòa theo Điều 644.",
+        "B": "Đúng: 300 − 80 = 220 triệu đồng (C cũng còn 220tr; B=80tr; Hòa=80tr).",
+        "C": "Sai vì trừ toàn bộ 160tr vào riêng phần của Dinh (sai tỷ lệ rút bù).",
+        "D": "Sai vì tính sai suất bắt buộc Đ.644."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế Đ.644"
+  },
+  {
+    "id": "sp1007_m04_23",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông A có vợ B và 3 con là Dinh, Lan, Toàn (con nuôi hợp pháp). Anh Dinh có vợ là Thu và 1 con là Hoài. Anh Dinh chết trước ông A; 1 tháng sau ông A chết không để lại di chúc với di sản 900 triệu đồng. Phần di sản chị Thu và cháu Hoài được hưởng từ ông A là:",
+    "options": {
+      "A": "Thu: 112,5 triệu; Hoài: 112,5 triệu.",
+      "B": "Thu: 0 đồng; Hoài: 225 triệu.",
+      "C": "Thu: 0 đồng; Hoài: 0 đồng.",
+      "D": "Thu: 0 đồng; Hoài: 300 triệu."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Chuyển thể tình huống 3 trong 'Bài tập Thừa kế.PDF'. Cháu Hoài hưởng thừa kế thế vị (Đ.652) suất của anh Dinh; chị Thu (con dâu) không được hưởng thế vị. Hàng 1 gồm 4 suất: B, Dinh(Hoài thế vị), Lan, Toàn (con nuôi hợp pháp).",
+      "options": {
+        "A": "Sai vì con dâu Thu không thuộc diện thừa kế thế vị.",
+        "B": "Đúng: 900 / 4 = 225 triệu đồng cho Hoài; Thu = 0 đồng.",
+        "C": "Sai vì bỏ sót quyền thừa kế thế vị của cháu Hoài.",
+        "D": "Sai vì bỏ sót con nuôi hợp pháp Toàn."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế thế vị (Bài tập Thừa kế.PDF)"
+  },
+  {
+    "id": "sp1007_m04_24",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông A (đã có bản án ly hôn hợp pháp với bà B) chết không để lại di chúc, di sản là 600 triệu đồng. Người thân còn sống gồm: mẹ ruột là bà G, hai con chung là E và F. Trước khi chia di sản, con E lập văn bản từ chối nhận di sản đúng quy định. Phần của bà G và F lần lượt là:",
+    "options": {
+      "A": "Bà G = 200 triệu; F = 200 triệu.",
+      "B": "Bà G = 300 triệu; F = 300 triệu.",
+      "C": "Bà G = 150 triệu; F = 150 triệu.",
+      "D": "Bà G = 0 đồng; F = 600 triệu."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bà B đã ly hôn có hiệu lực → không hưởng thừa kế. E từ chối hợp pháp → không chia cho E. Hàng 1 còn lại 2 người là mẹ G và con F.",
+      "options": {
+        "A": "Sai vì vẫn chia phần cho người đã từ chối E.",
+        "B": "Đúng: 600 / 2 = 300 triệu đồng mỗi người.",
+        "C": "Sai vì tính cả bà B (đã ly hôn) và E (đã từ chối).",
+        "D": "Sai vì mẹ ruột G thuộc hàng thừa kế thứ nhất."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế Đ.620, 651, 655"
+  },
+  {
+    "id": "sp1007_m04_25",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông M có di sản 450 triệu đồng; hàng 1 gồm vợ V, con cả C1 (22 tuổi khỏe mạnh) và con út C2 (16 tuổi). Ông M di chúc hợp pháp cho người bạn Q 270 triệu (còn 180 triệu không định đoạt). Phần di sản thực tế anh Q nhận được sau khi tính Điều 644 BLDS là:",
+    "options": {
+      "A": "270 triệu đồng.",
+      "B": "190 triệu đồng.",
+      "C": "150 triệu đồng.",
+      "D": "230 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Chia PL phần không định đoạt (180tr) cho V, C1, C2 → mỗi người 60tr. Kiểm tra Đ.644: 1 suất toàn bộ = 450/3 = 150tr → 2/3 suất = 100tr. Vợ V và con út C2 (16t) mới được 60tr nên mỗi người thiếu 40tr (C1 thành niên khỏe mạnh không hưởng Đ.644). Trích bù từ Q tổng 80tr.",
+      "options": {
+        "A": "Sai vì chưa trích bù phần thiếu theo Đ.644 cho V và C2.",
+        "B": "Đúng: 270 − (40 + 40) = 190 triệu đồng.",
+        "C": "Sai vì tính sai mức thiếu của V và C2.",
+        "D": "Sai vì chỉ trừ bù cho 1 người (quên V hoặc C2)."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế hỗn hợp & Đ.644"
+  },
+  {
+    "id": "sp1007_m04_26",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Tháng 1/2021, ông T trong cơn nguy kịch lập di chúc miệng hợp pháp để lại toàn bộ di sản 480 triệu đồng cho em trai. Tuy nhiên, ông T qua khỏi và đến tháng 6/2021 mới qua đời. Hàng 1 của ông T gồm mẹ M, vợ V và 2 con C1, C2. Phần di sản vợ V được hưởng là:",
+    "options": {
+      "A": "0 đồng.",
+      "B": "80 triệu đồng.",
+      "C": "120 triệu đồng.",
+      "D": "160 triệu đồng."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 5 Điều 630 BLDS: sau 03 tháng kể từ thời điểm di chúc miệng mà người lập còn sống, minh mẫn thì di chúc miệng mặc nhiên bị hủy bỏ! Tháng 1 → tháng 6 là 5 tháng (> 3 tháng) → chia PL cho 4 người hàng 1.",
+      "options": {
+        "A": "Sai vì di chúc miệng đã mặc nhiên bị hủy bỏ sau 3 tháng.",
+        "B": "Sai vì tính nhầm Đ.644 trên di chúc miệng đã hết hiệu lực.",
+        "C": "Đúng: 480 / 4 = 120 triệu đồng.",
+        "D": "Sai vì bỏ sót 1 người ở hàng thừa kế thứ nhất."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Di chúc miệng (K5 Đ.630 BLDS)"
+  },
+  {
+    "id": "sp1007_m04_27",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông H và bà V sống ly thân (chưa ly hôn). Ông H chết không di chúc với di sản 720 triệu đồng; để lại bà V, 02 con chung trong giá thú và 01 con riêng ngoài giá thú. Phần mỗi con trong giá thú được hưởng là:",
+    "options": {
+      "A": "180 triệu đồng.",
+      "B": "240 triệu đồng.",
+      "C": "360 triệu đồng.",
+      "D": "144 triệu đồng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Sống ly thân chưa chấm dứt quan hệ vợ chồng → bà V vẫn thuộc hàng 1. Con ngoài giá thú bình đẳng với con trong giá thú. Tổng có 4 người hàng 1.",
+      "options": {
+        "A": "Đúng: 720 / 4 = 180 triệu đồng.",
+        "B": "Sai vì bỏ sót bà V hoặc con ngoài giá thú.",
+        "C": "Sai vì chỉ chia cho 2 con trong giá thú.",
+        "D": "Sai vì chia cho 5 người (thêm nhầm người thứ 3)."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế Đ.651, 655"
+  },
+  {
+    "id": "sp1007_m04_28",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông H và bà K có tài sản chung 1,6 tỷ đồng; con trai là X (có vợ Y, con Z, tài sản chung X–Y là 600 triệu). Năm 2020 anh X chết không di chúc; năm 2021 ông H chết không di chúc. Xác định tổng di sản của ông H để lại:",
+    "options": {
+      "A": "800 triệu đồng.",
+      "B": "875 triệu đồng.",
+      "C": "900 triệu đồng.",
+      "D": "950 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Năm 2020 X chết: di sản X = 600/2 = 300tr chia cho 4 người hàng 1 của X (cha H, mẹ K, vợ Y, con Z) → ông H hưởng 75tr. Năm 2021 ông H chết: di sản ông H = 1.600/2 + 75 = 875 triệu đồng.",
+      "options": {
+        "A": "Sai vì quên cộng 75 triệu ông H thừa kế từ anh X.",
+        "B": "Đúng: 800 + 75 = 875 triệu đồng.",
+        "C": "Sai vì chia 300tr cho 3 người (bỏ sót bà K).",
+        "D": "Sai vì chia 300tr cho 2 người."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế liên tiếp 2 thế hệ"
+  },
+  {
+    "id": "sp1007_m04_29",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông D chết để lại di sản 600 triệu đồng. Người thân gồm vợ F, con trai cả E (đã bị Tòa kết án về hành vi giả mạo di chúc của ông D để hưởng tài sản) và con gái G. Khi chia di sản theo pháp luật, phần của G là:",
+    "options": {
+      "A": "200 triệu đồng.",
+      "B": "300 triệu đồng.",
+      "C": "600 triệu đồng.",
+      "D": "150 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo điểm c khoản 1 Điều 621 BLDS 2015, E bị kết án giả mạo di chúc nên KHÔNG được quyền hưởng di sản. Còn lại 2 người hàng 1 là vợ F và con gái G.",
+      "options": {
+        "A": "Sai vì vẫn chia phần cho E.",
+        "B": "Đúng: 600 / 2 = 300 triệu đồng.",
+        "C": "Sai vì bỏ sót vợ F.",
+        "D": "Sai vì tính sai số người hưởng."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế Đ.621"
+  },
+  {
+    "id": "sp1007_m04_30",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Bà M cho chị N mượn đồng hồ đeo tay (động sản không phải đăng ký). Chị N tự ý bán cho anh P (anh P hoàn toàn không biết nguồn gốc, mua giá thị trường). Theo Điều 167 BLDS 2015, bà M:",
+    "options": {
+      "A": "được quyền đòi lại đồng hồ từ anh P vì N không phải chủ sở hữu.",
+      "B": "không được đòi lại từ anh P vì hợp đồng có đền bù và tài sản rời chủ theo ý chí.",
+      "C": "được đòi lại một nửa giá trị đồng hồ từ anh P.",
+      "D": "được đòi lại vì đồng hồ là bất động sản phải đăng ký."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Động sản không đăng ký + P ngay tình + HĐ có đền bù + rời chủ THEO ý chí (cho mượn) → KHÔNG đòi lại từ P (bà M yêu cầu N bồi thường).",
+      "options": {
+        "A": "Sai vì pháp luật bảo vệ người thứ ba ngay tình trong trường hợp này.",
+        "B": "Đúng theo Điều 167 BLDS 2015.",
+        "C": "Sai vì không có quy tắc chia đôi giá trị.",
+        "D": "Sai vì đồng hồ là động sản không phải đăng ký."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Quyền đòi lại tài sản Đ.167"
+  },
+  {
+    "id": "sp1007_m04_31",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Anh T bị kẻ trộm lấy mất chiếc điện thoại (động sản không phải đăng ký). Kẻ trộm tặng lại cho bạn gái là chị L (chị L không biết là đồ trộm). Theo Điều 167 BLDS 2015, anh T có quyền đòi lại điện thoại từ chị L không?",
+    "options": {
+      "A": "Có quyền đòi lại vì đây là hợp đồng không có đền bù (tặng cho).",
+      "B": "Không được đòi lại vì chị L chiếm hữu ngay tình.",
+      "C": "Chỉ được đòi lại nếu chị L đồng ý hoàn trả tự nguyện.",
+      "D": "Không được đòi lại vì điện thoại có giá trị dưới 20 triệu đồng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 167 BLDS 2015, nếu chiếm hữu qua hợp đồng KHÔNG có đền bù (như tặng cho), chủ sở hữu luôn có quyền đòi lại động sản không đăng ký từ người ngay tình.",
+      "options": {
+        "A": "Đúng theo Điều 167 BLDS 2015.",
+        "B": "Sai vì ngoại lệ không đòi lại chỉ áp dụng cho HĐ CÓ đền bù và rời theo ý chí.",
+        "C": "Sai vì đây là quyền đòi lại theo luật định.",
+        "D": "Sai vì luật không phân biệt mốc 20 triệu đồng."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Quyền đòi lại tài sản Đ.167"
+  },
+  {
+    "id": "sp1007_m04_32",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Trường hợp nào sau đây, chủ sở hữu KHÔNG được đòi lại bất động sản từ người thứ ba ngay tình (khoản 2 Điều 133 BLDS 2015)?",
+    "options": {
+      "A": "Người thứ ba nhận tặng cho nhà đất chưa đăng ký quyền sở hữu.",
+      "B": "Nhà đất đã được đăng ký tại CQNN rồi chuyển giao cho người thứ ba ngay tình căn cứ vào đăng ký đó.",
+      "C": "Người thứ ba mua nhà đất bằng giấy tay từ người thuê nhà.",
+      "D": "Người thứ ba biết rõ người bán không có quyền định đoạt tài sản."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 2 Điều 133 BLDS 2015 bảo vệ người thứ ba ngay tình khi giao dịch căn cứ vào thông tin đã đăng ký tại CQNN (hoặc qua đấu giá/bản án).",
+      "options": {
+        "A": "Sai vì chưa đăng ký và không thuộc trường hợp đấu giá/bản án.",
+        "B": "Đúng theo khoản 2 Điều 133 BLDS 2015.",
+        "C": "Sai vì mua giấy tay từ người thuê không căn cứ vào đăng ký hợp pháp.",
+        "D": "Sai vì biết rõ không có quyền là chiếm hữu không ngay tình."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Ngoại lệ K2 Đ.133 BLDS"
+  },
+  {
+    "id": "sp1007_m04_33",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 652 BLDS 2015, phát biểu nào sau đây là ĐÚNG về thừa kế thế vị?",
+    "options": {
+      "A": "Cháu được thế vị khi cha/mẹ chết trước hoặc cùng thời điểm với ông/bà, áp dụng cho thừa kế theo pháp luật.",
+      "B": "Vợ hoặc chồng của người con chết trước cũng được hưởng thừa kế thế vị cùng các con.",
+      "C": "Thừa kế thế vị áp dụng cho cả phần di sản được định đoạt bằng di chúc hợp pháp.",
+      "D": "Nếu người con còn sống nhưng từ chối nhận di sản thì cháu vẫn được hưởng thế vị."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 652 BLDS 2015 chỉ áp dụng khi chia theo pháp luật và con chết trước/cùng thời điểm người để lại di sản.",
+      "options": {
+        "A": "Đúng theo Điều 652 BLDS 2015.",
+        "B": "Sai vì con dâu/rể không bao giờ được hưởng thế vị.",
+        "C": "Sai vì không áp dụng cho thừa kế theo di chúc.",
+        "D": "Sai vì người con còn sống từ chối thì không phát sinh thế vị."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế thế vị Đ.652"
+  },
+  {
+    "id": "sp1007_m04_34",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 651 BLDS 2015, ai sau đây thuộc hàng thừa kế thứ hai?",
+    "options": {
+      "A": "Cha nuôi, mẹ nuôi và con nuôi hợp pháp của người chết.",
+      "B": "Ông bà nội/ngoại, anh chị em ruột và cháu ruột gọi người chết là ông/bà.",
+      "C": "Cụ nội, cụ ngoại và cô, dì, chú, bác ruột của người chết.",
+      "D": "Con dâu, con rể và cha mẹ vợ/chồng của người chết."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điểm b khoản 1 Điều 651 BLDS 2015 quy định rõ hàng thừa kế thứ hai.",
+      "options": {
+        "A": "Sai vì đây thuộc hàng thừa kế thứ nhất.",
+        "B": "Đúng theo điểm b khoản 1 Điều 651 BLDS 2015.",
+        "C": "Sai vì đây thuộc hàng thừa kế thứ ba.",
+        "D": "Sai vì con dâu/rể, cha mẹ vợ/chồng không thuộc 3 hàng thừa kế."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Thừa kế Đ.651"
+  },
+  {
+    "id": "sp1007_m04_35",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Chị H có HĐLĐ xác định thời hạn 10 tháng (dưới 12 tháng) muốn đơn phương chấm dứt hợp đồng không cần lý do thì phải báo trước ít nhất bao lâu?",
+    "options": {
+      "A": "03 ngày làm việc.",
+      "B": "15 ngày làm việc.",
+      "C": "30 ngày.",
+      "D": "45 ngày."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Chuyển thể câu 2 file 'Câu hỏi chuẩn bị bài luật lao động.pdf' (điểm c K1 Đ.35 BLLĐ 2019).",
+      "options": {
+        "A": "Đúng: HĐLĐ XĐTH dưới 12 tháng báo trước ít nhất 03 ngày làm việc.",
+        "B": "Sai vì BLLĐ 2019 không có mốc 15 ngày làm việc.",
+        "C": "Sai vì 30 ngày áp dụng cho HĐLĐ XĐTH từ 12 đến 36 tháng.",
+        "D": "Sai vì 45 ngày áp dụng cho HĐLĐ không xác định thời hạn."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Luật Lao động Đ.35"
+  },
+  {
+    "id": "sp1007_m04_36",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Điều 20 BLLĐ 2019, người lao động và người sử dụng lao động được ký kết liên tiếp tối đa bao nhiêu lần hợp đồng lao động xác định thời hạn (trường hợp thông thường)?",
+    "options": {
+      "A": "01 lần duy nhất.",
+      "B": "02 lần liên tiếp (ký ban đầu 01 lần và ký thêm 01 lần).",
+      "C": "03 lần liên tiếp.",
+      "D": "Không giới hạn số lần ký kết."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điểm c khoản 2 Điều 20 BLLĐ 2019: sau khi HĐLĐ XĐTH lần 1 hết hạn, nếu ký tiếp XĐTH thì chỉ được ký thêm 01 lần (tổng 02 lần); sau đó phải ký KXĐTH.",
+      "options": {
+        "A": "Sai vì được ký thêm 01 lần nữa.",
+        "B": "Đúng theo điểm c khoản 2 Điều 20 BLLĐ 2019.",
+        "C": "Sai vì 03 lần là bẫy Đúng/Sai kinh điển trong FULL PLDC 213_2 tr.21.",
+        "D": "Sai vì luật giới hạn để bảo vệ tính ổn định cho NLĐ."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Luật Lao động Đ.20"
+  },
+  {
+    "id": "sp1007_m04_37",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Điều 124 BLLĐ 2019, hình thức nào sau đây KHÔNG phải là hình thức xử lý kỷ luật lao động?",
+    "options": {
+      "A": "Khiển trách.",
+      "B": "Kéo dài thời hạn nâng lương không quá 06 tháng.",
+      "C": "Phạt tiền và cắt 50% tiền lương tháng.",
+      "D": "Sa thải."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "4 hình thức KLLĐ: khiển trách, kéo dài nâng lương ≤ 6 tháng, cách chức, sa thải. Phạt tiền/cắt lương thay KLLĐ bị nghiêm cấm (Đ.127).",
+      "options": {
+        "A": "Sai vì khiển trách là hình thức KLLĐ hợp pháp.",
+        "B": "Sai vì đây là hình thức KLLĐ hợp pháp.",
+        "C": "Đúng (không phải KLLĐ): hành vi này bị nghiêm cấm theo Điều 127 BLLĐ 2019.",
+        "D": "Sai vì sa thải là hình thức KLLĐ cao nhất."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · KLLĐ Đ.124 & 127"
+  },
+  {
+    "id": "sp1007_m04_38",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Điều 125 BLLĐ 2019, trường hợp nào người lao động có thể bị áp dụng hình thức kỷ luật sa thải?",
+    "options": {
+      "A": "Người lao động đang nghỉ thai sản nhưng bị phát hiện từng đi trễ.",
+      "B": "Người lao động tiết lộ bí mật kinh doanh, công nghệ của người sử dụng lao động.",
+      "C": "Người lao động không hoàn thành chỉ tiêu doanh số quý đầu tiên.",
+      "D": "Người lao động xin nghỉ việc riêng 02 ngày có phép khi ông nội mất."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 2 Điều 125 BLLĐ 2019 quy định hành vi tiết lộ bí mật kinh doanh, công nghệ, xâm phạm SHTT thuộc căn cứ sa thải.",
+      "options": {
+        "A": "Sai vì không được xử lý KLLĐ đối với NLĐ đang nghỉ thai sản (Đ.122).",
+        "B": "Đúng theo khoản 2 Điều 125 BLLĐ 2019.",
+        "C": "Sai vì không hoàn thành chỉ tiêu không phải căn cứ sa thải.",
+        "D": "Sai vì nghỉ việc riêng có phép không vi phạm KLLĐ."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Sa thải Đ.125"
+  },
+  {
+    "id": "sp1007_m04_39",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Theo pháp luật tố tụng hình sự Việt Nam, cơ quan nào có thẩm quyền xét xử SƠ THẨM và PHÚC THẨM vụ án hình sự?",
+    "options": {
+      "A": "Cơ quan điều tra các cấp.",
+      "B": "Viện kiểm sát nhân dân các cấp.",
+      "C": "Tòa án nhân dân có thẩm quyền.",
+      "D": "Ủy ban nhân dân cấp tỉnh và cấp xã."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Tòa án nhân dân là cơ quan duy nhất thực hiện quyền xét xử (sơ thẩm và phúc thẩm).",
+      "options": {
+        "A": "Sai vì CQĐT chỉ khởi tố và điều tra.",
+        "B": "Sai vì VKSND thực hành công tố, truy tố và kiểm sát hoạt động tư pháp.",
+        "C": "Đúng theo Hiến pháp 2013 và BLTTHS 2015.",
+        "D": "Sai vì UBND không có chức năng xét xử."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Tố tụng hình sự"
+  },
+  {
+    "id": "sp1007_m04_40",
+    "source": "Đề giống mẫu SP1007 (Đề 04)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 04)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 59 và Điều 65 BLHS 2015, phát biểu nào sau đây là ĐÚNG về án treo?",
+    "options": {
+      "A": "Án treo là một hình phạt chính nhẹ hơn cải tạo không giam giữ.",
+      "B": "Án treo là biện pháp miễn chấp hành hình phạt tù có điều kiện.",
+      "C": "Người bị phạt 05 năm tù vẫn được xem xét hưởng án treo nếu thành khẩn.",
+      "D": "Nếu người hưởng án treo phạm tội mới thì được trừ thời gian thử thách đã qua."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 65 BLHS 2015: án treo là biện pháp miễn chấp hành hình phạt tù có điều kiện (không phải hình phạt), chỉ áp dụng khi phạt tù ≤ 03 năm.",
+      "options": {
+        "A": "Sai vì án treo không phải là một loại hình phạt.",
+        "B": "Đúng theo Điều 65 BLHS 2015.",
+        "C": "Sai vì mức án tù trên 03 năm không đủ điều kiện hưởng án treo.",
+        "D": "Sai vì thời gian thử thách không được trừ vào hình phạt tù."
+      }
+    },
+    "note": "Đề 04 giống mẫu SP1007 · Án treo Đ.65"
+  },
+  {
+    "id": "sp1007_m05_01",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Trong hệ thống VBQPPL Việt Nam (Luật Ban hành VBQPPL 2025), văn bản nào sau đây KHÔNG phải là văn bản quy phạm pháp luật?",
+    "options": {
+      "A": "Nghị quyết của Hội đồng Thẩm phán TAND tối cao.",
+      "B": "Quyết định của Tổng Kiểm toán nhà nước (cá biệt bổ nhiệm nhân sự).",
+      "C": "Thông tư của Chánh án Tòa án nhân dân tối cao.",
+      "D": "Nghị định của Chính phủ quy định chi tiết thi hành Luật."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Quyết định cá biệt bổ nhiệm nhân sự là văn bản áp dụng pháp luật, không chứa quy tắc xử sự chung.",
+      "options": {
+        "A": "Sai vì NQ của HĐTP TANDTC là VBQPPL (K7 Đ.4).",
+        "B": "Đúng vì quyết định bổ nhiệm nhân sự là văn bản áp dụng cá biệt, không phải VBQPPL.",
+        "C": "Sai vì Thông tư của Chánh án TANDTC là VBQPPL (K8 Đ.4).",
+        "D": "Sai vì Nghị định của Chính phủ là VBQPPL (K5 Đ.4)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_02",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây là ĐÚNG về quyền lập pháp, hành pháp và tư pháp tại Việt Nam?",
+    "options": {
+      "A": "Quốc hội và Hội đồng nhân dân cùng thực hiện quyền lập pháp.",
+      "B": "Chính phủ là cơ quan thực hiện quyền hành pháp ở trung ương.",
+      "C": "Viện kiểm sát và Tòa án cùng thực hiện quyền tư pháp và xét xử.",
+      "D": "Chủ tịch nước là người đứng đầu cơ quan hành chính nhà nước cao nhất."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 69, 94, 102 Hiến pháp 2013: Quốc hội lập pháp; Chính phủ hành pháp; Tòa án tư pháp.",
+      "options": {
+        "A": "Sai vì HĐND không có quyền lập pháp.",
+        "B": "Đúng theo Điều 94 Hiến pháp 2013.",
+        "C": "Sai vì chỉ Tòa án thực hiện quyền tư pháp.",
+        "D": "Sai vì Chính phủ là cơ quan hành chính nhà nước cao nhất (Chủ tịch nước đứng đầu Nhà nước)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_03",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo quy phạm: \"Người lao động có quyền được trả lương đầy đủ, đúng hạn theo thỏa thuận trong hợp đồng lao động\". Bộ phận quy định là:",
+    "options": {
+      "A": "Người lao động.",
+      "B": "có quyền được trả lương đầy đủ, đúng hạn theo thỏa thuận trong hợp đồng lao động.",
+      "C": "quy phạm này chỉ có giả định và chế tài.",
+      "D": "quy phạm này bị khuyết bộ phận quy định."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Giả định nêu chủ thể ('Người lao động'); quy định nêu quyền được hưởng ('có quyền được trả lương...'). Khuyết chế tài.",
+      "options": {
+        "A": "Sai vì đây là bộ phận giả định.",
+        "B": "Đúng vì nêu cách thức xử sự mà chủ thể được phép/có quyền thực hiện.",
+        "C": "Sai vì không có chế tài trong câu này.",
+        "D": "Sai vì có đầy đủ bộ phận quy định."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_04",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Theo sơ đồ bộ máy nhà nước cập nhật 2025 (Slide 253), chính quyền địa phương ở Việt Nam được tổ chức ở những cấp nào?",
+    "options": {
+      "A": "Cấp tỉnh, cấp huyện và cấp xã.",
+      "B": "Cấp tỉnh và cấp xã.",
+      "C": "Chỉ duy nhất cấp tỉnh và các đặc khu.",
+      "D": "Cấp vùng, cấp tỉnh, cấp huyện và cấp xã."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo sơ đồ Slide 253 Chương 1 (tr.40), chính quyền địa phương gồm 2 cấp: cấp tỉnh và cấp xã (HĐND, UBND).",
+      "options": {
+        "A": "Sai vì đây là mô hình 3 cấp cũ trước năm 2025.",
+        "B": "Đúng theo sơ đồ cập nhật trên Slide 253 Chương 1 tr.40.",
+        "C": "Sai vì vẫn có chính quyền địa phương cấp xã.",
+        "D": "Sai vì Việt Nam không tổ chức chính quyền địa phương cấp vùng."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1 (Cập nhật 2025)"
+  },
+  {
+    "id": "sp1007_m05_05",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Trong các học thuyết phi Mác-xít về nguồn gốc Nhà nước, thuyết nào giải thích Nhà nước hình thành từ sự mở rộng của gia đình và quyền của người gia trưởng?",
+    "options": {
+      "A": "Thuyết Thần quyền.",
+      "B": "Thuyết Gia trưởng.",
+      "C": "Thuyết Khế ước xã hội.",
+      "D": "Thuyết Bạo lực."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.4: Thuyết Gia trưởng cho rằng Nhà nước là sự phát triển từ quan hệ gia đình.",
+      "options": {
+        "A": "Sai vì Thần quyền gắn với Thượng đế.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.4.",
+        "C": "Sai vì Khế ước xã hội gắn với hợp đồng xã hội.",
+        "D": "Sai vì Bạo lực gắn với chiến tranh giữa các thị tộc – bộ lạc."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_06",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Theo Hiến pháp 2013, cơ quan nào sau đây do Quốc hội thành lập, thực hiện kiểm tra việc quản lý và sử dụng tài chính, tài sản công?",
+    "options": {
+      "A": "Hội đồng bầu cử quốc gia.",
+      "B": "Kiểm toán nhà nước.",
+      "C": "Ngân hàng Nhà nước Việt Nam.",
+      "D": "Thanh tra Chính phủ."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Kiểm toán nhà nước là 1 trong 2 cơ quan hiến định độc lập (Slide 253 tr.62), thực hiện kiểm toán việc quản lý, sử dụng tài chính công, tài sản công.",
+      "options": {
+        "A": "Sai vì Hội đồng bầu cử quốc gia tổ chức bầu cử đại biểu Quốc hội và chỉ đạo bầu cử HĐND.",
+        "B": "Đúng theo Điều 118 Hiến pháp 2013.",
+        "C": "Sai vì đây là cơ quan ngang Bộ thuộc Chính phủ.",
+        "D": "Sai vì đây là cơ quan ngang Bộ thuộc Chính phủ."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_07",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Chế tài nào sau đây thuộc nhóm chế tài HÀNH CHÍNH?",
+    "options": {
+      "A": "Bồi thường thiệt hại ngoài hợp đồng do làm hỏng tài sản người khác.",
+      "B": "Phạt tiền nộp ngân sách nhà nước vì vượt đèn đỏ khi đi xe máy.",
+      "C": "Xử lý kỷ luật kéo dài thời hạn nâng lương không quá 06 tháng.",
+      "D": "Tuyên phạt 03 năm tù giam về tội trộm cắp tài sản."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.34 phân biệt rõ 4 loại chế tài: hình sự, dân sự, hành chính, kỷ luật lao động.",
+      "options": {
+        "A": "Sai vì bồi thường thiệt hại là chế tài dân sự.",
+        "B": "Đúng vì xử phạt vi phạm hành chính giao thông là chế tài hành chính.",
+        "C": "Sai vì đây là chế tài kỷ luật lao động.",
+        "D": "Sai vì tù giam là chế tài hình sự."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 1"
+  },
+  {
+    "id": "sp1007_m05_08",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Hành vi nào sau đây KHÔNG bị coi là phạm tội theo Bộ luật Hình sự 2015?",
+    "options": {
+      "A": "Cố ý dùng dao chém người nhưng nạn nhân né được nên không bị thương.",
+      "B": "Vô ý làm chết người do không thể thấy trước được sự việc bất ngờ xảy ra.",
+      "C": "Say rượu rồi điều khiển xe gây tai nạn làm chết 2 người.",
+      "D": "Bỏ mặc hậu quả xảy ra khi bắn súng vào khu vực có đông người qua lại."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Sự kiện bất ngờ (Điều 20 BLHS 2015) loại trừ lỗi nên không phải tội phạm và không chịu TNHS.",
+      "options": {
+        "A": "Sai vì đây là phạm tội chưa đạt, vẫn chịu TNHS.",
+        "B": "Đúng theo Điều 20 BLHS 2015.",
+        "C": "Sai vì say rượu vẫn phải chịu TNHS theo Điều 13.",
+        "D": "Sai vì đây là lỗi cố ý gián tiếp, vẫn phải chịu TNHS."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m05_09",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 9 BLHS 2015, tội phạm có mức cao nhất của khung hình phạt là phạt tù 20 năm, tù chung thân hoặc tử hình thì thuộc loại:",
+    "options": {
+      "A": "Tội phạm ít nghiêm trọng.",
+      "B": "Tội phạm nghiêm trọng.",
+      "C": "Tội phạm rất nghiêm trọng.",
+      "D": "Tội phạm đặc biệt nghiêm trọng."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 9 BLHS 2015: trên 15 năm đến 20 năm tù, chung thân hoặc tử hình → tội phạm đặc biệt nghiêm trọng.",
+      "options": {
+        "A": "Sai vì ít nghiêm trọng chỉ đến 3 năm.",
+        "B": "Sai vì nghiêm trọng trên 3 đến 7 năm.",
+        "C": "Sai vì rất nghiêm trọng trên 7 đến 15 năm.",
+        "D": "Đúng theo khoản 4 Điều 9 BLHS 2015."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2"
+  },
+  {
+    "id": "sp1007_m05_10",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "A và B bàn bạc đi cướp giật. A chuẩn bị xe máy phân khối lớn để B ngồi sau trực tiếp giật túi xách của nạn nhân rồi chở B bỏ trốn. Vai trò của A trong vụ án đồng phạm là:",
+    "options": {
+      "A": "Người tổ chức (chỉ huy toàn bộ đường dây).",
+      "B": "Người giúp sức (tạo điều kiện vật chất phương tiện chở người thực hành).",
+      "C": "Người xúi giục (kích động tinh thần).",
+      "D": "Không phải đồng phạm vì A không trực tiếp cầm túi xách."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Theo Điều 17 BLHS 2015, người cung cấp công cụ/phương tiện (xe máy) tạo điều kiện vật chất cho người thực hành là người giúp sức (lưu ý nếu A cùng thống nhất ý chí thực hiện tội cướp giật trong thực tiễn xét xử có thể xem xét đồng thực hành, nhưng ở góc độ khái niệm Đ.17 câu hỏi nhấn mạnh chuẩn bị phương tiện).",
+      "options": {
+        "A": "Sai vì không có dữ kiện A chủ mưu cầm đầu chỉ huy.",
+        "B": "Đúng theo khoản 3 Điều 17 BLHS (tạo điều kiện vật chất cho việc thực hiện tội phạm).",
+        "C": "Sai vì không có hành vi kích động, dụ dỗ người chưa có ý định phạm tội.",
+        "D": "Sai vì đồng phạm bao gồm cả người giúp sức."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (Đ.17 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_11",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Hình phạt nào sau đây CHỈ là hình phạt bổ sung đối với cá nhân phạm tội (không bao giờ là hình phạt chính)?",
+    "options": {
+      "A": "Phạt tiền và trục xuất.",
+      "B": "Cấm cư trú và quản chế.",
+      "C": "Cảnh cáo và cải tạo không giam giữ.",
+      "D": "Tù có thời hạn và tù chung thân."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 32 BLHS 2015: phạt tiền và trục xuất có thể là chính hoặc bổ sung; cảnh cáo, CTKGG, tù, tử hình chỉ là chính; cấm cư trú, quản chế, tịch thu tài sản, tước quyền công dân... chỉ là bổ sung.",
+      "options": {
+        "A": "Sai vì cả hai có thể là hình phạt chính.",
+        "B": "Đúng theo khoản 2 Điều 32 BLHS 2015.",
+        "C": "Sai vì cả hai là hình phạt chính.",
+        "D": "Sai vì cả hai là hình phạt chính."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (Đ.32 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_12",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "T bị kết án 18 năm tù giam. Sau khi chấp hành được 05 năm, T phạm tội mới và bị Tòa án tuyên phạt 20 năm tù. Tổng hợp hình phạt chung T phải chấp hành là:",
+    "options": {
+      "A": "30 năm tù giam.",
+      "B": "33 năm tù giam.",
+      "C": "38 năm tù giam.",
+      "D": "25 năm tù giam."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 2 Điều 56 BLHS (tội mới): (18 − 5) + 20 = 13 + 20 = 33 năm → khống chế mức trần 30 năm tù giam.",
+      "options": {
+        "A": "Đúng: trần tối đa tổng hợp hình phạt tù có thời hạn là 30 năm.",
+        "B": "Sai vì 33 năm vượt quá mức trần 30 năm.",
+        "C": "Sai vì chưa trừ 5 năm đã chấp hành và vượt mức trần 30 năm.",
+        "D": "Sai vì lấy nhầm 5 + 20 = 25 năm."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (K2 Đ.56 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_13",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "V đang chấp hành bản án 07 năm tù (đã chấp hành được 02 năm) thì bị đưa ra xét xử về một tội CŨ (thực hiện trước khi có bản án 07 năm) và bị tuyên phạt 08 năm tù. Thời gian tù V còn phải chấp hành là:",
+    "options": {
+      "A": "10 năm tù giam.",
+      "B": "13 năm tù giam.",
+      "C": "15 năm tù giam.",
+      "D": "08 năm tù giam."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Điều 56 BLHS (tội cũ): (7 + 8) − 2 = 13 năm tù giam.",
+      "options": {
+        "A": "Sai vì 10 = 8 + 2.",
+        "B": "Đúng: (7 + 8) − 2 = 13 năm tù giam.",
+        "C": "Sai vì chưa trừ 02 năm đã chấp hành của bản án trước.",
+        "D": "Sai vì chưa tổng hợp với bản án cũ."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (K1 Đ.56 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_14",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Tòa án xét xử cùng lúc 02 tội của anh S: tội 1 bị phạt 18 tháng cải tạo không giam giữ; tội 2 bị phạt 02 năm tù giam. Trước khi xét xử, S đã bị tạm giam 03 tháng. Hình phạt S còn phải chấp hành là:",
+    "options": {
+      "A": "02 năm 03 tháng tù giam.",
+      "B": "02 năm 06 tháng tù giam.",
+      "C": "03 năm 03 tháng tù giam.",
+      "D": "01 năm 09 tháng tù giam."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 55 BLHS: 18 tháng CTKGG = 6 tháng tù. Tổng = 24 + 6 = 30 tháng tù. Trừ 3 tháng tạm giam = 27 tháng = 02 năm 03 tháng tù giam.",
+      "options": {
+        "A": "Đúng: 6 + 24 − 3 = 27 tháng = 02 năm 03 tháng tù giam.",
+        "B": "Sai vì chưa trừ 03 tháng tạm giam.",
+        "C": "Sai vì không quy đổi CTKGG theo tỷ lệ 3:1.",
+        "D": "Sai vì tính sai phép quy đổi."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (Đ.55 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_15",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Anh N bị phạt 02 năm 06 tháng tù nhưng cho hưởng án treo, thử thách 05 năm. Sau 01 năm 06 tháng thử thách, N phạm tội mới và bị phạt 04 năm tù. Tổng hợp hình phạt tù N phải chấp hành là:",
+    "options": {
+      "A": "05 năm 00 tháng tù giam.",
+      "B": "06 năm 06 tháng tù giam.",
+      "C": "07 năm 06 tháng tù giam.",
+      "D": "04 năm 00 tháng tù giam."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 5 Điều 65 BLHS: phạm tội mới trong thời gian thử thách phải chấp hành toàn bộ hình phạt tù án treo (2,5 năm) cộng với án mới (4 năm) = 6,5 năm (không trừ thử thách).",
+      "options": {
+        "A": "Sai vì trừ nhầm 1,5 năm thử thách vào án cũ.",
+        "B": "Đúng: 2 năm 6 tháng + 4 năm = 6 năm 6 tháng tù giam.",
+        "C": "Sai vì tính sai phép cộng.",
+        "D": "Sai vì bỏ sót bản án treo cũ."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 2 (K5 Đ.65 BLHS)"
+  },
+  {
+    "id": "sp1007_m05_16",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Theo Bộ luật Tố tụng Dân sự 2015, nhận định nào sau đây là ĐÚNG về thủ tục Giám đốc thẩm và Tái thẩm?",
+    "options": {
+      "A": "Đây là cấp xét xử thứ ba và thứ tư đối với bản án chưa có hiệu lực.",
+      "B": "Đây là thủ tục đặc biệt xét lại bản án, quyết định ĐÃ có hiệu lực pháp luật.",
+      "C": "Bất kỳ đương sự nào cũng được quyền kháng cáo trực tiếp lên cấp giám đốc thẩm.",
+      "D": "Chỉ áp dụng cho vụ án hình sự, không áp dụng trong tố tụng dân sự."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "BLTTDS 2015 chỉ có 2 cấp xét xử (sơ thẩm, phúc thẩm). Giám đốc thẩm/tái thẩm là thủ tục đặc biệt xét lại bản án đã có hiệu lực khi có kháng nghị của người có thẩm quyền.",
+      "options": {
+        "A": "Sai vì không phải cấp xét xử thứ ba/tư và áp dụng cho bản án đã có hiệu lực.",
+        "B": "Đúng theo quy định BLTTDS 2015.",
+        "C": "Sai vì chỉ người có thẩm quyền (Chánh án TANDTC, Viện trưởng VKSNDTC...) mới có quyền kháng nghị.",
+        "D": "Sai vì áp dụng trong cả tố tụng hình sự, dân sự và hành chính."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Tố tụng dân sự"
+  },
+  {
+    "id": "sp1007_m05_17",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây KHÔNG ĐÚNG về quan hệ nhân thân thuộc đối tượng điều chỉnh của Luật Dân sự?",
+    "options": {
+      "A": "Gắn liền với một cá nhân hoặc tổ chức xác định.",
+      "B": "Mang tính chất phi vật chất và không thể tính trực tiếp thành tiền.",
+      "C": "Có thể tự do mua bán, chuyển nhượng cho người khác như hàng hóa.",
+      "D": "Được pháp luật bảo vệ khi bị xâm phạm (như danh dự, nhân phẩm, uy tín)."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.10: quan hệ nhân thân là quan hệ phi vật chất, KHÔNG thể chuyển giao được.",
+      "options": {
+        "A": "Sai vì đây là đặc điểm đúng của quan hệ nhân thân.",
+        "B": "Sai vì đây là đặc điểm đúng của quan hệ nhân thân.",
+        "C": "Đúng (nhận định sai): quyền nhân thân gắn liền với chủ thể và không thể chuyển giao/mua bán.",
+        "D": "Sai vì đây là nhận định đúng."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m05_18",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Tài sản nào sau đây thuộc loại ĐỘNG SẢN phải đăng ký quyền sở hữu theo pháp luật Việt Nam?",
+    "options": {
+      "A": "Máy tính xách tay, điện thoại thông minh và nhẫn vàng.",
+      "B": "Xe ô tô, xe máy và tàu bay, tàu biển.",
+      "C": "Quyền sử dụng đất ở và nhà xưởng gắn liền với đất.",
+      "D": "Bàn ghế gỗ và sách giáo khoa trong thư viện."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Ô tô, xe máy, tàu bay, tàu biển là động sản phải đăng ký quyền sở hữu; đất và nhà gắn liền đất là bất động sản.",
+      "options": {
+        "A": "Sai vì đây là động sản không phải đăng ký.",
+        "B": "Đúng theo quy định phân loại tài sản BLDS 2015.",
+        "C": "Sai vì đây là bất động sản.",
+        "D": "Sai vì đây là động sản không phải đăng ký."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m05_19",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 22, 23, 24 BLDS 2015, điểm GIỐNG NHAU của cả 3 trường hợp (mất NLHVDS, khó khăn nhận thức, hạn chế NLHVDS) là gì?",
+    "options": {
+      "A": "Đều bắt buộc phải có kết luận giám định pháp y tâm thần.",
+      "B": "Đều phải do Tòa án ra quyết định tuyên bố.",
+      "C": "Đều chỉ áp dụng cho người nghiện ma túy phá tán tài sản.",
+      "D": "Đều bị chấm dứt hoàn toàn năng lực pháp luật dân sự."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.24–26: cả 3 trường hợp Đ.22, Đ.23, Đ.24 đều bắt buộc phải có quyết định tuyên bố của Tòa án. (Lưu ý Đ.24 không đòi hỏi giám định pháp y tâm thần!)",
+      "options": {
+        "A": "Sai vì Điều 24 (hạn chế NLHVDS do nghiện ma túy) không bắt buộc giám định pháp y tâm thần.",
+        "B": "Đúng theo cả ba Điều 22, 23, 24 BLDS 2015.",
+        "C": "Sai vì chỉ Điều 24 mới liên quan đến nghiện ma túy/chất kích thích.",
+        "D": "Sai vì không trường hợp nào làm mất NLPLDS."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m05_20",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Chủ thể nào sau đây là pháp nhân PHI thương mại theo Điều 76 BLDS 2015?",
+    "options": {
+      "A": "Công ty TNHH hai thành viên trở lên kinh doanh bất động sản.",
+      "B": "Quỹ xã hội, quỹ từ thiện và cơ quan nhà nước.",
+      "C": "Hộ kinh doanh cá thể có đăng ký thuế.",
+      "D": "Chi nhánh tại TP.HCM của một công ty cổ phần có trụ sở ở Hà Nội."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 76 BLDS 2015 liệt kê rõ: cơ quan nhà nước, đơn vị vũ trang, tổ chức chính trị – xã hội, quỹ xã hội, quỹ từ thiện, doanh nghiệp xã hội...",
+      "options": {
+        "A": "Sai vì công ty TNHH là pháp nhân thương mại (Đ.75).",
+        "B": "Đúng theo khoản 2 Điều 76 BLDS 2015.",
+        "C": "Sai vì hộ kinh doanh không phải pháp nhân.",
+        "D": "Sai vì chi nhánh không có tư cách pháp nhân (Đ.84)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m05_21",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông K và bà L có tài sản chung 1,4 tỷ đồng; ông K có tài sản riêng 200 triệu đồng. Hàng thừa kế thứ nhất gồm bà L (vợ), 02 con chung, 01 con nuôi hợp pháp và 01 con ngoài giá thú. Ông K chết không để lại di chúc. Phần mỗi người được hưởng là:",
+    "options": {
+      "A": "180 triệu đồng.",
+      "B": "225 triệu đồng.",
+      "C": "320 triệu đồng.",
+      "D": "160 triệu đồng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Di sản ông K = 1.400/2 + 200 = 900 triệu. Hàng 1 gồm 5 người (L, 2 con chung, 1 con nuôi, 1 con ngoài giá thú).",
+      "options": {
+        "A": "Đúng: 900 / 5 = 180 triệu đồng.",
+        "B": "Sai vì bỏ sót 1 người (900 / 4 = 225tr).",
+        "C": "Sai vì không chia đôi tài sản chung vợ chồng (1600 / 5 = 320tr).",
+        "D": "Sai vì tính sai di sản của ông K."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thừa kế Đ.651"
+  },
+  {
+    "id": "sp1007_m05_22",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông R chết để lại di sản 540 triệu đồng, di chúc hợp pháp cho em trai ruột E toàn bộ 540 triệu. Hàng 1 gồm vợ V, con A (25 tuổi khỏe mạnh) và con B (15 tuổi). Phần thực tế em trai E được hưởng sau khi áp dụng Điều 644 BLDS là:",
+    "options": {
+      "A": "540 triệu đồng.",
+      "B": "300 triệu đồng.",
+      "C": "180 triệu đồng.",
+      "D": "420 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "1 suất PL = 540 / 3 = 180tr → 2/3 suất = 120tr. Vợ V và con B (15t, chưa thành niên) hưởng Đ.644 (mỗi người 120tr = 240tr). Con A (25t khỏe mạnh) không hưởng Đ.644. Em trai E còn = 540 − 240 = 300tr.",
+      "options": {
+        "A": "Sai vì bỏ qua quyền của V và B theo Điều 644.",
+        "B": "Đúng: 540 − 120 − 120 = 300 triệu đồng.",
+        "C": "Sai vì trừ nhầm cả suất của A (người đã thành niên khỏe mạnh).",
+        "D": "Sai vì chỉ trừ 120tr cho 1 người (quên V hoặc B)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thừa kế Đ.644"
+  },
+  {
+    "id": "sp1007_m05_23",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông B chết không di chúc với di sản 840 triệu đồng. Người thân gồm mẹ E, con gái D và con trai C (chết trước ông B, có 02 con ruột X và Y). Xác định phần di sản cháu X được hưởng:",
+    "options": {
+      "A": "280 triệu đồng.",
+      "B": "210 triệu đồng.",
+      "C": "140 triệu đồng.",
+      "D": "0 đồng."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Hàng 1 gồm 3 suất: E (mẹ), D (con), C (X và Y thế vị). Mỗi suất = 840 / 3 = 280tr. X và Y chia đều 1 suất của C → mỗi cháu 140tr.",
+      "options": {
+        "A": "Sai vì 280 triệu là cả suất của C (phải chia đôi cho X và Y).",
+        "B": "Sai vì chia 840 cho 4 suất riêng (sai bản chất thế vị).",
+        "C": "Đúng: 280 / 2 = 140 triệu đồng.",
+        "D": "Sai vì cháu X và Y được hưởng thế vị theo Điều 652."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thừa kế thế vị Đ.652"
+  },
+  {
+    "id": "sp1007_m05_24",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông P và bà Q là vợ chồng hợp pháp có tài sản chung 1 tỷ đồng. Sau đó ông P chung sống như vợ chồng (không ĐKKH) với bà R và có tài sản chung riêng biệt 400 triệu đồng. Khi ông P mất, di sản của ông P là:",
+    "options": {
+      "A": "500 triệu đồng.",
+      "B": "700 triệu đồng.",
+      "C": "900 triệu đồng.",
+      "D": "1,4 tỷ đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Áp dụng giống Câu 32 và 36 của SP1007 HK211 Ca 3: TS chung P–Q chia đôi (500tr) + TS chung P–R chia đôi (200tr) = 700tr.",
+      "options": {
+        "A": "Sai vì bỏ sót phần tài sản chung của ông P với bà R.",
+        "B": "Đúng: 1.000/2 + 400/2 = 500 + 200 = 700 triệu đồng.",
+        "C": "Sai vì cộng cả 400 triệu của P và R mà chưa chia đôi.",
+        "D": "Sai vì không chia đôi cả hai khối tài sản chung."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Xác định di sản thừa kế"
+  },
+  {
+    "id": "sp1007_m05_25",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông G chết không di chúc, di sản 600 triệu đồng. Người thân gồm vợ T (đang mang thai 4 tháng con của ông G) và 1 con trai đã sinh là U. Bé trong bụng mẹ sinh ra còn sống được 1 tháng rồi mất. Hỏi TỔNG số tiền bà T có được từ hai đợt thừa kế là:",
+    "options": {
+      "A": "200 triệu đồng.",
+      "B": "300 triệu đồng.",
+      "C": "400 triệu đồng.",
+      "D": "600 triệu đồng."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Lấy cảm hứng từ tình huống 4 file 'Bài tập Thừa kế.PDF'. Theo Điều 613 BLDS, thai nhi đã thành thai trước khi ông G chết và sinh ra còn sống vẫn được hưởng 1 suất thừa kế (200tr). Bé mất sau 1 tháng → di sản bé để lại cho người hàng 1 duy nhất là mẹ T (200tr). Tổng T = 200 + 200 = 400tr.",
+      "options": {
+        "A": "Sai vì quên 200tr bà T hưởng từ bé sau khi bé mất.",
+        "B": "Sai vì không tính suất thừa kế cho thai nhi theo Điều 613.",
+        "C": "Đúng: 200 (từ ông G) + 200 (từ bé) = 400 triệu đồng.",
+        "D": "Sai vì con trai U vẫn hưởng 200 triệu từ ông G."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thai nhi hưởng thừa kế (Đ.613 BLDS)"
+  },
+  {
+    "id": "sp1007_m05_26",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ngày 10/3/2025, ông L lâm bệnh nguy kịch nên lập di chúc miệng hợp pháp để lại di sản 900 triệu đồng: vợ 400 triệu, con A (22 tuổi khỏe mạnh) 300 triệu, em trai 200 triệu. Ngày 15/5/2025 ông L qua đời. Phần vợ ông L được hưởng là:",
+    "options": {
+      "A": "450 triệu đồng.",
+      "B": "400 triệu đồng.",
+      "C": "300 triệu đồng.",
+      "D": "200 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Từ 10/3 đến 15/5 chưa quá 03 tháng → di chúc miệng VẪN còn hiệu lực! Kiểm tra Đ.644: 1 suất PL = 900/2 = 450tr → 2/3 suất = 300tr. Vợ được cho 400tr (≥ 300tr) nên không cần bù, giữ nguyên theo di chúc.",
+      "options": {
+        "A": "Sai vì di chúc miệng vẫn có hiệu lực nên không chia theo pháp luật.",
+        "B": "Đúng: di chúc hợp pháp và 400tr ≥ 300tr (mức tối thiểu Đ.644).",
+        "C": "Sai vì 300tr chỉ là mức sàn Đ.644, không giảm phần di chúc đã cho.",
+        "D": "Sai vì 200tr là phần của em trai ông L."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Di chúc miệng (chưa quá 3 tháng)"
+  },
+  {
+    "id": "sp1007_m05_27",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông Z có vợ W, 02 con là A và B (B có con là cháu C). Ông Z di chúc hợp pháp cho A 300 triệu, B 300 triệu (tổng di sản 600 triệu). Ông Z và B chết cùng thời điểm. Phần di sản cháu C được hưởng (chia theo pháp luật đối với phần di chúc của B vô hiệu) là:",
+    "options": {
+      "A": "300 triệu đồng.",
+      "B": "150 triệu đồng.",
+      "C": "100 triệu đồng.",
+      "D": "0 đồng."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "B chết cùng thời điểm → phần di chúc cho B (300tr) không có hiệu lực, phải chia theo PL (Đ.643, 650). Chia PL 300tr cho 3 suất hàng 1 của Z: W (vợ), A (con), C (thế vị B) → mỗi suất 100tr.",
+      "options": {
+        "A": "Sai vì cháu C không được hưởng thế vị phần di chúc của B.",
+        "B": "Sai vì bỏ sót bà W khi chia 300tr theo pháp luật.",
+        "C": "Đúng: 300 / 3 = 100 triệu đồng (lưu ý sau đó kiểm tra thêm Đ.644 cho bà W nếu cần).",
+        "D": "Sai vì 300tr vô hiệu được chia theo PL nên C vẫn hưởng thế vị."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Di chúc vô hiệu một phần & thế vị"
+  },
+  {
+    "id": "sp1007_m05_28",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông H chết để lại di sản 900 triệu đồng, di chúc hợp pháp toàn bộ cho người bạn Z. Hàng 1 gồm vợ M, con P (25 tuổi nhưng bị tâm thần mất khả năng lao động) và con Q (20 tuổi khỏe mạnh). Phần thực tế ông Z còn lại sau khi tính Điều 644 BLDS là:",
+    "options": {
+      "A": "900 triệu đồng.",
+      "B": "700 triệu đồng.",
+      "C": "500 triệu đồng.",
+      "D": "300 triệu đồng."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "1 suất PL = 900/3 = 300tr → 2/3 suất = 200tr. Người hưởng Đ.644 gồm vợ M và con P (đã thành niên nhưng KHÔNG có khả năng lao động!). Q khỏe mạnh không hưởng Đ.644. Z còn: 900 − 200 − 200 = 500tr.",
+      "options": {
+        "A": "Sai vì bỏ sót Điều 644.",
+        "B": "Sai vì quên con P (đã thành niên nhưng không có khả năng lao động vẫn thuộc Đ.644).",
+        "C": "Đúng: 900 − 400 = 500 triệu đồng.",
+        "D": "Sai vì trừ nhầm cả phần của Q."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thừa kế Đ.644 (con thành niên mất KNLĐ)"
+  },
+  {
+    "id": "sp1007_m05_29",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông S có vợ V và con trai U (19 tuổi bị tai nạn liệt toàn thân mất khả năng lao động). Ông S để lại di sản 600 triệu đồng theo di chúc hợp pháp cho người bạn thân. Phần di sản con trai U được hưởng theo Điều 644 BLDS là:",
+    "options": {
+      "A": "0 đồng vì U đã đủ 18 tuổi thành niên.",
+      "B": "200 triệu đồng.",
+      "C": "300 triệu đồng.",
+      "D": "150 triệu đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "1 suất PL = 600 / 2 = 300tr. Con đã thành niên nhưng không có khả năng lao động thuộc Đ.644 → hưởng 2/3 × 300 = 200 triệu đồng.",
+      "options": {
+        "A": "Sai vì con thành niên không có khả năng lao động vẫn được Đ.644 bảo vệ.",
+        "B": "Đúng: (2/3) × (600 / 2) = 200 triệu đồng.",
+        "C": "Sai vì đây là cả 1 suất PL, không phải 2/3 suất.",
+        "D": "Sai vì tính sai phân số 2/3."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Thừa kế Đ.644"
+  },
+  {
+    "id": "sp1007_m05_30",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Anh A bị rơi mất chiếc máy tính bảng (động sản không phải đăng ký). Anh B nhặt được nhưng không trả mà bán lại cho chị C với giá hợp lý (chị C ngay tình). Theo Điều 167 BLDS 2015, anh A có quyền đòi lại từ chị C không?",
+    "options": {
+      "A": "Có quyền đòi lại vì tài sản bị rơi mất (rời khỏi chủ ngoài ý chí).",
+      "B": "Không được đòi lại vì chị C mua ngay tình qua hợp đồng có đền bù.",
+      "C": "Chỉ được đòi lại nếu trả lại đúng 50% giá tiền cho chị C.",
+      "D": "Không được đòi lại vì máy tính bảng là động sản không phải đăng ký."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Động sản không đăng ký + ngay tình + HĐ có đền bù + vật rời ngoài ý chí (bị rơi, mất, trộm) → chủ sở hữu ĐƯỢC quyền đòi lại (Đ.167 BLDS).",
+      "options": {
+        "A": "Đúng theo Điều 167 BLDS 2015.",
+        "B": "Sai vì ngoại lệ không đòi lại chỉ áp dụng khi vật rời chủ THEO ý chí.",
+        "C": "Sai vì luật không buộc chủ sở hữu trả 50% giá mua.",
+        "D": "Sai vì vẫn được đòi lại khi bị rơi mất."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Đòi lại tài sản Đ.167"
+  },
+  {
+    "id": "sp1007_m05_31",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Anh K nhặt được chiếc xe đạp bị đánh rơi, biết rõ là của bạn cùng lớp nhưng vẫn giấu đi để sử dụng riêng. Hành vi chiếm hữu của K thuộc loại nào?",
+    "options": {
+      "A": "Chiếm hữu có căn cứ pháp luật và ngay tình.",
+      "B": "Chiếm hữu không có căn cứ pháp luật và không ngay tình.",
+      "C": "Chiếm hữu không có căn cứ pháp luật nhưng ngay tình.",
+      "D": "Chiếm hữu hợp pháp theo thỏa thuận mặc nhiên."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Biết rõ không phải của mình mà vẫn cố tình giữ → không có căn cứ pháp luật và không ngay tình (Đ.181 BLDS).",
+      "options": {
+        "A": "Sai vì nhặt không trình báo và cố ý giấu không có căn cứ PL.",
+        "B": "Đúng theo Điều 165 và Điều 181 BLDS 2015.",
+        "C": "Sai vì K biết rõ là của bạn cùng lớp (không ngay tình).",
+        "D": "Sai vì không hề có thỏa thuận nào."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chiếm hữu Đ.165, 181"
+  },
+  {
+    "id": "sp1007_m05_32",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Ông A mua một căn nhà thông qua bán đấu giá hợp pháp tại tổ chức đấu giá tài sản có thẩm quyền (ngay tình), dù trước đó giao dịch của chủ cũ bị vô hiệu và chưa sang tên. Theo khoản 2 Điều 133 BLDS 2015:",
+    "options": {
+      "A": "Giao dịch của ông A bị tuyên vô hiệu toàn bộ.",
+      "B": "Giao dịch của ông A KHÔNG bị vô hiệu vì mua ngay tình qua bán đấu giá hợp pháp.",
+      "C": "Ông A phải trả lại nhà ngay lập tức mà không có điều kiện gì.",
+      "D": "Căn nhà bị tịch thu sung công quỹ nhà nước."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 2 Điều 133 BLDS 2015 (Slide 252 tr.68) bảo vệ người thứ ba ngay tình nhận tài sản chưa đăng ký thông qua bán đấu giá tại tổ chức có thẩm quyền.",
+      "options": {
+        "A": "Sai vì đây là ngoại lệ không vô hiệu.",
+        "B": "Đúng theo khoản 2 Điều 133 BLDS 2015.",
+        "C": "Sai vì pháp luật bảo vệ quyền lợi của người mua ngay tình qua đấu giá.",
+        "D": "Sai vì không có quy định tịch thu sung công."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · K2 Đ.133 BLDS"
+  },
+  {
+    "id": "sp1007_m05_33",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 16 và Điều 19 BLDS 2015, phát biểu nào sau đây là SAI?",
+    "options": {
+      "A": "Năng lực pháp luật dân sự của cá nhân chấm dứt khi người đó chết.",
+      "B": "Năng lực hành vi dân sự của cá nhân là như nhau từ khi mới sinh ra.",
+      "C": "Người chưa đủ 6 tuổi có giao dịch dân sự do người đại diện theo PL xác lập.",
+      "D": "Người thành niên là người từ đủ 18 tuổi trở lên."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "NLPLDS giống nhau ở mọi cá nhân từ lúc sinh ra; còn NLHVDS khác nhau tùy độ tuổi và khả năng nhận thức, làm chủ hành vi.",
+      "options": {
+        "A": "Sai vì đây là nhận định đúng (Đ.16).",
+        "B": "Đúng (nhận định sai): NLHVDS khác nhau giữa mỗi cá nhân, không giống nhau từ lúc sinh ra.",
+        "C": "Sai vì đây là nhận định đúng (Đ.21).",
+        "D": "Sai vì đây là nhận định đúng (Đ.20)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Chương 3"
+  },
+  {
+    "id": "sp1007_m05_34",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 620 BLDS 2015, trường hợp nào người thừa kế KHÔNG được phép từ chối nhận di sản?",
+    "options": {
+      "A": "Từ chối trước thời điểm phân chia di sản để nhường cho em ruột.",
+      "B": "Việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác.",
+      "C": "Từ chối bằng văn bản có chữ ký gửi cho những người thừa kế khác.",
+      "D": "Từ chối vì không muốn quản lý nhà cửa ở xa."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Điều 620 BLDS 2015: người thừa kế có quyền từ chối nhận di sản, TRỪ trường hợp việc từ chối nhằm trốn tránh nghĩa vụ tài sản với người khác.",
+      "options": {
+        "A": "Sai vì từ chối trước thời điểm phân chia là hợp pháp.",
+        "B": "Đúng theo khoản 1 Điều 620 BLDS 2015.",
+        "C": "Sai vì lập văn bản trước khi chia là đúng thủ tục.",
+        "D": "Sai vì luật không cấm từ chối vì lý do ở xa."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Từ chối di sản Đ.620"
+  },
+  {
+    "id": "sp1007_m05_35",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Anh D có HĐLĐ không xác định thời hạn, muốn nghỉ việc vì tìm được công ty khác lương cao hơn. Theo Điều 35 BLLĐ 2019, anh D:",
+    "options": {
+      "A": "được đơn phương chấm dứt nhưng phải báo trước ít nhất 45 ngày.",
+      "B": "phải có lý do chính đáng theo luật định mới được nghỉ việc.",
+      "C": "được nghỉ ngay lập tức mà không cần báo trước.",
+      "D": "chỉ cần báo trước ít nhất 03 ngày làm việc."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 35 BLLĐ 2019: NLĐ được đơn phương không cần lý do nhưng phải báo trước 45 ngày đối với HĐLĐ không xác định thời hạn.",
+      "options": {
+        "A": "Đúng theo điểm a khoản 1 Điều 35 BLLĐ 2019.",
+        "B": "Sai vì BLLĐ 2019 bỏ yêu cầu NLĐ phải có lý do chính đáng.",
+        "C": "Sai vì đổi việc không thuộc trường hợp miễn báo trước tại K2 Đ.35.",
+        "D": "Sai vì 03 ngày làm việc chỉ áp dụng cho HĐLĐ dưới 12 tháng."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · BLLĐ Đ.35"
+  },
+  {
+    "id": "sp1007_m05_36",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Người lao động tự ý bỏ việc không lý do chính đáng 05 ngày làm việc LIÊN TỤC sẽ dẫn đến quyền gì của người sử dụng lao động?",
+    "options": {
+      "A": "Đơn phương chấm dứt HĐLĐ theo điểm e khoản 1 Điều 36 mà không cần báo trước.",
+      "B": "Bắt buộc phải giữ NLĐ lại làm việc thêm 45 ngày báo trước.",
+      "C": "Được phép phạt tiền 50% lương tháng và trừ tiền bảo hiểm xã hội.",
+      "D": "Chấm dứt HĐLĐ nhưng phải bồi thường 02 tháng lương cho NLĐ."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phân biệt bẫy: 5 ngày làm việc LIÊN TỤC → NSDLĐ đơn phương Đ.36 không cần báo trước; 5 ngày CỘNG DỒN trong 30 ngày / 20 ngày trong 365 ngày → Kỷ luật SA THẢI Đ.125.",
+      "options": {
+        "A": "Đúng theo điểm e khoản 1 và khoản 3 Điều 36 BLLĐ 2019.",
+        "B": "Sai vì điểm e K1 Đ.36 thuộc diện không cần báo trước.",
+        "C": "Sai vì phạt tiền/cắt lương thay kỷ luật bị nghiêm cấm.",
+        "D": "Sai vì NSDLĐ chấm dứt đúng luật nên không phải bồi thường."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · BLLĐ Đ.36"
+  },
+  {
+    "id": "sp1007_m05_37",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Điều 25 và 26 BLLĐ 2019, một công việc cần trình độ trung cấp có mức lương chính thức 10 triệu đồng/tháng. Thời gian thử việc tối đa và mức lương thử việc tối thiểu là:",
+    "options": {
+      "A": "Tối đa 30 ngày; lương thử việc ít nhất 8,5 triệu đồng/tháng.",
+      "B": "Tối đa 60 ngày; lương thử việc ít nhất 8,0 triệu đồng/tháng.",
+      "C": "Tối đa 30 ngày; lương thử việc ít nhất 7,0 triệu đồng/tháng.",
+      "D": "Tối đa 06 ngày làm việc; lương thử việc ít nhất 8,5 triệu đồng/tháng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Trung cấp/CNKT/nghiệp vụ: thử việc ≤ 30 ngày; lương thử việc ≥ 85% lương chính thức (85% × 10 = 8,5 triệu).",
+      "options": {
+        "A": "Đúng theo Điều 25 và Điều 26 BLLĐ 2019.",
+        "B": "Sai vì 60 ngày áp dụng cho cao đẳng trở lên và tỷ lệ tối thiểu là 85%.",
+        "C": "Sai vì mức lương thử việc tối thiểu là 85% (không phải 70%).",
+        "D": "Sai vì 06 ngày làm việc chỉ áp dụng cho công việc khác không yêu cầu chuyên môn."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · BLLĐ Đ.25–26"
+  },
+  {
+    "id": "sp1007_m05_38",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Điều 126 BLLĐ 2019, người lao động bị xử lý kỷ luật bằng hình thức CÁCH CHỨC thì đương nhiên được xóa kỷ luật sau thời hạn bao lâu nếu không tái phạm?",
+    "options": {
+      "A": "03 tháng kể từ ngày bị xử lý.",
+      "B": "06 tháng kể từ ngày bị xử lý.",
+      "C": "01 năm kể từ ngày bị xử lý.",
+      "D": "03 năm kể từ ngày bị xử lý."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 126 BLLĐ 2019: Khiển trách → 03 tháng; Kéo dài nâng lương → 06 tháng; Cách chức → 03 năm.",
+      "options": {
+        "A": "Sai vì 03 tháng áp dụng cho khiển trách.",
+        "B": "Sai vì 06 tháng áp dụng cho kéo dài nâng lương.",
+        "C": "Sai vì BLLĐ không quy định mốc 01 năm cho xóa kỷ luật.",
+        "D": "Đúng theo khoản 1 Điều 126 BLLĐ 2019."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · KLLĐ Đ.126"
+  },
+  {
+    "id": "sp1007_m05_39",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Trong tố tụng hình sự, bản án hoặc quyết định sơ thẩm của Tòa án sẽ bị Tòa án cấp trên trực tiếp xét xử lại theo trình tự PHÚC THẨM khi nào?",
+    "options": {
+      "A": "Khi bản án sơ thẩm đã có hiệu lực pháp luật và phát hiện tình tiết mới.",
+      "B": "Khi bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật bị kháng cáo hoặc kháng nghị.",
+      "C": "Mọi bản án hình sự đều đương nhiên phải xét xử phúc thẩm sau 15 ngày.",
+      "D": "Khi Chủ tịch UBND cấp tỉnh có công văn đề nghị xem xét lại."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phúc thẩm là việc Tòa án cấp trên trực tiếp xét xử lại vụ án mà bản án/quyết định sơ thẩm CHƯA có hiệu lực pháp luật bị kháng cáo hoặc kháng nghị (Đ.330 BLTTHS 2015).",
+      "options": {
+        "A": "Sai vì phát hiện tình tiết mới với bản án đã có hiệu lực là thủ tục TÁI THẨM.",
+        "B": "Đúng theo Điều 330 BLTTHS 2015.",
+        "C": "Sai vì nếu không có kháng cáo/kháng nghị trong hạn luật định thì bản án sơ thẩm có hiệu lực thi hành.",
+        "D": "Sai vì Chủ tịch UBND không có quyền kháng nghị bản án hình sự."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Tố tụng hình sự"
+  },
+  {
+    "id": "sp1007_m05_40",
+    "source": "Đề giống mẫu SP1007 (Đề 05)",
+    "sources": [
+      "Đề giống mẫu SP1007 (Đề 05)"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 52 BLHS 2015, hành vi nào sau đây KHÔNG phải là tình tiết tăng nặng trách nhiệm hình sự?",
+    "options": {
+      "A": "Phạm tội có tính chất côn đồ hoặc vì động cơ đê hèn.",
+      "B": "Lợi dụng chức vụ, quyền hạn để phạm tội.",
+      "C": "Phạm tội lần đầu và thành khẩn khai báo, ăn năn hối cải.",
+      "D": "Phạm tội 02 lần trở lên hoặc tái phạm nguy hiểm."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phạm tội lần đầu và thành khẩn khai báo, ăn năn hối cải là các tình tiết GIẢM NHẸ TNHS (Đ.51), không phải tăng nặng (Đ.52).",
+      "options": {
+        "A": "Sai vì đây là tình tiết tăng nặng (điểm d, đ K1 Đ.52).",
+        "B": "Sai vì đây là tình tiết tăng nặng (điểm c K1 Đ.52).",
+        "C": "Đúng (không phải tăng nặng): đây là tình tiết giảm nhẹ tại Điều 51 BLHS 2015.",
+        "D": "Sai vì đây là tình tiết tăng nặng (điểm g, h K1 Đ.52)."
+      }
+    },
+    "note": "Đề 05 giống mẫu SP1007 · Đ.51–52 BLHS"
+  },
+  {
+    "id": "kn261_01_01",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo định nghĩa trên Slide 253 Chương 1 (tr.12), \"Nhà nước\" là một tổ chức như thế nào?",
+    "options": {
+      "A": "Tổ chức xã hội tự nguyện hoạt động bằng điều lệ nội bộ và nguồn hội phí.",
+      "B": "Tổ chức có quyền lực chính trị đặc biệt, quyền quyết định cao nhất trong lãnh thổ, quản lý bằng pháp luật và thu thuế.",
+      "C": "Tổ chức liên minh chính trị tự nguyện của các giai cấp, tầng lớp và tôn giáo.",
+      "D": "Tổ chức kinh tế nhằm mục tiêu tối đa hóa lợi nhuận cho các thành viên góp vốn."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Nguyên văn khái niệm Nhà nước tại Slide 253 Chương 1 tr.12.",
+      "options": {
+        "A": "Sai vì đây là đặc điểm của tổ chức xã hội/hội nghề nghiệp.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.12.",
+        "C": "Sai vì đây là khái niệm Mặt trận Tổ quốc Việt Nam.",
+        "D": "Sai vì đây là khái niệm pháp nhân thương mại/doanh nghiệp."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.12)"
+  },
+  {
+    "id": "kn261_01_02",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Bản chất của Nhà nước theo quan điểm của chủ nghĩa Mác – Lênin bao gồm hai thuộc tính cơ bản nào?",
+    "options": {
+      "A": "Tính dân tộc và tính tôn giáo.",
+      "B": "Tính giai cấp và tính xã hội.",
+      "C": "Tính tự nguyện và tính phi lợi nhuận.",
+      "D": "Tính vĩnh cửu và tính bất biến."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.13 xác định bản chất của Nhà nước luôn gồm 2 tính chất: tính giai cấp và tính xã hội.",
+      "options": {
+        "A": "Sai vì đây không phải hai thuộc tính cấu thành bản chất Nhà nước.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.13.",
+        "C": "Sai vì Nhà nước mang tính quyền lực cưỡng chế, không phải tự nguyện.",
+        "D": "Sai vì Nhà nước là phạm trù lịch sử, không vĩnh cửu và không bất biến."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.13)"
+  },
+  {
+    "id": "kn261_01_03",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo Slide 253 Chương 1 (tr.10), quan điểm Mác – Lênin khẳng định Nhà nước là một phạm trù lịch sử, nghĩa là:",
+    "options": {
+      "A": "Nhà nước tồn tại song song ngay từ khi loài người mới xuất hiện.",
+      "B": "Nhà nước xuất hiện khách quan khi có đủ tiền đề kinh tế – xã hội, không vĩnh cửu và không bất biến.",
+      "C": "Nhà nước sẽ tồn tại vĩnh viễn không bao giờ tiêu vong trong tương lai.",
+      "D": "Nhà nước chỉ do ý chí chủ quan của một vị vua hoặc lãnh tụ tạo ra."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.10: Nhà nước chỉ ra đời khi xã hội có tiền đề kinh tế (tư hữu) và tiền đề xã hội (giai cấp và mâu thuẫn không thể điều hòa).",
+      "options": {
+        "A": "Sai vì trong xã hội công xã nguyên thủy chưa có Nhà nước.",
+        "B": "Đúng theo nguyên văn Slide 253 Chương 1 tr.10.",
+        "C": "Sai vì Nhà nước không phải hiện tượng vĩnh cửu, bất biến.",
+        "D": "Sai vì Nhà nước xuất hiện một cách khách quan."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.10)"
+  },
+  {
+    "id": "kn261_01_04",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Thuyết nào cho rằng Thượng đế sáng tạo ra Nhà nước để bảo vệ trật tự chung của xã hội?",
+    "options": {
+      "A": "Thuyết Gia trưởng.",
+      "B": "Thuyết Thần quyền.",
+      "C": "Thuyết Khế ước xã hội.",
+      "D": "Thuyết Bạo lực."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.4 định nghĩa 4 học thuyết phi Mác-xít.",
+      "options": {
+        "A": "Sai vì thuyết Gia trưởng gắn với sự phát triển từ gia đình.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.4.",
+        "C": "Sai vì thuyết Khế ước xã hội gắn với hợp đồng giữa các thành viên xã hội.",
+        "D": "Sai vì thuyết Bạo lực gắn với chiến tranh, vũ lực."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.4)"
+  },
+  {
+    "id": "kn261_01_05",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Thuyết Bạo lực lý giải nguồn gốc ra đời của Nhà nước như thế nào?",
+    "options": {
+      "A": "Nhà nước là kết quả của bản hợp đồng tự nguyện giữa các công dân.",
+      "B": "Nhà nước là kết quả chiến tranh giữa các thị tộc – bộ lạc và vũ lực là cơ sở thống trị.",
+      "C": "Nhà nước ra đời do nhu cầu trị thủy và phát triển nông nghiệp lúa nước.",
+      "D": "Nhà nước hình thành khi ba lần phân công lao động xã hội hoàn tất."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.4 định nghĩa thuyết Bạo lực.",
+      "options": {
+        "A": "Sai vì đây là thuyết Khế ước xã hội.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.4.",
+        "C": "Sai vì đây là yếu tố đặc thù phương Đông trong quan điểm Mác – Lênin.",
+        "D": "Sai vì đây là quan điểm của chủ nghĩa Mác – Lênin."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.4)"
+  },
+  {
+    "id": "kn261_01_06",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "\"Quyền lực nhà nước\" theo Slide 253 Chương 1 (tr.16–17) được cấu thành bởi hai yếu tố hình thức nào?",
+    "options": {
+      "A": "Thỏa thuận và bình đẳng.",
+      "B": "Chỉ huy và phục tùng.",
+      "C": "Tự do và tự định đoạt.",
+      "D": "Tư vấn và phản biện."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.17 ghi rõ: hai yếu tố hình thức của quyền lực là chỉ huy và phục tùng.",
+      "options": {
+        "A": "Sai vì đây là đặc trưng của quan hệ dân sự.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.17.",
+        "C": "Sai vì đây là phương pháp điều chỉnh của Luật Dân sự.",
+        "D": "Sai vì không phải hai yếu tố hình thức của quyền lực nhà nước."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.17)"
+  },
+  {
+    "id": "kn261_01_07",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Khái niệm \"Bộ máy nhà nước\" theo Slide 253 Chương 1 (tr.19) là gì?",
+    "options": {
+      "A": "Toàn bộ các đảng phái, đoàn thể chính trị – xã hội tồn tại trong lãnh thổ.",
+      "B": "Hệ thống các cơ quan nhà nước từ trung ương xuống địa phương, tổ chức theo nguyên tắc thống nhất.",
+      "C": "Chỉ riêng Chính phủ và hệ thống Ủy ban nhân dân các cấp quản lý hành chính.",
+      "D": "Tập hợp mọi tổ chức kinh tế nhà nước và doanh nghiệp có vốn nhà nước."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 tr.19 phân biệt rõ Bộ máy nhà nước (hệ thống các CQNN) với Hệ thống chính trị (rộng hơn, gồm cả Đảng, MTTQ, đoàn thể).",
+      "options": {
+        "A": "Sai vì đó là khái niệm Hệ thống chính trị (tr.43).",
+        "B": "Đúng theo Slide 253 Chương 1 tr.19.",
+        "C": "Sai vì bỏ sót Quốc hội, HĐND, Chủ tịch nước, TAND, VKSND...",
+        "D": "Sai vì doanh nghiệp nhà nước không phải cơ quan trong bộ máy nhà nước."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.19 & 43)"
+  },
+  {
+    "id": "kn261_01_08",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Nguyên tắc \"tập trung dân chủ\" trong tổ chức và hoạt động của Bộ máy nhà nước CHXHCN Việt Nam (Slide 253 tr.38) KHÔNG bao gồm nội dung nào?",
+    "options": {
+      "A": "Các cơ quan đại diện quyền lực nhà nước đều do Nhân dân trực tiếp bầu ra.",
+      "B": "Quyết định của cơ quan cấp trên có tính bắt buộc với cơ quan cấp dưới.",
+      "C": "Cơ quan làm việc theo chế độ tập thể thì thiểu số phục tùng đa số.",
+      "D": "Mọi quyết định của cấp dưới đều có quyền bác bỏ quyết định của trung ương."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 tr.38: cấp trên bắt buộc cấp dưới, trung ương bắt buộc địa phương; thiểu số phục tùng đa số (tập thể); nhân viên phục tùng thủ trưởng (thủ trưởng).",
+      "options": {
+        "A": "Sai vì đây là nội dung đúng của nguyên tắc.",
+        "B": "Sai vì đây là nội dung đúng của nguyên tắc.",
+        "C": "Sai vì đây là nội dung đúng của nguyên tắc.",
+        "D": "Đúng (không bao gồm): trái ngược hoàn toàn với nguyên tắc tập trung dân chủ."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 253 tr.38)"
+  },
+  {
+    "id": "kn261_01_09",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "\"Pháp luật\" theo định nghĩa trên Slide 251 Chương 1 phần 2 (tr.6) là gì?",
+    "options": {
+      "A": "Tổng thể các thói quen đạo đức lâu đời tự phát trong cộng đồng dân cư.",
+      "B": "Hệ thống quy tắc xử sự chung do Nhà nước ban hành hoặc thừa nhận và được Nhà nước bảo đảm thực hiện.",
+      "C": "Tập hợp các điều lệ nội bộ do mọi tổ chức xã hội và doanh nghiệp tự ban hành.",
+      "D": "Các quy ước tín ngưỡng được truyền miệng qua nhiều thế hệ trong tôn giáo."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Nguyên văn định nghĩa pháp luật tại Slide 251 Chương 1 phần 2 tr.6.",
+      "options": {
+        "A": "Sai vì đạo đức và thói quen tự phát không phải là pháp luật.",
+        "B": "Đúng theo Slide 251 Chương 1 phần 2 tr.6.",
+        "C": "Sai vì điều lệ tổ chức xã hội/doanh nghiệp không do Nhà nước ban hành.",
+        "D": "Sai vì quy ước tôn giáo là quy phạm xã hội khác, không phải pháp luật."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.6)"
+  },
+  {
+    "id": "kn261_01_10",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Nguồn gốc của pháp luật gồm hai mặt nào theo Slide 251 Chương 1 phần 2 (tr.5)?",
+    "options": {
+      "A": "Mặt khách quan (tiền đề kinh tế – xã hội) và mặt chủ quan (ban hành hoặc thừa nhận).",
+      "B": "Mặt tự nhiên (thiên tai, lũ lụt) và mặt tôn giáo (ý chí thượng đế).",
+      "C": "Mặt đối nội (trong nước) và mặt đối ngoại (quốc tế).",
+      "D": "Mặt vật chất (tài sản) và mặt tinh thần (danh dự)."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.5: Mặt khách quan = tiền đề kinh tế và xã hội; Mặt chủ quan = hoạt động ban hành hoặc thừa nhận của Nhà nước.",
+      "options": {
+        "A": "Đúng theo Slide 251 Chương 1 phần 2 tr.5.",
+        "B": "Sai vì đây không phải quan điểm khoa học về nguồn gốc pháp luật.",
+        "C": "Sai vì đối nội/đối ngoại là chức năng nhà nước.",
+        "D": "Sai vì vật chất/tinh thần dùng để phân loại lợi ích."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.5)"
+  },
+  {
+    "id": "kn261_01_11",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Khái niệm \"Tập quán pháp\" khác với \"Tập quán\" thông thường ở điểm cốt lõi nào?",
+    "options": {
+      "A": "Tập quán pháp có phạm vi áp dụng hẹp hơn trong một gia đình.",
+      "B": "Tập quán pháp được Nhà nước thừa nhận, nâng lên thành quy tắc xử sự chung và bảo đảm thực hiện.",
+      "C": "Tập quán thông thường luôn mang tính cưỡng chế nhà nước cao hơn tập quán pháp.",
+      "D": "Tập quán pháp không cần lặp đi lặp lại trong đời sống cộng đồng."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.13–14: tập quán không mang tính cưỡng chế nhà nước; tập quán pháp được Nhà nước thừa nhận và bảo đảm thực hiện.",
+      "options": {
+        "A": "Sai vì tập quán pháp có giá trị áp dụng chung trong phạm vi được thừa nhận.",
+        "B": "Đúng theo Slide 251 tr.14.",
+        "C": "Sai vì tập quán thông thường không có tính cưỡng chế nhà nước.",
+        "D": "Sai vì tập quán pháp bắt nguồn từ tập quán lưu truyền lâu dài."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.13–14)"
+  },
+  {
+    "id": "kn261_01_12",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Theo Slide 251 (tr.11), \"hình thức pháp luật bên ngoài\" được hiểu là:",
+    "options": {
+      "A": "Cấu trúc gồm ngành luật, chế định pháp luật và quy phạm pháp luật.",
+      "B": "Phương thức tồn tại của pháp luật, cách thức chuyển ý chí Nhà nước thành pháp luật.",
+      "C": "Bìa sách, trình bày in ấn và phông chữ của bộ luật.",
+      "D": "Trình tự xét xử của Tòa án từ cấp sơ thẩm đến cấp phúc thẩm."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.11 định nghĩa rõ hình thức bên ngoài (gồm 3 hình thức: tập quán pháp, tiền lệ pháp/án lệ, VBQPPL).",
+      "options": {
+        "A": "Sai vì đây là hình thức bên trong (cấu trúc) của pháp luật.",
+        "B": "Đúng theo Slide 251 tr.11.",
+        "C": "Sai vì hiểu theo nghĩa đen hình thức vật lý.",
+        "D": "Sai vì đó là trình tự tố tụng."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.11)"
+  },
+  {
+    "id": "kn261_01_13",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Trong cơ cấu 3 bộ phận của một quy phạm pháp luật, bộ phận \"Giả định\" trả lời cho câu hỏi nào?",
+    "options": {
+      "A": "Hậu quả bất lợi đối với người không thực hiện đúng quy phạm là gì?",
+      "B": "Gặp tình huống đó, chủ thể được phép hoặc buộc phải xử sự như thế nào?",
+      "C": "Chủ thể nào, trong hoàn cảnh điều kiện nào thì sẽ áp dụng quy phạm pháp luật đó?",
+      "D": "Cơ quan nào có thẩm quyền sửa đổi hoặc bãi bỏ văn bản pháp luật đó?"
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.27, 30, 33 nêu rõ câu hỏi nhận diện cho từng bộ phận: Giả định, Quy định, Chế tài.",
+      "options": {
+        "A": "Sai vì đây là câu hỏi của bộ phận Chế tài.",
+        "B": "Sai vì đây là câu hỏi của bộ phận Quy định.",
+        "C": "Đúng theo Slide 251 tr.27.",
+        "D": "Sai vì đây là câu hỏi về thẩm quyền lập pháp/ban hành VBQPPL."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.27)"
+  },
+  {
+    "id": "kn261_01_14",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Theo Slide 251 (tr.48–49), tiêu chí phân loại văn bản quy phạm pháp luật thành \"Văn bản luật\" và \"Văn bản dưới luật\" là:",
+    "options": {
+      "A": "Số lượng trang và năm ban hành của văn bản.",
+      "B": "Chủ thể ban hành và hiệu lực pháp lý của văn bản (Quốc hội ban hành là VB luật).",
+      "C": "Phạm vi địa lý áp dụng trên đất liền hay vùng biển.",
+      "D": "Ngành luật điều chỉnh (hình sự là VB luật, dân sự là VB dưới luật)."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Văn bản luật do Quốc hội ban hành, giữ vai trò cao nhất; VB dưới luật do cơ quan có thẩm quyền khác ban hành và có hiệu lực thấp hơn.",
+      "options": {
+        "A": "Sai vì độ dài hay năm ban hành không quyết định tính chất văn bản luật.",
+        "B": "Đúng theo Slide 251 tr.48–49.",
+        "C": "Sai vì văn bản dưới luật như Nghị định vẫn áp dụng toàn quốc.",
+        "D": "Sai vì Bộ luật Dân sự vẫn là văn bản luật."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 1 (Slide 251 tr.48–49)"
+  },
+  {
+    "id": "kn261_01_15",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Slide 252 Chương 2 (tr.4), \"đối tượng điều chỉnh\" của ngành Luật Hình sự Việt Nam là:",
+    "options": {
+      "A": "Quan hệ tài sản và nhân thân giữa các cá nhân bình đẳng với nhau.",
+      "B": "Quan hệ xã hội phát sinh giữa Nhà nước với người phạm tội khi thực hiện hành vi là tội phạm.",
+      "C": "Quan hệ hành chính giữa công dân với Ủy ban nhân dân các cấp.",
+      "D": "Quan hệ lao động cá nhân và tập thể phát sinh qua hợp đồng lao động."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 2 tr.4 xác định rõ đối tượng và phương pháp điều chỉnh (quyền uy) của Luật Hình sự.",
+      "options": {
+        "A": "Sai vì đây là đối tượng điều chỉnh của Luật Dân sự.",
+        "B": "Đúng theo Slide 252 Chương 2 tr.4.",
+        "C": "Sai vì đây là đối tượng điều chỉnh của Luật Hành chính.",
+        "D": "Sai vì đây là đối tượng điều chỉnh của Luật Lao động."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.4)"
+  },
+  {
+    "id": "kn261_01_16",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "\"Phương pháp điều chỉnh\" đặc trưng của ngành Luật Hình sự Việt Nam là:",
+    "options": {
+      "A": "Phương pháp bình đẳng, thỏa thuận và tự định đoạt.",
+      "B": "Phương pháp quyền uy, sử dụng quyền lực nhà nước buộc người phạm tội chịu TNHS.",
+      "C": "Phương pháp thương lượng tập thể qua tổ chức công đoàn.",
+      "D": "Phương pháp hòa giải dân sự không cưỡng chế."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 2 tr.4: phương pháp điều chỉnh của Luật Hình sự là phương pháp quyền uy.",
+      "options": {
+        "A": "Sai vì đây là phương pháp của Luật Dân sự.",
+        "B": "Đúng theo Slide 252 Chương 2 tr.4.",
+        "C": "Sai vì đây là phương pháp của Luật Lao động.",
+        "D": "Sai vì quan hệ hình sự mang tính cưỡng chế nhà nước nghiêm khắc."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.4)"
+  },
+  {
+    "id": "kn261_01_17",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "\"Cấu thành tội phạm\" theo Slide 252 Chương 2 (tr.28) được định nghĩa là gì?",
+    "options": {
+      "A": "Mức hình phạt tối đa mà Tòa án tuyên đối với người phạm tội.",
+      "B": "Tổng thể những dấu hiệu chung có tính đặc trưng cho một loại tội phạm cụ thể được quy định trong luật hình sự.",
+      "C": "Danh sách toàn bộ các tình tiết tăng nặng và giảm nhẹ TNHS.",
+      "D": "Bản cáo trạng của Viện kiểm sát truy tố bị can ra trước Tòa án."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Cấu thành tội phạm gồm 4 yếu tố: khách thể, mặt khách quan, chủ thể, mặt chủ quan — là cơ sở pháp lý để định tội danh.",
+      "options": {
+        "A": "Sai vì đó là khung hình phạt.",
+        "B": "Đúng theo Slide 252 Chương 2 tr.28.",
+        "C": "Sai vì đó là Điều 51 và Điều 52 BLHS.",
+        "D": "Sai vì đó là văn bản tố tụng hình sự của VKS."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.28)"
+  },
+  {
+    "id": "kn261_01_18",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Trong 4 yếu tố cấu thành tội phạm, yếu tố nào là \"những biểu hiện của tội phạm diễn ra và tồn tại bên ngoài thế giới khách quan\"?",
+    "options": {
+      "A": "Khách thể của tội phạm.",
+      "B": "Mặt khách quan của tội phạm.",
+      "C": "Mặt chủ quan của tội phạm.",
+      "D": "Chủ thể của tội phạm."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.29: Mặt khách quan gồm hành vi (bắt buộc), hậu quả, mối quan hệ nhân quả, phương tiện, thời gian, địa điểm.",
+      "options": {
+        "A": "Sai vì khách thể là quan hệ xã hội bị xâm hại.",
+        "B": "Đúng theo Slide 252 Chương 2 tr.29.",
+        "C": "Sai vì mặt chủ quan là trạng thái tâm lý bên trong (lỗi, động cơ, mục đích).",
+        "D": "Sai vì chủ thể là người/PNTM thực hiện tội phạm."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.29)"
+  },
+  {
+    "id": "kn261_01_19",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Khái niệm \"Tội danh\" trong Luật Hình sự (Slide 252 tr.24) được hiểu là:",
+    "options": {
+      "A": "Mức độ nghiêm trọng của hình phạt áp dụng cho người phạm tội.",
+      "B": "Tên gọi pháp lý về một hành vi phạm tội cụ thể quy định trong BLHS.",
+      "C": "Thời hạn truy cứu trách nhiệm hình sự của từng loại tội phạm.",
+      "D": "Biện pháp tư pháp bắt buộc áp dụng kèm theo hình phạt chính."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.24 định nghĩa ngắn gọn: Tội danh là tên gọi về một hành vi phạm tội.",
+      "options": {
+        "A": "Sai vì đó là phân loại tội phạm.",
+        "B": "Đúng theo Slide 252 Chương 2 tr.24.",
+        "C": "Sai vì đó là thời hiệu truy cứu TNHS.",
+        "D": "Sai vì đó là biện pháp tư pháp."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.24)"
+  },
+  {
+    "id": "kn261_01_20",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 14 BLHS 2015, \"Chuẩn bị phạm tội\" là hành vi nào sau đây?",
+    "options": {
+      "A": "Cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn.",
+      "B": "Tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo điều kiện khác để thực hiện tội phạm.",
+      "C": "Tự mình không thực hiện tội phạm đến cùng tuy không có gì ngăn cản.",
+      "D": "Hành vi đã thỏa mãn đầy đủ tất cả dấu hiệu của cấu thành tội phạm."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.52–56 phân biệt rõ 4 giai đoạn/khái niệm: chuẩn bị (Đ.14), chưa đạt (Đ.15), hoàn thành, tự ý nửa chừng chấm dứt (Đ.16).",
+      "options": {
+        "A": "Sai vì đây là khái niệm phạm tội chưa đạt (Đ.15).",
+        "B": "Đúng theo khoản 1 Điều 14 BLHS 2015.",
+        "C": "Sai vì đây là tự ý nửa chừng chấm dứt (Đ.16).",
+        "D": "Sai vì đây là tội phạm hoàn thành."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.52)"
+  },
+  {
+    "id": "kn261_01_21",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Theo Điều 17 BLHS 2015, \"Đồng phạm\" đòi hỏi điều kiện bắt buộc nào về mặt lỗi?",
+    "options": {
+      "A": "Có từ hai người trở lên vô ý cùng gây ra một hậu quả thiệt hại.",
+      "B": "Có từ hai người trở lên cố ý cùng thực hiện một tội phạm.",
+      "C": "Chỉ cần một người thực hiện hành vi và một người đứng nhìn không tố giác.",
+      "D": "Ít nhất ba người trở lên cùng nhau thành lập băng nhóm chuyên nghiệp."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.57: đồng phạm phải có từ 02 người trở lên và CỐ Ý cùng thực hiện một tội phạm.",
+      "options": {
+        "A": "Sai vì lỗi vô ý không bao giờ cấu thành đồng phạm.",
+        "B": "Đúng theo Điều 17 BLHS 2015.",
+        "C": "Sai vì không tố giác tội phạm là một tội danh độc lập (Đ.390), không phải đồng phạm.",
+        "D": "Sai vì chỉ cần từ 02 người trở lên (không cần 3 người hay băng nhóm)."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.57)"
+  },
+  {
+    "id": "kn261_01_22",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "\"Thời hiệu truy cứu trách nhiệm hình sự\" (Điều 27 BLHS 2015) là gì?",
+    "options": {
+      "A": "Thời hạn để người phạm tội hoàn thành việc bồi thường thiệt hại dân sự.",
+      "B": "Thời hạn luật định mà khi hết thời hạn đó thì người phạm tội không bị truy cứu TNHS.",
+      "C": "Thời hạn thử thách bắt buộc đối với người được hưởng án treo.",
+      "D": "Thời hạn tối thiểu để Tòa án xem xét giảm thời hạn chấp hành án phạt tù."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Nguyên văn khoản 1 Điều 27 BLHS 2015 trích tại Slide 252 tr.42.",
+      "options": {
+        "A": "Sai vì đó là nghĩa vụ thi hành án dân sự.",
+        "B": "Đúng theo khoản 1 Điều 27 BLHS 2015.",
+        "C": "Sai vì đó là thời gian thử thách án treo (Đ.65).",
+        "D": "Sai vì đó là thời hạn xét giảm án."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.42)"
+  },
+  {
+    "id": "kn261_01_23",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "\"Hình phạt chính\" khác với \"Hình phạt bổ sung\" (Slide 252 tr.61) ở đặc điểm nào?",
+    "options": {
+      "A": "Hình phạt chính được tuyên độc lập và mỗi tội chỉ tuyên 01 hình phạt chính; hình phạt bổ sung chỉ tuyên kèm.",
+      "B": "Hình phạt bổ sung được tuyên độc lập còn hình phạt chính luôn phải đi kèm.",
+      "C": "Mỗi tội phạm có thể tuyên nhiều hình phạt chính nhưng chỉ tối đa 01 hình phạt bổ sung.",
+      "D": "Hình phạt bổ sung chỉ áp dụng cho pháp nhân thương mại, không áp dụng cho cá nhân."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.61 định nghĩa chính xác: mỗi tội tuyên độc lập 01 HP chính và có thể tuyên kèm một hoặc nhiều HP bổ sung.",
+      "options": {
+        "A": "Đúng theo Slide 252 Chương 2 tr.61.",
+        "B": "Sai vì đảo ngược bản chất hai loại hình phạt.",
+        "C": "Sai vì đảo ngược số lượng được phép tuyên.",
+        "D": "Sai vì cá nhân cũng có 7 loại hình phạt bổ sung."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 2 (Slide 252 tr.61)"
+  },
+  {
+    "id": "kn261_01_24",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Theo Slide và BLTTHS 2015, \"Truy tố\" là giai đoạn do cơ quan nào tiến hành?",
+    "options": {
+      "A": "Cơ quan điều tra thực hiện bằng bản kết luận điều tra.",
+      "B": "Viện kiểm sát thực hiện bằng bản cáo trạng hoặc quyết định truy tố.",
+      "C": "Tòa án nhân dân thực hiện bằng quyết định đưa vụ án ra xét xử.",
+      "D": "Đoàn luật sư thực hiện bằng bản luận cứ bào chữa."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Truy tố là giai đoạn độc quyền của Viện kiểm sát nhằm buộc tội bị can trước Tòa án bằng bản cáo trạng hoặc quyết định truy tố.",
+      "options": {
+        "A": "Sai vì Cơ quan điều tra kết thúc giai đoạn điều tra bằng kết luận điều tra.",
+        "B": "Đúng theo BLTTHS 2015.",
+        "C": "Sai vì Tòa án thực hiện giai đoạn xét xử.",
+        "D": "Sai vì luật sư tham gia bảo vệ/bào chữa, không có chức năng truy tố."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Tố tụng hình sự"
+  },
+  {
+    "id": "kn261_01_25",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "\"Năng lực pháp luật dân sự của cá nhân\" (Điều 16 BLDS 2015) là khái niệm chỉ:",
+    "options": {
+      "A": "Khả năng cá nhân bằng hành vi của mình xác lập, thực hiện quyền và nghĩa vụ dân sự.",
+      "B": "Khả năng cá nhân CÓ quyền và nghĩa vụ dân sự.",
+      "C": "Quyền sở hữu tuyệt đối đối với mọi tài sản trong lãnh thổ Việt Nam.",
+      "D": "Khả năng tự mình đại diện cho pháp nhân ký kết hợp đồng thương mại."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.17 & 19 phân biệt rõ: NLPLDS = khả năng CÓ quyền và nghĩa vụ DS; NLHVDS = khả năng BẰNG HÀNH VI của mình xác lập, thực hiện quyền và nghĩa vụ DS.",
+      "options": {
+        "A": "Sai vì đây là định nghĩa của NLHVDS (Đ.19).",
+        "B": "Đúng theo Điều 16 BLDS 2015.",
+        "C": "Sai vì không phải khái niệm NLPLDS.",
+        "D": "Sai vì đây là quyền đại diện pháp nhân."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.17)"
+  },
+  {
+    "id": "kn261_01_26",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 105 BLDS 2015 (Slide 252 tr.42), \"Tài sản\" bao gồm đúng 4 dạng nào?",
+    "options": {
+      "A": "Vật, tiền, giấy tờ có giá và quyền tài sản.",
+      "B": "Đất đai, nhà cửa, vàng bạc và cổ phiếu.",
+      "C": "Động sản, bất động sản, quyền nhân thân và tiền mặt.",
+      "D": "Tài sản hữu hình, tài sản vô hình, danh dự và uy tín."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Nguyên văn Điều 105 BLDS 2015 trên Slide 252 Chương 3 tr.42.",
+      "options": {
+        "A": "Đúng theo Điều 105 BLDS 2015.",
+        "B": "Sai vì đây chỉ là một số ví dụ cụ thể, không phải 4 dạng luật định.",
+        "C": "Sai vì quyền nhân thân không phải tài sản.",
+        "D": "Sai vì danh dự, uy tín là quyền nhân thân phi tài sản."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.42)"
+  },
+  {
+    "id": "kn261_01_27",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "\"Giao dịch dân sự\" theo Điều 116 BLDS 2015 (Slide 252 tr.47) gồm những hình thái nào?",
+    "options": {
+      "A": "Chỉ bao gồm các hợp đồng song vụ có công chứng.",
+      "B": "Hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự.",
+      "C": "Chỉ bao gồm các văn bản hành chính của cơ quan nhà nước.",
+      "D": "Tất cả các hành vi xã hội hàng ngày không tạo ra hậu quả pháp lý."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.47: Giao dịch dân sự (Đ.116) = Hợp đồng + Hành vi pháp lý đơn phương (VD: lập di chúc, từ chối nhận di sản).",
+      "options": {
+        "A": "Sai vì bỏ sót hành vi pháp lý đơn phương và không phải hợp đồng nào cũng phải công chứng.",
+        "B": "Đúng theo Điều 116 BLDS 2015.",
+        "C": "Sai vì văn bản hành chính không phải giao dịch dân sự.",
+        "D": "Sai vì giao dịch dân sự bắt buộc nhằm làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.47)"
+  },
+  {
+    "id": "kn261_01_28",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Khái niệm \"Đại diện\" theo Slide 252 Chương 3 (tr.51) gồm hai loại cơ bản nào?",
+    "options": {
+      "A": "Đại diện trực tiếp và đại diện gián tiếp.",
+      "B": "Đại diện theo pháp luật và đại diện theo ủy quyền.",
+      "C": "Đại diện hành chính và đại diện hình sự.",
+      "D": "Đại diện nội bộ và đại diện quốc tế."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.51 (Đ.135 BLDS 2015): gồm đại diện theo pháp luật và đại diện theo ủy quyền.",
+      "options": {
+        "A": "Sai vì BLDS 2015 không phân loại thành 2 loại này.",
+        "B": "Đúng theo Slide 252 Chương 3 tr.51.",
+        "C": "Sai vì không phải phân loại của chế định đại diện dân sự.",
+        "D": "Sai vì không phải phân loại của BLDS 2015."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.51)"
+  },
+  {
+    "id": "kn261_01_29",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Khái niệm \"Thời hiệu\" khác với \"Thời hạn\" (Slide 252 Chương 3 tr.52) ở điểm nào?",
+    "options": {
+      "A": "Thời hiệu là thời gian do hai bên tự thỏa thuận; thời hạn do luật quy định.",
+      "B": "Thời hiệu là thời hạn do luật quy định mà khi kết thúc phát sinh hậu quả pháp lý nhất định.",
+      "C": "Thời hạn chỉ áp dụng trong Luật Hình sự còn thời hiệu chỉ áp dụng trong Luật Dân sự.",
+      "D": "Hai khái niệm hoàn toàn đồng nghĩa và thay thế tự do cho nhau."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.52: Thời hạn là khoảng thời gian từ thời điểm này đến thời điểm khác; Thời hiệu là thời hạn do luật quy định mà khi kết thúc phát sinh hậu quả pháp lý.",
+      "options": {
+        "A": "Sai vì thời hiệu do LUẬT quy định, không phải do hai bên tự thỏa thuận.",
+        "B": "Đúng theo Slide 252 Chương 3 tr.52.",
+        "C": "Sai vì cả hai ngành luật đều sử dụng khái niệm thời hạn và thời hiệu.",
+        "D": "Sai vì hai khái niệm có phạm vi khác nhau."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.52)"
+  },
+  {
+    "id": "kn261_01_30",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 158 BLDS 2015 (Slide 252 Chương 3 tr.55), nội dung của \"Quyền sở hữu\" gồm 3 quyền năng nào?",
+    "options": {
+      "A": "Quyền hưởng dụng, quyền bề mặt và quyền đối với BĐS liền kề.",
+      "B": "Quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản.",
+      "C": "Quyền thế chấp, quyền cầm cố và quyền bảo lưu sở hữu.",
+      "D": "Quyền khởi kiện, quyền khiếu nại và quyền tố cáo."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 158 BLDS 2015: 3 quyền năng của chủ sở hữu là chiếm hữu, sử dụng, định đoạt.",
+      "options": {
+        "A": "Sai vì đây là quyền khác đối với tài sản (Đ.159).",
+        "B": "Đúng theo Điều 158 BLDS 2015.",
+        "C": "Sai vì đây là các biện pháp bảo đảm thực hiện nghĩa vụ dân sự.",
+        "D": "Sai vì đây là các quyền tố tụng/hiến định."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.55)"
+  },
+  {
+    "id": "kn261_01_31",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Theo Điều 74 BLDS 2015 (Slide 252 tr.27), điều kiện nào sau đây KHÔNG thuộc 4 điều kiện công nhận tư cách pháp nhân của một tổ chức?",
+    "options": {
+      "A": "Được thành lập theo quy định của BLDS hoặc luật khác có liên quan.",
+      "B": "Có cơ cấu tổ chức theo quy định tại Điều 83 BLDS.",
+      "C": "Phải có mục tiêu chính là tìm kiếm lợi nhuận và chia cho thành viên.",
+      "D": "Có tài sản độc lập và tự chịu trách nhiệm bằng tài sản của mình."
+    },
+    "correct": "C",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Cả pháp nhân phi thương mại (không tìm/chia lợi nhuận) vẫn là pháp nhân nếu đủ 4 điều kiện tại Điều 74 BLDS.",
+      "options": {
+        "A": "Sai vì đây là điều kiện bắt buộc tại khoản 1 Điều 74.",
+        "B": "Sai vì đây là điều kiện bắt buộc tại khoản 1 Điều 74.",
+        "C": "Đúng (không thuộc 4 điều kiện): đây chỉ là đặc điểm riêng của pháp nhân thương mại (Đ.75).",
+        "D": "Sai vì đây là điều kiện bắt buộc tại khoản 1 Điều 74."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Slide 252 tr.27)"
+  },
+  {
+    "id": "kn261_01_32",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "\"Thời điểm mở thừa kế\" theo Điều 611 BLDS 2015 là thời điểm nào?",
+    "options": {
+      "A": "Thời điểm người lập di chúc viết và công chứng bản di chúc.",
+      "B": "Thời điểm người có tài sản chết (hoặc ngày chết do Tòa án xác định).",
+      "C": "Thời điểm những người thừa kế bắt đầu họp mặt chia tài sản.",
+      "D": "Thời điểm cơ quan công chứng ra văn bản khai nhận di sản."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Điều 611 BLDS 2015: thời điểm mở thừa kế là thời điểm người có tài sản chết.",
+      "options": {
+        "A": "Sai vì lúc lập di chúc người đó còn sống nên chưa mở thừa kế.",
+        "B": "Đúng theo khoản 1 Điều 611 BLDS 2015.",
+        "C": "Sai vì việc họp chia di sản diễn ra sau khi mở thừa kế.",
+        "D": "Sai vì thủ tục khai nhận di sản diễn ra sau thời điểm chết."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 3 (Thừa kế Đ.611)"
+  },
+  {
+    "id": "kn261_01_33",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo khoản 1 Điều 3 BLLĐ 2019 (Slide Lao động tr.5), dấu hiệu cốt lõi giúp phân biệt \"Người lao động\" (có QHLĐ) với người cung ứng dịch vụ độc lập là:",
+    "options": {
+      "A": "Người lao động luôn làm việc toàn thời gian 48 giờ mỗi tuần.",
+      "B": "Người lao động làm việc theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của NSDLĐ.",
+      "C": "Người lao động bắt buộc phải làm việc trong một nhà máy công nghiệp.",
+      "D": "Người cung ứng dịch vụ độc lập không bao giờ được nhận tiền công."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "3 dấu hiệu nhận diện HĐLĐ/NLĐ (Đ.3 & Đ.13 BLLĐ 2019): (1) việc làm; (2) trả công/tiền lương; (3) sự quản lý, điều hành, giám sát của NSDLĐ.",
+      "options": {
+        "A": "Sai vì NLĐ vẫn có thể làm việc không trọn thời gian (Đ.32).",
+        "B": "Đúng theo khoản 1 Điều 3 và khoản 1 Điều 13 BLLĐ 2019.",
+        "C": "Sai vì NLĐ làm việc ở mọi lĩnh vực.",
+        "D": "Sai vì người cung ứng dịch vụ vẫn được nhận thù lao/giá dịch vụ."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.5 & 27)"
+  },
+  {
+    "id": "kn261_01_34",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Slide Chương Lao động (tr.8), \"Người làm việc không có quan hệ lao động\" là:",
+    "options": {
+      "A": "Người làm việc theo hợp đồng lao động có thời hạn dưới 01 tháng.",
+      "B": "Người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động.",
+      "C": "Người lao động làm việc bán thời gian cho nhiều công ty khác nhau.",
+      "D": "Người đang trong thời gian nghỉ phép năm hưởng nguyên lương."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Nguyên văn khoản 1 Điều 2 BLLĐ 2019 trên Slide Lao động tr.8.",
+      "options": {
+        "A": "Sai vì HĐLĐ dưới 1 tháng vẫn là quan hệ lao động.",
+        "B": "Đúng theo Slide Chương Lao động tr.8.",
+        "C": "Sai vì ký nhiều HĐLĐ vẫn có quan hệ lao động.",
+        "D": "Sai vì người nghỉ phép vẫn đang trong QHLĐ."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.8)"
+  },
+  {
+    "id": "kn261_01_35",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Theo Slide Chương Lao động (tr.12), \"Tổ chức đại diện người lao động tại cơ sở\" theo BLLĐ 2019 bao gồm:",
+    "options": {
+      "A": "Chỉ duy nhất Công đoàn cơ sở thuộc Tổng Liên đoàn Lao động.",
+      "B": "Công đoàn cơ sở và \"Tổ chức của người lao động tại doanh nghiệp\".",
+      "C": "Phòng Nhân sự và Ban Giám đốc của doanh nghiệp.",
+      "D": "Hội đồng quản trị và Đại hội đồng cổ đông công ty."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điểm mới nổi bật của BLLĐ 2019 (Slide Lao động tr.12): cho phép thêm 'Tổ chức của người lao động tại doanh nghiệp' bên cạnh Công đoàn cơ sở.",
+      "options": {
+        "A": "Sai vì BLLĐ 2019 mở rộng thêm tổ chức của NLĐ tại doanh nghiệp.",
+        "B": "Đúng theo Slide Chương Lao động tr.12.",
+        "C": "Sai vì đây là bộ phận đại diện phía NSDLĐ.",
+        "D": "Sai vì đây là cơ quan quản lý của doanh nghiệp."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.12)"
+  },
+  {
+    "id": "kn261_01_36",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "\"Phương pháp điều chỉnh\" của ngành Luật Lao động Việt Nam (Slide Lao động tr.14) gồm 3 phương pháp nào?",
+    "options": {
+      "A": "Mệnh lệnh, hình phạt và bồi thường thiệt hại.",
+      "B": "Thỏa thuận; mệnh lệnh; và thông qua hoạt động của tổ chức đại diện NLĐ.",
+      "C": "Bình đẳng, tự định đoạt và không có sự can thiệp của Nhà nước.",
+      "D": "Tự nguyện, công khai và bỏ phiếu kín."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Chương Lao động tr.14 liệt kê đúng 3 phương pháp điều chỉnh đặc trưng của Luật Lao động.",
+      "options": {
+        "A": "Sai vì hình phạt thuộc Luật Hình sự.",
+        "B": "Đúng theo Slide Chương Lao động tr.14.",
+        "C": "Sai vì Luật Lao động có cả yếu tố mệnh lệnh và vai trò tổ chức đại diện NLĐ.",
+        "D": "Sai vì đây không phải phương pháp điều chỉnh của ngành luật."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.14)"
+  },
+  {
+    "id": "kn261_01_37",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Khái niệm \"Hợp đồng lao động\" theo khoản 1 Điều 13 BLLĐ 2019 có lưu ý quan trọng nào về TÊN GỌI?",
+    "options": {
+      "A": "Chỉ được coi là HĐLĐ khi tiêu đề văn bản ghi chính xác cụm từ 'Hợp đồng lao động'.",
+      "B": "Nếu thỏa thuận bằng tên gọi khác nhưng có nội dung việc làm, trả lương và quản lý điều hành giám sát thì vẫn là HĐLĐ.",
+      "C": "Thỏa thuận ghi tên 'Hợp đồng cộng tác viên' luôn đương nhiên không phải là HĐLĐ.",
+      "D": "Bắt buộc phải có chữ ký công chứng của UBND xã mới được coi là HĐLĐ."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.27 (K1 Đ.13 BLLĐ 2019): coi trọng bản chất nội dung hơn tên gọi hình thức.",
+      "options": {
+        "A": "Sai vì luật không chỉ căn cứ vào tiêu đề văn bản.",
+        "B": "Đúng theo nguyên văn khoản 1 Điều 13 BLLĐ 2019.",
+        "C": "Sai vì nếu có đủ 3 yếu tố bản chất thì dù ghi tên 'cộng tác viên' vẫn là HĐLĐ.",
+        "D": "Sai vì HĐLĐ không yêu cầu công chứng."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.27)"
+  },
+  {
+    "id": "kn261_01_38",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Khái niệm \"Đối thoại tại nơi làm việc\" theo Điều 63 BLLĐ 2019 (Slide Lao động tr.63) là:",
+    "options": {
+      "A": "Việc đàm phán ký kết thỏa ước lao động tập thể toàn ngành.",
+      "B": "Việc trao đổi trực tiếp giữa NLĐ/đại diện tập thể lao động với NSDLĐ bảo đảm quy chế dân chủ ở cơ sở.",
+      "C": "Phiên họp xét xử tranh chấp lao động tại Tòa án nhân dân.",
+      "D": "Cuộc biểu tình, đình công tự phát của người lao động tại cổng công ty."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.63 phân biệt 3 khái niệm: Đối thoại tại nơi làm việc, Thương lượng tập thể, Thỏa ước lao động tập thể.",
+      "options": {
+        "A": "Sai vì đó là thương lượng tập thể.",
+        "B": "Đúng theo Điều 63 BLLĐ 2019 (Slide Lao động tr.63).",
+        "C": "Sai vì đó là hoạt động tố tụng lao động.",
+        "D": "Sai vì đình công là biện pháp ngừng việc tập thể, không phải đối thoại."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.63)"
+  },
+  {
+    "id": "kn261_01_39",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Khái niệm \"Thỏa ước lao động tập thể\" (Slide Lao động tr.63) là gì?",
+    "options": {
+      "A": "Văn bản do Bộ trưởng Bộ Lao động ban hành áp dụng cho mọi doanh nghiệp.",
+      "B": "Văn bản thỏa thuận giữa tập thể lao động và NSDLĐ về điều kiện lao động đạt được qua thương lượng tập thể.",
+      "C": "Bản nội quy kỷ luật lao động do giám đốc doanh nghiệp đơn phương ký ban hành.",
+      "D": "Hợp đồng lao động ký giữa một cá nhân NLĐ với người sử dụng lao động."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.63 định nghĩa rõ Thỏa ước lao động tập thể.",
+      "options": {
+        "A": "Sai vì đó là Thông tư/văn bản quản lý nhà nước.",
+        "B": "Đúng theo Slide Chương Lao động tr.63.",
+        "C": "Sai vì đó là Nội quy lao động.",
+        "D": "Sai vì đó là Hợp đồng lao động cá nhân."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.63)"
+  },
+  {
+    "id": "kn261_01_40",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "\"Trách nhiệm vật chất\" trong Luật Lao động (Slide Lao động tr.80–81) khác với \"Kỷ luật lao động\" ở mục đích cốt lõi nào?",
+    "options": {
+      "A": "Trách nhiệm vật chất nhằm xử lý sa thải, còn kỷ luật lao động nhằm thu thuế.",
+      "B": "Trách nhiệm vật chất nói về việc NLĐ bồi thường thiệt hại về tài sản cho NSDLĐ khi thực hiện nghĩa vụ HĐLĐ.",
+      "C": "Trách nhiệm vật chất do Tòa án hình sự áp dụng kèm theo án tù.",
+      "D": "Kỷ luật lao động và trách nhiệm vật chất là hai tên gọi giống hệt nhau."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.80–81: trách nhiệm vật chất là trách nhiệm pháp lý buộc NLĐ bồi thường thiệt hại tài sản cho NSDLĐ.",
+      "options": {
+        "A": "Sai vì sa thải là hình thức kỷ luật lao động.",
+        "B": "Đúng theo Slide Chương Lao động tr.80–81.",
+        "C": "Sai vì trách nhiệm vật chất do NSDLĐ áp dụng đối với NLĐ trong QHLĐ.",
+        "D": "Sai vì đây là hai chế định riêng biệt có thể áp dụng độc lập hoặc đồng thời."
+      }
+    },
+    "note": "Đề Khái Niệm 01 · Chương 4 (Slide Lao động tr.80–81)"
+  },
+  {
+    "id": "kn261_02_01",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Phát biểu nào sau đây phân biệt ĐÚNG giữa \"Văn bản pháp luật\", \"Văn bản quy phạm pháp luật\" và \"Văn bản luật\" (Slide 251 tr.39)?",
+    "options": {
+      "A": "Ba khái niệm này hoàn toàn đồng nhất với nhau về phạm vi và chủ thể ban hành.",
+      "B": "Văn bản pháp luật rộng nhất, bao gồm VBQPPL, VB áp dụng pháp luật và VB hành chính; VB luật nằm trong VBQPPL.",
+      "C": "Văn bản luật rộng nhất, bao gồm cả VBQPPL và các văn bản hành chính của UBND.",
+      "D": "VBQPPL là tập hợp con của văn bản áp dụng pháp luật do Tòa án ban hành."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Sơ đồ Slide 251 tr.39: VBPL ⊃ {VBQPPL (gồm VB luật + VB dưới luật), VB áp dụng PL, VB hành chính}.",
+      "options": {
+        "A": "Sai vì ba khái niệm có phạm vi bao hàm khác nhau.",
+        "B": "Đúng theo đúng sơ đồ Slide 251 Chương 1 phần 2 tr.39.",
+        "C": "Sai vì VB luật chỉ gồm văn bản do Quốc hội ban hành (hẹp hơn VBQPPL và VBPL).",
+        "D": "Sai vì Tòa án không ban hành VB áp dụng để chứa VBQPPL."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Phân biệt khái niệm Ch.1"
+  },
+  {
+    "id": "kn261_02_02",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Điểm khác biệt cốt lõi giữa \"Tập quán pháp\" và \"Án lệ (Tiền lệ pháp)\" là gì?",
+    "options": {
+      "A": "Tập quán pháp bắt nguồn từ thói quen cộng đồng được Nhà nước thừa nhận; án lệ rút ra từ lập luận, phán quyết xét xử của Tòa án.",
+      "B": "Án lệ chỉ tồn tại ở Việt Nam còn tập quán pháp chỉ tồn tại ở hệ thống Thông luật.",
+      "C": "Tập quán pháp do TAND tối cao công bố còn án lệ do UBND cấp xã thừa nhận.",
+      "D": "Tập quán pháp luôn có hiệu lực cao hơn Hiến pháp và Bộ luật."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.13–17 phân biệt rõ nguồn hình thành của tập quán pháp và án lệ.",
+      "options": {
+        "A": "Đúng theo Slide 251 Chương 1 phần 2 tr.13–17.",
+        "B": "Sai vì cả hai đều là hình thức pháp luật phổ biến trên thế giới.",
+        "C": "Sai vì bị hoán đổi và sai thẩm quyền.",
+        "D": "Sai vì cả hai đều có giá trị thấp hơn VBQPPL (Hiến pháp, Bộ luật)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Phân biệt khái niệm Ch.1"
+  },
+  {
+    "id": "kn261_02_03",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "So sánh \"Doctrine of stare decisis\" (Thông luật) và \"Doctrine of jurisprudence constante\" (Dân luật) trên Slide 251 tr.18:",
+    "options": {
+      "A": "Stare decisis là nguyên tắc tiền lệ bắt buộc; jurisprudence constante là nguyên tắc nhất quán tiền lệ tư pháp.",
+      "B": "Cả hai nguyên tắc đều coi án lệ không có bất kỳ giá trị nào trong xét xử.",
+      "C": "Jurisprudence constante bắt buộc Tòa cấp dưới phải tuân theo cứng nhắc án lệ như luật thành văn.",
+      "D": "Stare decisis chỉ áp dụng cho tranh chấp hành chính ở các nước Dân luật."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Bảng so sánh Slide 251 tr.18 ghi chính xác 2 thuật ngữ Latinh/Anh này.",
+      "options": {
+        "A": "Đúng theo nguyên văn Slide 251 tr.18.",
+        "B": "Sai vì cả hai hệ thống đều thừa nhận và sử dụng án lệ ở mức độ khác nhau.",
+        "C": "Sai vì đó là stare decisis của Thông luật.",
+        "D": "Sai vì stare decisis thuộc hệ thống Thông luật (Common Law)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 251 tr.18"
+  },
+  {
+    "id": "kn261_02_04",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Phân biệt \"Cơ quan nhà nước\" với \"Tổ chức chính trị – xã hội\" (như Đoàn Thanh niên, Công đoàn):",
+    "options": {
+      "A": "Chỉ tổ chức chính trị – xã hội mới có quyền thu thuế bắt buộc từ nhân dân.",
+      "B": "Cơ quan nhà nước là bộ phận cấu thành bộ máy nhà nước, mang quyền lực nhà nước và ban hành văn bản bắt buộc chung/cá biệt.",
+      "C": "Đảng Cộng sản Việt Nam và MTTQVN là các cơ quan nhà nước cấp trung ương.",
+      "D": "Không có sự khác biệt pháp lý nào giữa hai loại tổ chức này."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 tr.20–22 & 43 phân biệt rõ cơ quan nhà nước (thuộc BMNN, có quyền lực NN) với các tổ chức khác trong hệ thống chính trị.",
+      "options": {
+        "A": "Sai vì chỉ Nhà nước mới có quyền thu thuế bắt buộc.",
+        "B": "Đúng theo Slide 253 Chương 1 tr.20.",
+        "C": "Sai vì Đảng là tổ chức chính trị; MTTQVN là liên minh chính trị (bẫy video 261!).",
+        "D": "Sai vì khác biệt hoàn toàn về thẩm quyền và bản chất pháp lý."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Bẫy video 261 Ch.1"
+  },
+  {
+    "id": "kn261_02_05",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Nhận định nào sau đây phân biệt ĐÚNG giữa \"Tính quy phạm phổ biến\" và \"Tính được bảo đảm bằng Nhà nước\" của pháp luật?",
+    "options": {
+      "A": "Tính quy phạm phổ biến nói về việc đặt ra khuôn mẫu áp dụng chung; tính bảo đảm bằng Nhà nước nói về việc sử dụng biện pháp nhà nước để thực thi.",
+      "B": "Tính quy phạm phổ biến chỉ có ở pháp luật hình sự, không có ở pháp luật dân sự.",
+      "C": "Tính được bảo đảm bằng Nhà nước chỉ đồng nghĩa với việc áp dụng án tử hình.",
+      "D": "Tính quy phạm phổ biến là điểm duy nhất phân biệt pháp luật với đạo đức."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.7–9 định nghĩa rõ 3 thuộc tính của pháp luật.",
+      "options": {
+        "A": "Đúng theo Slide 251 tr.7 & tr.9.",
+        "B": "Sai vì mọi ngành luật đều có tính quy phạm phổ biến.",
+        "C": "Sai vì Nhà nước bảo đảm bằng nhiều biện pháp (thuyết phục, giáo dục, khuyến khích, cưỡng chế).",
+        "D": "Sai vì đạo đức cũng có tính quy phạm xã hội; tính được bảo đảm bằng Nhà nước mới là điểm phân biệt đặc trưng nhất."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 251 tr.7–9"
+  },
+  {
+    "id": "kn261_02_06",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "So sánh chế độ làm việc của \"Hội đồng nhân dân\" và \"Ủy ban nhân dân\" (Slide 253 tr.52):",
+    "options": {
+      "A": "HĐND làm việc theo chế độ hội nghị và quyết định theo đa số; UBND kết hợp tập thể (đa số) với đề cao trách nhiệm Chủ tịch UBND.",
+      "B": "Cả HĐND và UBND đều do Chủ tịch UBND toàn quyền quyết định một mình.",
+      "C": "HĐND làm việc theo chế độ thủ trưởng còn UBND làm việc theo chế độ hội nghị.",
+      "D": "UBND không chịu trách nhiệm trước HĐND cùng cấp về quyết định của mình."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 Chương 1 tr.52: HĐND chế độ hội nghị, đa số; UBND chế độ tập thể, đa số đồng thời đề cao thẩm quyền, trách nhiệm Chủ tịch UBND.",
+      "options": {
+        "A": "Đúng theo Slide 253 Chương 1 tr.52.",
+        "B": "Sai vì HĐND quyết định theo đa số đại biểu.",
+        "C": "Sai vì đảo ngược chế độ làm việc.",
+        "D": "Sai vì UBND chịu trách nhiệm trước Nhân dân, HĐND cùng cấp và cơ quan hành chính cấp trên."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 253 tr.52"
+  },
+  {
+    "id": "kn261_02_07",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Trong các cặp chủ thể – tên văn bản QPPL sau (Slide 251 tr.51–53), cặp nào bị GHÉP SAI?",
+    "options": {
+      "A": "Chính phủ – Nghị định.",
+      "B": "Thủ tướng Chính phủ – Quyết định.",
+      "C": "Chủ tịch nước – Lệnh, Quyết định.",
+      "D": "Bộ trưởng – Nghị định liên tịch."
+    },
+    "correct": "D",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Đối chiếu Bảng 12 chủ thể ban hành VBQPPL (Slide 251 tr.51–53): Bộ trưởng ban hành Thông tư và Thông tư liên tịch (không có Nghị định liên tịch).",
+      "options": {
+        "A": "Sai vì cặp này ghép đúng.",
+        "B": "Sai vì cặp này ghép đúng.",
+        "C": "Sai vì cặp này ghép đúng.",
+        "D": "Đúng (ghép sai): Bộ trưởng ban hành Thông tư / Thông tư liên tịch."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Bảng VBQPPL Slide 251"
+  },
+  {
+    "id": "kn261_02_08",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Phát biểu nào sau đây phân biệt ĐÚNG giữa \"Giám sát tối cao\" của Quốc hội và \"Kiểm sát hoạt động tư pháp\" của VKSND?",
+    "options": {
+      "A": "Giám sát tối cao áp dụng với toàn bộ hoạt động của Nhà nước; kiểm sát hoạt động tư pháp chỉ kiểm sát tính hợp pháp trong hoạt động tư pháp.",
+      "B": "Hai thuật ngữ này có phạm vi và chủ thể thực hiện hoàn toàn giống nhau.",
+      "C": "VKSND thực hiện giám sát tối cao đối với cả Hiến pháp và hoạt động của Quốc hội.",
+      "D": "Quốc hội thực hiện quyền công tố thay cho Viện kiểm sát nhân dân."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 253 tr.47 & tr.61: Quốc hội giám sát tối cao đối với hoạt động Nhà nước; VKSND công tố và kiểm sát hoạt động tư pháp.",
+      "options": {
+        "A": "Đúng theo Điều 69 và Điều 109 Hiến pháp 2013.",
+        "B": "Sai vì khác cả chủ thể lẫn phạm vi.",
+        "C": "Sai vì VKSND chịu sự giám sát của Quốc hội và báo cáo trước Quốc hội.",
+        "D": "Sai vì quyền công tố thuộc VKSND."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 253 tr.47 & 61"
+  },
+  {
+    "id": "kn261_02_09",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Phân biệt \"Bộ phận Quy định\" và \"Bộ phận Chế tài\" trong quy phạm pháp luật:",
+    "options": {
+      "A": "Quy định nêu cách thức xử sự được phép/buộc phải/cấm; chế tài nêu hậu quả bất lợi khi vi phạm.",
+      "B": "Chế tài luôn đứng ở đầu câu còn quy định luôn đứng ở cuối câu.",
+      "C": "Quy định chỉ xuất hiện trong Luật Hình sự còn chế tài chỉ xuất hiện trong Luật Dân sự.",
+      "D": "Cả hai bộ phận đều có nghĩa là hình phạt tù giam."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.30 & tr.33 phân biệt chức năng từng bộ phận trong cơ cấu QPPL.",
+      "options": {
+        "A": "Đúng theo Slide 251 tr.30 & tr.33.",
+        "B": "Sai vì thứ tự câu không cố định và thường quy định đứng trước chế tài.",
+        "C": "Sai vì mọi ngành luật đều có thể có cả hai bộ phận.",
+        "D": "Sai vì hình phạt tù chỉ là 1 dạng của chế tài hình sự."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 251 tr.30 & 33"
+  },
+  {
+    "id": "kn261_02_10",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "\"Biện pháp tác động khác\" (khen thưởng, khuyến khích vật chất/tinh thần) khác với \"Chế tài\" (Slide 251 tr.35) ở điểm nào?",
+    "options": {
+      "A": "Biện pháp tác động khác mang tính trừng phạt nặng hơn chế tài hình sự.",
+      "B": "Biện pháp tác động khác không mang tính chất trừng phạt mà nhằm khuyến khích thực hiện tốt pháp luật.",
+      "C": "Chế tài là hình thức khen thưởng của Nhà nước đối với công dân gương mẫu.",
+      "D": "Hai khái niệm đều chỉ áp dụng riêng cho người lao động trong doanh nghiệp."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.35 lưu ý ngoài chế tài (bất lợi/trừng phạt), còn có biện pháp tác động/bảo đảm thực hiện mang tính khuyến khích, khen thưởng.",
+      "options": {
+        "A": "Sai vì không mang tính trừng phạt.",
+        "B": "Đúng theo Slide 251 tr.35.",
+        "C": "Sai vì chế tài là hậu quả bất lợi.",
+        "D": "Sai vì áp dụng rộng rãi trong mọi lĩnh vực pháp luật."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 251 tr.35"
+  },
+  {
+    "id": "kn261_02_11",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hiến pháp",
+    "type": "mcq",
+    "question": "Theo Slide 253 (tr.40–42), điểm khác biệt giữa \"TAND tối cao\" và \"TAND khu vực\" (mô hình 2025) là:",
+    "options": {
+      "A": "TAND tối cao là cơ quan xét xử cao nhất, có 3 Tòa Phúc thẩm TANDTC tại HN, ĐN, TP.HCM; TAND khu vực thuộc cấp địa phương.",
+      "B": "TAND khu vực có quyền công bố án lệ áp dụng cho cả nước.",
+      "C": "TAND tối cao trực thuộc UBND TP. Hà Nội quản lý về hành chính.",
+      "D": "TAND khu vực thay thế hoàn toàn TAND tối cao và TAND cấp tỉnh."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Sơ đồ tổ chức TAND cập nhật 2025 trên Slide 253 tr.41.",
+      "options": {
+        "A": "Đúng theo sơ đồ Slide 253 Chương 1 tr.41.",
+        "B": "Sai vì chỉ Hội đồng Thẩm phán TANDTC lựa chọn và Chánh án TANDTC công bố án lệ.",
+        "C": "Sai vì Tòa án độc lập theo hệ thống ngành dọc, không trực thuộc UBND.",
+        "D": "Sai vì hệ thống vẫn gồm TAND tối cao, TAND cấp tỉnh và TAND khu vực."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Cập nhật 2025 Slide 253 tr.41"
+  },
+  {
+    "id": "kn261_02_12",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Lý luận Nhà nước & Pháp luật",
+    "type": "mcq",
+    "question": "Câu \"Cấm vượt đèn đỏ\" được nhắc đến trên Slide 251 (tr.38) để minh họa cho nguyên lý nào về cơ cấu QPPL?",
+    "options": {
+      "A": "Mọi điều luật đều bắt buộc phải có đủ cả 3 bộ phận giả định, quy định và chế tài.",
+      "B": "Một điều luật không nhất thiết phải có đầy đủ cả ba bộ phận của một QPPL.",
+      "C": "Quy phạm pháp luật không cần chứa quy tắc xử sự chung.",
+      "D": "Chỉ các điều luật hình sự mới có bộ phận giả định."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 251 tr.38 trích đúng ví dụ 'cấm vượt đèn đỏ' để khẳng định không nhất thiết một điều luật luôn hiển thị đủ 3 bộ phận.",
+      "options": {
+        "A": "Sai vì trái với nguyên lý trình bày trên slide.",
+        "B": "Đúng theo Slide 251 tr.38.",
+        "C": "Sai vì quy tắc xử sự chung là bản chất của QPPL.",
+        "D": "Sai vì mọi ngành luật đều có giả định."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 251 tr.38"
+  },
+  {
+    "id": "kn261_02_13",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Điểm phân biệt CỐT LÕI về mặt Ý CHÍ giữa \"Lỗi cố ý gián tiếp\" (K2 Đ.10) và \"Lỗi vô ý vì quá tự tin\" (K1 Đ.11) là gì?",
+    "options": {
+      "A": "Cố ý gián tiếp là ĐỂ MẶC hậu quả xảy ra; vô ý vì quá tự tin là KHÔNG mong muốn và tin mình ngăn ngừa được.",
+      "B": "Cố ý gián tiếp là không thấy trước hậu quả; vô ý vì quá tự tin là thấy trước hậu quả.",
+      "C": "Cố ý gián tiếp là mong muốn hậu quả xảy ra; vô ý vì quá tự tin là để mặc hậu quả.",
+      "D": "Hai loại lỗi này giống nhau hoàn toàn về cả mặt lý trí lẫn mặt ý chí."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Cặp khái niệm dễ nhầm bậc nhất đề HCMUT (bảng Slide 252 tr.15–16): cả hai đều thấy trước hậu quả CÓ THỂ xảy ra, nhưng khác nhau ở thái độ ý chí!",
+      "options": {
+        "A": "Đúng theo bảng so sánh Slide 252 tr.15–16.",
+        "B": "Sai vì cả hai đều thấy trước hậu quả có thể xảy ra.",
+        "C": "Sai vì 'mong muốn' là cố ý trực tiếp, còn 'để mặc' là cố ý gián tiếp.",
+        "D": "Sai vì khác biệt hoàn toàn về mặt ý chí (cố ý vs vô ý)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Cặp bẫy kinh điển Ch.2"
+  },
+  {
+    "id": "kn261_02_14",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Điểm phân biệt CỐT LÕI giữa \"Lỗi vô ý vì cẩu thả\" (K2 Đ.11) và \"Sự kiện bất ngờ\" (Đ.20) là gì?",
+    "options": {
+      "A": "Vô ý cẩu thả là PHẢI thấy trước và CÓ THỂ thấy trước; sự kiện bất ngờ là KHÔNG THỂ thấy trước hoặc KHÔNG BUỘC phải thấy trước.",
+      "B": "Vô ý cẩu thả không chịu TNHS còn sự kiện bất ngờ phải chịu hình phạt nặng.",
+      "C": "Cả hai trường hợp người thực hiện đều thấy rõ trước hậu quả nguy hiểm.",
+      "D": "Sự kiện bất ngờ chỉ áp dụng cho người dưới 14 tuổi."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.13 & tr.18: đều không thấy trước hậu quả, nhưng khác nhau ở nghĩa vụ và khả năng dự liệu trước hậu quả!",
+      "options": {
+        "A": "Đúng theo khoản 2 Điều 11 và Điều 20 BLHS 2015.",
+        "B": "Sai vì ngược lại: vô ý cẩu thả vẫn chịu TNHS, còn sự kiện bất ngờ thì không.",
+        "C": "Sai vì cả hai đều không thấy trước hậu quả.",
+        "D": "Sai vì sự kiện bất ngờ áp dụng cho mọi chủ thể."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Cặp bẫy kinh điển Ch.2"
+  },
+  {
+    "id": "kn261_02_15",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Phân biệt \"Người phạm tội TỰ THÚ\" và \"Người phạm tội ĐẦU THÚ\" theo Điều 51 BLHS 2015 (Slide 252 tr.65):",
+    "options": {
+      "A": "Tự thú là tình tiết giảm nhẹ tại khoản 1 Đ.51 (tự khai khi chưa bị phát hiện); đầu thú thuộc khoản 2 Đ.51.",
+      "B": "Đầu thú luôn được miễn TNHS hoàn toàn, còn tự thú thì không được giảm nhẹ.",
+      "C": "Cả hai đều là tình tiết tăng nặng trách nhiệm hình sự tại Điều 52.",
+      "D": "Luật Hình sự không phân biệt hai khái niệm này."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.65: điểm r khoản 1 Điều 51 = người phạm tội tự thú; khoản 2 Điều 51 = Tòa án có thể coi ĐẦU THÚ là tình tiết giảm nhẹ.",
+      "options": {
+        "A": "Đúng theo Điều 51 BLHS 2015 (Slide 252 tr.65).",
+        "B": "Sai vì đầu thú không đương nhiên miễn TNHS.",
+        "C": "Sai vì cả hai đều là tình tiết giảm nhẹ, không phải tăng nặng.",
+        "D": "Sai vì BLHS phân biệt rất rõ (đặc biệt khi xét áp dụng Điều 54 và án treo)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.65"
+  },
+  {
+    "id": "kn261_02_16",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Phân biệt \"Phạm tội chưa đạt\" (Đ.15) và \"Tự ý nửa chừng chấm dứt việc phạm tội\" (Đ.16):",
+    "options": {
+      "A": "Chưa đạt dừng lại do nguyên nhân NGOÀI ý muốn (vẫn chịu TNHS); tự ý nửa chừng do tự nguyện dừng lại (được miễn TNHS về tội định phạm).",
+      "B": "Cả hai đều do tự nguyện dừng lại nên đều được miễn trách nhiệm hình sự.",
+      "C": "Chưa đạt luôn được miễn TNHS còn tự ý nửa chừng luôn bị xử tử hình.",
+      "D": "Chỉ áp dụng cho tội phạm do lỗi vô ý vì cẩu thả."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.54 & tr.56 phân biệt rất rõ hai khái niệm qua yếu tố 'nguyên nhân ngoài ý muốn' vs 'tự mình không thực hiện'.",
+      "options": {
+        "A": "Đúng theo Điều 15 và Điều 16 BLHS 2015.",
+        "B": "Sai vì phạm tội chưa đạt không phải tự nguyện dừng lại.",
+        "C": "Sai vì đảo ngược hậu quả pháp lý.",
+        "D": "Sai vì chỉ áp dụng cho tội phạm do lỗi cố ý trực tiếp."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.54–56"
+  },
+  {
+    "id": "kn261_02_17",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "So sánh \"Miễn trách nhiệm hình sự\" (Đ.29) và \"Miễn hình phạt\" (Đ.59):",
+    "options": {
+      "A": "Miễn hình phạt vẫn bị coi là có tội nhưng không phải chịu hình phạt; miễn TNHS là không phải chịu hậu quả pháp lý hình sự về hành vi đó.",
+      "B": "Miễn hình phạt chỉ áp dụng cho người dưới 14 tuổi.",
+      "C": "Miễn TNHS bắt buộc người phạm tội phải ở tù tối thiểu 06 tháng.",
+      "D": "Hai chế định hoàn toàn đồng nghĩa với nhau."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.44–47 & tr.68: miễn hình phạt áp dụng khi đáng khoan hồng đặc biệt nhưng 'chưa đến mức miễn TNHS' — tức là vẫn bị kết án (có tội) nhưng miễn hình phạt.",
+      "options": {
+        "A": "Đúng theo Điều 29 và Điều 59 BLHS 2015.",
+        "B": "Sai vì người dưới 14 tuổi hoàn toàn không chịu TNHS.",
+        "C": "Sai vì miễn TNHS thì không phải ở tù.",
+        "D": "Sai vì có sự phân biệt rõ rệt về hậu quả pháp lý và án tích."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.44–47"
+  },
+  {
+    "id": "kn261_02_18",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Điểm khác biệt về \"Khoản 1 Điều 56\" và \"Khoản 2 Điều 56\" BLHS 2015 trong tổng hợp hình phạt nhiều bản án là:",
+    "options": {
+      "A": "Khoản 1 áp dụng cho tội CŨ (phạm trước khi có bản án trước); khoản 2 áp dụng cho tội MỚI (phạm trong khi đang chấp hành án).",
+      "B": "Khoản 1 chỉ áp dụng cho hình phạt tiền; khoản 2 chỉ áp dụng cho hình phạt tử hình.",
+      "C": "Khoản 1 áp dụng cho tội MỚI; khoản 2 áp dụng cho tội CŨ.",
+      "D": "Cả hai khoản đều không trừ thời gian đã chấp hành của bản án trước."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.92 & tr.94: K1 = (HP1 + HP2) − TGĐCH1 (tội cũ); K2 = (HP1 − TGĐCH1) + HP2 (tội mới).",
+      "options": {
+        "A": "Đúng theo Slide 252 Chương 2 tr.92 & tr.94.",
+        "B": "Sai vì cả hai khoản đều áp dụng cho tổng hợp hình phạt tù/CTKGG.",
+        "C": "Sai vì bị đảo ngược thứ tự khoản.",
+        "D": "Sai vì cả hai đều trừ thời gian đã chấp hành (điểm khác là cắt trần 30 năm trước hay sau khi trừ!)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.92–94"
+  },
+  {
+    "id": "kn261_02_19",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Phân biệt \"Phạm tội do say rượu/chất kích thích\" (Đ.13) và \"Mắc bệnh tâm thần\" (Đ.21) theo BLHS 2015:",
+    "options": {
+      "A": "Cả hai đều được miễn hoàn toàn trách nhiệm hình sự.",
+      "B": "Người say rượu vẫn phải chịu TNHS; người bệnh tâm thần mất nhận thức/điều khiển hành vi không chịu TNHS.",
+      "C": "Người say rượu bị miễn TNHS; người bệnh tâm thần vẫn phải đi tù như thường.",
+      "D": "Cả hai đều chỉ bị xử phạt vi phạm hành chính."
+    },
+    "correct": "B",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.33–34: Điều 21 (bệnh tâm thần → không chịu TNHS); Điều 13 (dùng rượu bia/chất kích thích mạnh → vẫn chịu TNHS).",
+      "options": {
+        "A": "Sai vì say rượu không miễn TNHS.",
+        "B": "Đúng theo Điều 13 và Điều 21 BLHS 2015.",
+        "C": "Sai vì bị đảo ngược hoàn toàn.",
+        "D": "Sai vì người say rượu phạm tội vẫn chịu TNHS."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.33–34"
+  },
+  {
+    "id": "kn261_02_20",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "Phân biệt \"Đại xá\" và \"Đặc xá\" (liên hệ Đ.29 BLHS và Hiến pháp):",
+    "options": {
+      "A": "Đại xá do Quốc hội quyết định (miễn TNHS cho nhiều người/loại tội); đặc xá do Chủ tịch nước quyết định (tha tù trước thời hạn).",
+      "B": "Đặc xá do Quốc hội ban hành; đại xá do Chánh án TAND tối cao ban hành.",
+      "C": "Cả hai đều là hình phạt bổ sung áp dụng cho tội phạm tham nhũng.",
+      "D": "Hai khái niệm đều do Thủ tướng Chính phủ ký quyết định."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khoản 1 Đ.29 BLHS nêu đại xá là căn cứ đương nhiên miễn TNHS (Quốc hội quyết định); còn đặc xá thuộc thẩm quyền Chủ tịch nước tha tù trước thời hạn cho người đang chấp hành án.",
+      "options": {
+        "A": "Đúng theo Hiến pháp 2013 và Điều 29 BLHS 2015.",
+        "B": "Sai vì bị đảo ngược thẩm quyền.",
+        "C": "Sai vì đây là chính sách khoan hồng, không phải hình phạt.",
+        "D": "Sai vì Thủ tướng không có thẩm quyền đại xá hay đặc xá."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Chương 1 & 2"
+  },
+  {
+    "id": "kn261_02_21",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Hình sự",
+    "type": "mcq",
+    "question": "So sánh \"Hình phạt tiền\" áp dụng cho CÁ NHÂN và PHÁP NHÂN THƯƠNG MẠI (Slide 252 tr.69 & tr.75):",
+    "options": {
+      "A": "Cá nhân tối thiểu 1.000.000 đồng; pháp nhân thương mại tối thiểu 50.000.000 đồng.",
+      "B": "Cá nhân tối thiểu 50.000.000 đồng; pháp nhân thương mại tối thiểu 1.000.000 đồng.",
+      "C": "Cả hai đều có mức tối thiểu giống nhau là 5.000.000 đồng.",
+      "D": "Phạt tiền chỉ là hình phạt bổ sung đối với pháp nhân thương mại."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.69 (cá nhân ≥ 1 triệu) và tr.75 (Điều 77, PNTM ≥ 50 triệu).",
+      "options": {
+        "A": "Đúng theo Slide 252 Chương 2 tr.69 và tr.75.",
+        "B": "Sai vì đảo ngược con số.",
+        "C": "Sai vì không có mốc 5 triệu.",
+        "D": "Sai vì phạt tiền có thể là hình phạt chính hoặc bổ sung với cả cá nhân lẫn PNTM."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.69 & 75"
+  },
+  {
+    "id": "kn261_02_22",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Tố tụng & Khác",
+    "type": "mcq",
+    "question": "Phân biệt \"Giám đốc thẩm\" và \"Tái thẩm\" trong tố tụng:",
+    "options": {
+      "A": "Giám đốc thẩm xét lại do phát hiện VI PHẠM PHÁP LUẬT nghiêm trọng; tái thẩm xét lại do phát hiện TÌNH TIẾT MỚI quan trọng.",
+      "B": "Tái thẩm xét lại bản án chưa có hiệu lực; giám đốc thẩm xét lại bản án đã có hiệu lực.",
+      "C": "Giám đốc thẩm chỉ có ở dân sự; tái thẩm chỉ có ở hình sự.",
+      "D": "Hai thủ tục này giống hệt nhau về căn cứ kháng nghị."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Cả hai đều xét lại bản án ĐÃ có hiệu lực pháp luật, nhưng Giám đốc thẩm = vi phạm pháp luật nghiêm trọng; Tái thẩm = tình tiết mới.",
+      "options": {
+        "A": "Đúng theo quy định BLTTHS và BLTTDS 2015.",
+        "B": "Sai vì cả hai đều xét lại bản án đã có hiệu lực pháp luật.",
+        "C": "Sai vì cả hai đều có trong tố tụng hình sự và dân sự.",
+        "D": "Sai vì căn cứ kháng nghị hoàn toàn khác nhau."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Tố tụng"
+  },
+  {
+    "id": "kn261_02_23",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "So sánh \"Năng lực pháp luật dân sự\" (Đ.16) và \"Năng lực hành vi dân sự\" (Đ.19) của cá nhân:",
+    "options": {
+      "A": "NLPLDS phát sinh từ khi sinh ra và giống nhau; NLHVDS hình thành dần theo tuổi và nhận thức nên khác nhau.",
+      "B": "NLHVDS phát sinh từ khi sinh ra và giống nhau; NLPLDS khác nhau theo tuổi tác.",
+      "C": "Cả hai đều chỉ phát sinh khi cá nhân đạt đủ 18 tuổi.",
+      "D": "Cả hai đều bị chấm dứt khi người đó bị tuyên bố hạn chế NLHVDS."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.17–20 phân biệt rõ hai khái niệm cấu thành năng lực chủ thể cá nhân.",
+      "options": {
+        "A": "Đúng theo Điều 16 và Điều 19 BLDS 2015.",
+        "B": "Sai vì đảo ngược hai khái niệm.",
+        "C": "Sai vì NLPLDS có ngay từ khi sinh ra.",
+        "D": "Sai vì hạn chế NLHVDS không làm chấm dứt NLPLDS."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.17–20"
+  },
+  {
+    "id": "kn261_02_24",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Mất NLHVDS\" (Đ.22) và \"Hạn chế NLHVDS\" (Đ.24) về nguyên nhân:",
+    "options": {
+      "A": "Mất NLHVDS do bệnh tâm thần/bệnh khác không thể nhận thức, làm chủ; hạn chế NLHVDS do nghiện ma túy/chất kích thích phá tán tài sản gia đình.",
+      "B": "Mất NLHVDS do nghiện ma túy; hạn chế NLHVDS do dưới 6 tuổi.",
+      "C": "Cả hai đều không cần quyết định của Tòa án.",
+      "D": "Hạn chế NLHVDS chỉ áp dụng cho pháp nhân thương mại."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.24 & tr.26 phân biệt rõ nguyên nhân, thủ tục và hậu quả pháp lý của Đ.22 và Đ.24.",
+      "options": {
+        "A": "Đúng theo Điều 22 và Điều 24 BLDS 2015.",
+        "B": "Sai vì đảo ngược nguyên nhân và nhầm trẻ dưới 6 tuổi (NLHVDS chưa đầy đủ/chưa có).",
+        "C": "Sai vì cả hai đều bắt buộc có quyết định tuyên bố của Tòa án.",
+        "D": "Sai vì chỉ áp dụng cho cá nhân."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.24 & 26"
+  },
+  {
+    "id": "kn261_02_25",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Chiếm hữu có căn cứ pháp luật\" (Đ.165) với \"Chiếm hữu ngay tình\" (Đ.180):",
+    "options": {
+      "A": "Người chiếm hữu ngay tình vẫn có thể là người chiếm hữu KHÔNG có căn cứ pháp luật (như mua nhầm đồ gian ngay tình).",
+      "B": "Mọi trường hợp chiếm hữu ngay tình đều là chiếm hữu có căn cứ pháp luật.",
+      "C": "Chiếm hữu không có căn cứ pháp luật thì luôn là chiếm hữu không ngay tình.",
+      "D": "Hai thuật ngữ hoàn toàn đồng nghĩa trong BLDS 2015."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Sơ đồ Slide 252 tr.67: Chiếm hữu KHÔNG có căn cứ pháp luật được chia thành 2 nhánh là (1) ngay tình và (2) không ngay tình!",
+      "options": {
+        "A": "Đúng theo sơ đồ Slide 252 Chương 3 tr.67.",
+        "B": "Sai vì mua nhầm đồ bị trộm là không có căn cứ PL nhưng vẫn ngay tình.",
+        "C": "Sai vì chiếm hữu không có căn cứ PL vẫn có trường hợp ngay tình.",
+        "D": "Sai vì đây là hai tiêu chí phân loại khác nhau."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.60–61, 67"
+  },
+  {
+    "id": "kn261_02_26",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Động sản\" và \"Bất động sản\" theo Điều 107 BLDS 2015 (Slide 252 tr.45–46):",
+    "options": {
+      "A": "Bất động sản là đất đai, nhà/công trình gắn liền đất và tài sản khác gắn liền đất/nhà/công trình; động sản là những tài sản còn lại.",
+      "B": "Động sản là tài sản có giá trị thấp hơn bất động sản.",
+      "C": "Xe ô tô và tàu biển là bất động sản vì phải đăng ký quyền sở hữu.",
+      "D": "Tiền mặt và trái phiếu là bất động sản do có giá trị lớn."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 tr.45–46 nêu đúng phương pháp định nghĩa loại trừ của Điều 107 BLDS 2015.",
+      "options": {
+        "A": "Đúng theo Điều 107 BLDS 2015.",
+        "B": "Sai vì giá trị không phải tiêu chí phân biệt (siêu xe đắt hơn mảnh đất vẫn là động sản).",
+        "C": "Sai vì ô tô, tàu biển là động sản phải đăng ký.",
+        "D": "Sai vì tiền mặt, giấy tờ có giá là động sản."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.45–46"
+  },
+  {
+    "id": "kn261_02_27",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "So sánh \"Hợp đồng có đền bù\" và \"Hợp đồng không có đền bù\" trong bài tập đòi lại tài sản (Đ.167 BLDS):",
+    "options": {
+      "A": "Hợp đồng mua bán là có đền bù; hợp đồng tặng cho là không có đền bù.",
+      "B": "Hợp đồng tặng cho là có đền bù; hợp đồng trao đổi là không có đền bù.",
+      "C": "Cả hai loại hợp đồng đều dẫn đến cùng một kết quả không được đòi lại tài sản.",
+      "D": "Phân biệt này chỉ áp dụng cho bất động sản, không áp dụng cho động sản."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Có đền bù = hai bên có nghĩa vụ lợi ích đối ứng (mua bán, trao đổi); không có đền bù = một bên chuyển lợi ích không nhận đối ứng (tặng cho).",
+      "options": {
+        "A": "Đúng theo lý luận hợp đồng và áp dụng Đ.167 BLDS.",
+        "B": "Sai vì bị đảo ngược ví dụ.",
+        "C": "Sai vì ở Đ.167, HĐ không có đền bù luôn đòi lại được, còn HĐ có đền bù còn xét rời theo/ngoài ý chí.",
+        "D": "Sai vì Đ.167 áp dụng cho động sản không phải đăng ký."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.65 & 67"
+  },
+  {
+    "id": "kn261_02_28",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Trách nhiệm riêng rẽ\" và \"Trách nhiệm liên đới\" trong bồi thường thiệt hại ngoài hợp đồng (Slide 252 tr.80):",
+    "options": {
+      "A": "Trách nhiệm liên đới áp dụng khi nhiều người cùng gây thiệt hại (tính theo mức độ lỗi hoặc ngang nhau nếu không xác định được).",
+      "B": "Trách nhiệm riêng rẽ luôn buộc một người phải bồi thường thay cho tất cả mọi người.",
+      "C": "Trách nhiệm liên đới chỉ phát sinh khi có hợp đồng mua bán bằng văn bản.",
+      "D": "BLDS 2015 không quy định trách nhiệm liên đới."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.80 (Điều 587 BLDS 2015).",
+      "options": {
+        "A": "Đúng theo Điều 587 BLDS 2015.",
+        "B": "Sai vì riêng rẽ thì ai gây đến đâu chịu đến đó.",
+        "C": "Sai vì đang xét bồi thường ngoài hợp đồng.",
+        "D": "Sai vì Điều 587 quy định rõ trách nhiệm liên đới."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.80"
+  },
+  {
+    "id": "kn261_02_29",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Hàng thừa kế\" (Đ.651) và \"Thừa kế thế vị\" (Đ.652) theo BLDS 2015:",
+    "options": {
+      "A": "Hàng sau chỉ hưởng khi hàng trước không còn ai; thế vị cho cháu hưởng suất của con chết trước/cùng ông bà (ngang hàng 1).",
+      "B": "Cháu chỉ được hưởng thế vị khi không còn bất kỳ ai ở hàng thừa kế thứ nhất.",
+      "C": "Người từ chối nhận di sản được chuyển suất sang cho hàng thừa kế thứ hai.",
+      "D": "Thừa kế thế vị áp dụng cho mọi người trong hàng thừa kế thứ hai và thứ ba."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Khi hàng 1 vẫn còn người khác sống, cháu vẫn hưởng thế vị suất của cha/mẹ đã chết trước (không chờ hết hàng 1 như hàng 2).",
+      "options": {
+        "A": "Đúng theo Điều 651 và Điều 652 BLDS 2015.",
+        "B": "Sai vì đó là điều kiện của cháu ở hàng thừa kế thứ hai, không phải thế vị.",
+        "C": "Sai vì phần của người từ chối vẫn chia cho những người còn lại cùng hàng 1.",
+        "D": "Sai vì thế vị chỉ áp dụng cho con → cháu → chắt."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Thừa kế Đ.651–652"
+  },
+  {
+    "id": "kn261_02_30",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Người bị truất quyền thừa kế\" (theo ý chí người lập di chúc) và \"Người không được quyền hưởng di sản\" (Đ.621):",
+    "options": {
+      "A": "Người bị truất quyền bởi di chúc vẫn có thể hưởng 2/3 suất PL nếu thuộc Đ.644; người bị Đ.621 không được hưởng kể cả Đ.644 (trừ ngoại lệ cuối Đ.621).",
+      "B": "Người bị Đ.621 luôn được hưởng 2/3 suất PL theo Điều 644.",
+      "C": "Người bị truất quyền trong di chúc luôn bị tước cả tài sản riêng.",
+      "D": "Hai trường hợp đều hoàn toàn không bao giờ có ngoại lệ."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Phân biệt cực hay trong bài tập thừa kế: Điều 644 bảo vệ người bị truất quyền/không cho hưởng, NHƯNG loại trừ người thuộc Đ.621!",
+      "options": {
+        "A": "Đúng theo khoản 1 Điều 644 và Điều 621 BLDS 2015.",
+        "B": "Sai vì khoản 1 Điều 644 loại trừ rõ trường hợp không có quyền hưởng di sản theo Điều 621.",
+        "C": "Sai vì di chúc không định đoạt được tài sản riêng của người khác.",
+        "D": "Sai vì Đ.621 vẫn có ngoại lệ nếu người để lại di sản biết hành vi đó mà vẫn cho hưởng bằng di chúc."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Bẫy Đ.621 vs Đ.644"
+  },
+  {
+    "id": "kn261_02_31",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Dân sự & Thừa kế",
+    "type": "mcq",
+    "question": "Phân biệt \"Quan hệ tài sản\" và \"Quan hệ nhân thân\" (Slide 252 tr.8 & 10):",
+    "options": {
+      "A": "Quan hệ tài sản gắn với tài sản và thường chuyển giao được; quan hệ nhân thân phi vật chất và không chuyển giao được.",
+      "B": "Quan hệ nhân thân luôn quy đổi được trực tiếp ra tiền mặt.",
+      "C": "Quan hệ tài sản không thể chuyển giao giữa các chủ thể.",
+      "D": "Luật Dân sự chỉ điều chỉnh quan hệ tài sản, không điều chỉnh quan hệ nhân thân."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide 252 Chương 3 tr.8 & tr.10.",
+      "options": {
+        "A": "Đúng theo Slide 252 Chương 3 tr.8 & tr.10.",
+        "B": "Sai vì quan hệ nhân thân là lợi ích phi vật chất.",
+        "C": "Sai vì quan hệ tài sản thường mang tính dịch chuyển/chuyển giao.",
+        "D": "Sai vì Luật Dân sự điều chỉnh cả hai."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide 252 tr.8–10"
+  },
+  {
+    "id": "kn261_02_32",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt \"Học nghề\" và \"Tập nghề\" để làm việc cho NSDLĐ (Điều 61 BLLĐ 2019, Slide tr.18):",
+    "options": {
+      "A": "Học nghề theo thời gian chương trình Luật Giáo dục nghề nghiệp; tập nghề hướng dẫn thực hành không quá 03 tháng.",
+      "B": "Tập nghề không quá 06 tháng; học nghề không quá 01 tháng.",
+      "C": "Học nghề được phép thu học phí còn tập nghề thì không.",
+      "D": "Cả hai đều không phải ký hợp đồng đào tạo nghề."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.18–19 (Điều 61 BLLĐ 2019): cả hai đều không được thu học phí và phải ký HĐ đào tạo; khác nhau ở nội dung và thời hạn (tập nghề ≤ 03 tháng).",
+      "options": {
+        "A": "Đúng theo khoản 1 và khoản 2 Điều 61 BLLĐ 2019.",
+        "B": "Sai vì thời hạn tập nghề tối đa là 03 tháng.",
+        "C": "Sai vì cả học nghề lẫn tập nghề để làm việc cho NSDLĐ đều không được thu học phí.",
+        "D": "Sai vì đều phải ký hợp đồng đào tạo nghề."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.18–19"
+  },
+  {
+    "id": "kn261_02_33",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt \"Thử việc\" (Đ.24–27) và \"Tập nghề\" (Đ.61):",
+    "options": {
+      "A": "Thử việc kiểm tra tay nghề cho HĐLĐ (lương ≥ 85%, hủy không cần báo trước); tập nghề là hướng dẫn thực hành tối đa 03 tháng (đủ 14 tuổi).",
+      "B": "Thử việc áp dụng cho người 14 tuổi; tập nghề chỉ áp dụng cho người quản lý DN.",
+      "C": "Thử việc bắt buộc đóng học phí; tập nghề trả lương tối thiểu 85%.",
+      "D": "Hai chế định giống hệt nhau về thời hạn và điều kiện áp dụng."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "So sánh Slide Lao động tr.18–19 (tập nghề) và tr.23–26 (thử việc).",
+      "options": {
+        "A": "Đúng theo BLLĐ 2019.",
+        "B": "Sai vì đảo ngược đối tượng và độ tuổi.",
+        "C": "Sai vì không chế định nào cho thu học phí để vào làm cho NSDLĐ.",
+        "D": "Sai vì khác nhau về độ tuổi, mục đích, thời hạn và chế độ lương."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.18–26"
+  },
+  {
+    "id": "kn261_02_34",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt \"HĐLĐ vô hiệu toàn bộ\" và \"HĐLĐ vô hiệu từng phần\" (Điều 49–51 BLLĐ 2019, Slide tr.60–61):",
+    "options": {
+      "A": "Vô hiệu từng phần sửa đổi/bổ sung theo TƯLĐTT hoặc PL; vô hiệu toàn bộ do ký sai thẩm quyền thì hai bên ký lại.",
+      "B": "Vô hiệu từng phần làm toàn bộ hợp đồng chấm dứt ngay lập tức.",
+      "C": "Vô hiệu toàn bộ vẫn tiếp tục thực hiện bình thường các điều khoản cũ.",
+      "D": "Không có hậu quả pháp lý nào nếu HĐLĐ vô hiệu."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.60–61 (Điều 51 BLLĐ 2019).",
+      "options": {
+        "A": "Đúng theo Slide Chương Lao động tr.61.",
+        "B": "Sai vì vô hiệu từng phần không ảnh hưởng đến phần còn lại.",
+        "C": "Sai vì vô hiệu toàn bộ do nội dung cấm/vi phạm toàn bộ không thể thực hiện bình thường.",
+        "D": "Sai vì luật quy định rõ cơ chế xử lý hậu quả tại Đ.51."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.60–61"
+  },
+  {
+    "id": "kn261_02_35",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt \"NLĐ đơn phương chấm dứt HĐLĐ trái PL\" (Đ.40) và \"NSDLĐ đơn phương trái PL\" (Đ.41):",
+    "options": {
+      "A": "Cả hai đều là chấm dứt không đúng quy định pháp luật và phải chịu nghĩa vụ/bồi thường theo luật định (Đ.40 cho NLĐ, Đ.41 cho NSDLĐ).",
+      "B": "Chỉ có NSDLĐ mới có thể đơn phương trái pháp luật, còn NLĐ thì không.",
+      "C": "NLĐ đơn phương trái pháp luật luôn bị xử lý hình sự phạt tù.",
+      "D": "NSDLĐ đơn phương trái pháp luật không phải bồi thường gì cho NLĐ."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.56–57 (Điều 40 và Điều 41 BLLĐ 2019).",
+      "options": {
+        "A": "Đúng theo Slide Lao động tr.56–57.",
+        "B": "Sai vì NLĐ không báo trước khi không thuộc K2 Đ.35 cũng là đơn phương trái PL.",
+        "C": "Sai vì đây là trách nhiệm lao động/dân sự (bồi thường, không trợ cấp thôi việc), không phải tù.",
+        "D": "Sai vì NSDLĐ phải nhận lại NLĐ, trả lương những ngày không được làm việc, bồi thường ít nhất 2 tháng lương..."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.56–57"
+  },
+  {
+    "id": "kn261_02_36",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt mốc tự ý bỏ việc ở \"Đ.36 (NSDLĐ đơn phương)\" và \"Đ.125 (Kỷ luật sa thải)\":",
+    "options": {
+      "A": "Đ.36 là 05 ngày làm việc LIÊN TỤC; Đ.125 sa thải là 05 ngày CỘNG DỒN trong 30 ngày hoặc 20 ngày cộng dồn trong 365 ngày.",
+      "B": "Đ.36 là 05 ngày cộng dồn trong 30 ngày; Đ.125 là 05 ngày liên tục.",
+      "C": "Cả hai điều đều quy định giống hệt nhau là 07 ngày liên tục.",
+      "D": "Đ.125 chỉ áp dụng khi bỏ việc trên 60 ngày trong một năm."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điểm bẫy cực nổi tiếng trong bài giảng và slide Lao động tr.52 & tr.77.",
+      "options": {
+        "A": "Đúng theo điểm e K1 Đ.36 và K4 Đ.125 BLLĐ 2019.",
+        "B": "Sai vì bị đảo ngược hai điều luật.",
+        "C": "Sai vì không có mốc 07 ngày.",
+        "D": "Sai vì mốc năm là 20 ngày cộng dồn trong 365 ngày."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Bẫy Đ.36 vs Đ.125"
+  },
+  {
+    "id": "kn261_02_37",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "So sánh \"Quan hệ lao động cá nhân\" và \"Quan hệ lao động tập thể\" (Slide Lao động tr.11–12):",
+    "options": {
+      "A": "QHLĐ cá nhân giữa NLĐ và NSDLĐ qua HĐLĐ; QHLĐ tập thể có sự tham gia của tổ chức đại diện NLĐ tại cơ sở.",
+      "B": "QHLĐ tập thể chỉ tồn tại ở doanh nghiệp có trên 1.000 lao động.",
+      "C": "QHLĐ cá nhân không cần hợp đồng lao động.",
+      "D": "Tổ chức đại diện NLĐ chỉ tham gia trong QHLĐ cá nhân."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Slide Lao động tr.11–12 định nghĩa rõ 2 loại quan hệ lao động.",
+      "options": {
+        "A": "Đúng theo Slide Chương Lao động tr.11–12.",
+        "B": "Sai vì luật không đặt mốc 1.000 lao động.",
+        "C": "Sai vì QHLĐ cá nhân được thiết lập trên cơ sở HĐLĐ.",
+        "D": "Sai vì tổ chức đại diện NLĐ là chủ thể cốt lõi của QHLĐ tập thể."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.11–12"
+  },
+  {
+    "id": "kn261_02_38",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "So sánh nghĩa vụ về \"Nội quy lao động\" của doanh nghiệp dưới 10 NLĐ và từ 10 NLĐ trở lên (Slide Lao động tr.70–71):",
+    "options": {
+      "A": "Từ 10 NLĐ trở lên bắt buộc ban hành bằng văn bản và đăng ký tại cơ quan lao động cấp tỉnh; dưới 10 NLĐ không bắt buộc văn bản nhưng phải thỏa thuận trong HĐLĐ.",
+      "B": "Dưới 10 NLĐ không được phép có quy định về kỷ luật lao động.",
+      "C": "Từ 10 NLĐ trở lên chỉ cần phổ biến bằng lời nói là đủ hiệu lực.",
+      "D": "Cả hai nhóm đều bắt buộc đăng ký nội quy tại Bộ Lao động."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 118–119 BLLĐ 2019 (Slide Lao động tr.70–71).",
+      "options": {
+        "A": "Đúng theo Điều 118 và Điều 119 BLLĐ 2019.",
+        "B": "Sai vì vẫn phải thỏa thuận nội dung KLLĐ và trách nhiệm vật chất trong HĐLĐ.",
+        "C": "Sai vì từ 10 NLĐ trở lên bắt buộc bằng văn bản và đăng ký.",
+        "D": "Sai vì đăng ký tại cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.70–71"
+  },
+  {
+    "id": "kn261_02_39",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "Phân biệt \"Trợ cấp thôi việc\" (Đ.46) và \"Trợ cấp mất việc làm\" (Đ.47) về bản chất (căn cứ chấm dứt HĐLĐ):",
+    "options": {
+      "A": "Trợ cấp thôi việc áp dụng khi chấm dứt thông thường đủ điều kiện (mỗi năm 1/2 tháng lương); mất việc làm áp dụng khi thay đổi cơ cấu, công nghệ, lý do kinh tế (Đ.42, 43).",
+      "B": "Hai loại trợ cấp này luôn được chi trả đồng thời cho cùng một lần nghỉ việc.",
+      "C": "Trợ cấp thôi việc áp dụng khi NLĐ bị sa thải vì trộm cắp tài sản.",
+      "D": "Trợ cấp mất việc làm do cơ quan bảo hiểm xã hội chi trả thay cho NSDLĐ."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Liên hệ Slide Lao động tr.58 (Điều 46 và Điều 47 BLLĐ 2019).",
+      "options": {
+        "A": "Đúng theo Điều 46 và Điều 47 BLLĐ 2019.",
+        "B": "Sai vì mỗi trường hợp chỉ áp dụng một loại trợ cấp tương ứng.",
+        "C": "Sai vì bị sa thải không được hưởng trợ cấp thôi việc.",
+        "D": "Sai vì do NSDLĐ chi trả (cơ quan BHXH chi trả trợ cấp thất nghiệp)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Chương 4 Đ.46–47"
+  },
+  {
+    "id": "kn261_02_40",
+    "source": "Đề Khái niệm HCMUT 261",
+    "sources": [
+      "Đề Khái niệm HCMUT 261"
+    ],
+    "topic": "Luật Lao động",
+    "type": "mcq",
+    "question": "So sánh \"Nghỉ giữa giờ ban ngày\" và \"Nghỉ giữa giờ ban đêm\" khi làm việc từ 06 giờ trở lên (Slide Lao động tr.67):",
+    "options": {
+      "A": "Ban ngày nghỉ ít nhất 30 phút liên tục; ban đêm nghỉ ít nhất 45 phút liên tục.",
+      "B": "Ban ngày nghỉ 45 phút; ban đêm nghỉ 30 phút.",
+      "C": "Cả ngày lẫn đêm đều chỉ cần nghỉ tối thiểu 15 phút.",
+      "D": "Làm việc ban đêm không được nghỉ giữa giờ."
+    },
+    "correct": "A",
+    "correct_from_pdf": false,
+    "explanation": {
+      "summary": "Điều 109 BLLĐ 2019 (Slide Lao động tr.67): làm ≥ 6 giờ/ngày nghỉ giữa giờ ≥ 30 phút liên tục; làm ban đêm (22h–6h) nghỉ ≥ 45 phút liên tục.",
+      "options": {
+        "A": "Đúng theo Điều 109 BLLĐ 2019.",
+        "B": "Sai vì bị đảo ngược con số.",
+        "C": "Sai vì thấp hơn mức tối thiểu luật định.",
+        "D": "Sai vì làm ban đêm được nghỉ nhiều hơn (45 phút)."
+      }
+    },
+    "note": "Đề Khái Niệm 02 · Slide Lao động tr.67"
   }
 ]
